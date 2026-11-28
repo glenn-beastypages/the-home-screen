@@ -4,6 +4,7 @@ import { z } from "zod";
 import {
   listing,
   blocked,
+  hash,
   fail,
   id,
   transaction,
@@ -16,6 +17,17 @@ import { practiceShelf, type Stage } from "../src/practice-types.js";
 const kinds = z.enum(["purchase", "trade", "message"]);
 const method = z.enum(["pickup", "shipping"]);
 const bodyText = z.string().trim().min(1).max(1000);
+const practiceItem = z.union([
+  id,
+  z.enum(["tote", "speaker", "book", "jacket", "cap"]),
+]);
+const termsSchema = z
+  .object({
+    offeredIds: z.array(practiceItem).min(1).max(10),
+    requestedIds: z.array(id).min(1).max(10),
+    cashCents: z.number().int().min(-500000).max(500000).default(0),
+  })
+  .strict();
 const start = z.discriminatedUnion("kind", [
   z
     .object({
@@ -39,7 +51,8 @@ const start = z.discriminatedUnion("kind", [
       listingId: id,
       requestId: id,
       method,
-      offered: z.union([id, z.enum(["tote", "speaker"])]),
+      offered: practiceItem.optional(),
+      terms: termsSchema.optional(),
     })
     .strict(),
 ]);
@@ -49,6 +62,7 @@ const action = z
     action: z.enum([
       "message",
       "seller",
+      "counter",
       "accept",
       "cancel",
       "dispatch",
@@ -57,6 +71,8 @@ const action = z
       "complete",
     ]),
     body: bodyText.optional(),
+    terms: termsSchema.optional(),
+    method: method.optional(),
   })
   .strict();
 const summary = `SELECT s.id,s.listing_id AS "listingId",l.title,l.code,p.name AS seller,s.kind,s.state,s.method,s.price_cents AS "priceCents",s.offer,s.version
@@ -78,6 +94,43 @@ async function target(
   if (!row || (await blocked(db, actor, row.owner_id)))
     fail(404, "This listing is unavailable.", "NOT_FOUND");
   return row;
+}
+async function snapshotPracticeOffer(
+  db: DB,
+  actor: string,
+  seller: string,
+  terms: z.infer<typeof termsSchema>,
+) {
+  const { offeredIds, requestedIds, cashCents } = terms;
+  if (
+    new Set([...offeredIds, ...requestedIds]).size !==
+    offeredIds.length + requestedIds.length
+  )
+    fail(400, "Each item can appear only once.");
+  const memberIds = offeredIds.filter(
+    (key) => !Object.hasOwn(practiceShelf, key),
+  );
+  const rows = (
+    await db.query(
+      `SELECT id, code, title, price_cents AS "priceCents" FROM listings
+     WHERE status='active' AND NOT is_hidden AND published_at IS NOT NULL AND
+     ((id=ANY($1::uuid[]) AND owner_id=$2 AND trade_enabled AND NOT is_demo)
+      OR (id=ANY($3::uuid[]) AND owner_id=$4 AND is_demo AND NOT demo_disabled AND NOT catalog_retired))
+     ORDER BY id FOR SHARE`,
+      [memberIds, actor, requestedIds, seller],
+    )
+  ).rows;
+  const offered = offeredIds.map((key) =>
+    Object.hasOwn(practiceShelf, key)
+      ? { id: key, ...practiceShelf[key] }
+      : rows.find((row) => row.id === key),
+  );
+  const requested = requestedIds.map((key) =>
+    rows.find((row) => row.id === key),
+  );
+  if ([...offered, ...requested].some((item) => !item))
+    fail(400, "A shelf item is unavailable. Review your offer.");
+  return { ...offered[0], terms: { offered, requested, cashCents } };
 }
 async function recordMessage(
   db: DB,
@@ -132,9 +185,10 @@ export function registerCatalogPractice(
           "catalog-practice:" + actor,
         ]);
         const item = await target(db, b.listingId, actor);
+        const startHash = hash(b);
         const previous = (
           await db.query(
-            `SELECT id,listing_id,kind,start_key FROM catalog_practice WHERE actor_id=$1 AND (start_key=$2 OR
+            `SELECT id,listing_id,kind,start_key,start_hash FROM catalog_practice WHERE actor_id=$1 AND (start_key=$2 OR
         (listing_id=$3 AND kind=$4 AND state NOT IN ('complete','canceled'))) ORDER BY (start_key=$2) DESC LIMIT 1`,
             [actor, b.requestId, b.listingId, b.kind],
           )
@@ -154,26 +208,35 @@ export function registerCatalogPractice(
                 " for this listing. Reopen it from your activity.",
               "ALREADY_OPEN",
             );
+          if (previous.start_hash && previous.start_hash !== startHash)
+            fail(
+              409,
+              "This request was used for different terms.",
+              "IDEMPOTENCY_CONFLICT",
+            );
           return previous.id;
         }
         let offer = null;
         if (b.kind === "trade") {
-          offer = Object.hasOwn(practiceShelf, b.offered)
-            ? practiceShelf[b.offered]
-            : (
-                await db.query(
-                  `SELECT code,title,price_cents AS "priceCents" FROM listings WHERE id=$1 AND owner_id=$2 AND status='active' AND NOT is_hidden AND trade_enabled FOR SHARE`,
-                  [b.offered, actor],
-                )
-              ).rows[0];
-          if (!offer) fail(400, "Choose an available item from your shelf.");
+          if (!b.terms && !b.offered)
+            fail(400, "Choose what you want to offer.");
+          offer = await snapshotPracticeOffer(
+            db,
+            actor,
+            item.owner_id,
+            b.terms ?? {
+              offeredIds: [b.offered!],
+              requestedIds: [item.id],
+              cashCents: 0,
+            },
+          );
         }
         if (b.kind === "purchase" && item.price_cents === null)
           fail(409, "This item has no purchase price.");
         const newId = uuid();
         await db.query(
-          `INSERT INTO catalog_practice(id,actor_id,listing_id,kind,state,method,price_cents,offer,start_key)
-        VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9)`,
+          `INSERT INTO catalog_practice(id,actor_id,listing_id,kind,state,method,price_cents,offer,start_key,start_hash)
+        VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
           [
             newId,
             actor,
@@ -188,6 +251,7 @@ export function registerCatalogPractice(
             item.price_cents,
             offer,
             b.requestId,
+            startHash,
           ],
         );
         if (b.kind === "message")
@@ -251,13 +315,32 @@ export function registerCatalogPractice(
         if (b.action === "message" && s.kind === "message" && b.body) {
           await recordMessage(db, key, s.version + 1, b.body, item);
           next = "conversation";
+        } else if (
+          b.action === "counter" &&
+          s.kind === "trade" &&
+          s.state === "countered" &&
+          b.terms &&
+          b.method
+        ) {
+          const offer = await snapshotPracticeOffer(
+            db,
+            actor,
+            item.owner_id,
+            b.terms,
+          );
+          await db.query(
+            "UPDATE catalog_practice SET offer=$2,method=$3 WHERE id=$1",
+            [key, offer, b.method],
+          );
+          next = "offered";
         } else if (b.action === "seller" && s.state === "offered") {
-          next =
-            s.method === "shipping" &&
-            s.offer?.priceCents != null &&
-            s.offer.priceCents < s.price_cents
-              ? "countered"
-              : "confirmed";
+          const sum = (items: { priceCents: number | null }[]) =>
+            items.reduce((n, it) => n + (it.priceCents ?? 0), 0);
+          const terms = s.offer?.terms;
+          const less = terms
+            ? sum(terms.offered) + terms.cashCents < sum(terms.requested)
+            : s.offer?.priceCents != null && s.offer.priceCents < s.price_cents;
+          next = s.method === "shipping" && less ? "countered" : "confirmed";
         } else if (b.action === "accept" && s.state === "countered")
           next = "confirmed";
         else if (

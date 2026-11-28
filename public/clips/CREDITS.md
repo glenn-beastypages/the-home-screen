@@ -1404,3 +1404,13 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DfpxRH7ALEC.mp4` | [Original](https://www.instagram.com/reel/DfpxRH7ALEC/) | Posted by @favoriteindian_hayward for Favorite Indian Restaurant in Hayward. 0s-12s |
 | `review-DgL2Z3yy2F5.mp4` | [Original](https://www.instagram.com/reel/DgL2Z3yy2F5/) | Review by @foodieberrie at Little Plearn Thai Kitchen, Berkeley. 6s-21s |
 | `review-DgMcgwtTVtA.mp4` | [Original](https://www.instagram.com/reel/DgMcgwtTVtA/) | Review by @dchangshangry at Fork It Pasta To Go, San Mateo. 3s-18s |
+
+<!-- Batch 132. -->
+| `review-DgQfKcDzFPJ.mp4` | [Original](https://www.instagram.com/reel/DgQfKcDzFPJ/) | Review by @thesnacksensei at Café Carrusel, Santa Rosa. 34s-49s |
+| `review-DgRJonaBi2I.mp4` | [Original](https://www.instagram.com/reel/DgRJonaBi2I/) | Review by @yulmoo_l at V Pho, Campbell. 1s-16s |
+| `review-DexvVIIs713.mp4` | [Original](https://www.instagram.com/reel/DexvVIIs713/) | Review by @victoria.pham17 at V Pho, Campbell. 3s-18s |
+| `review-Dea6wAeoppL.mp4` | [Original](https://www.instagram.com/reel/Dea6wAeoppL/) | Review by @bayarea_buzz at V Pho, Campbell. 1s-16s |
+| `review-DbuL3NwuDsn.mp4` | [Original](https://www.instagram.com/reel/DbuL3NwuDsn/) | Review by @teawithjxsmine at V Pho, Campbell. The creator thanked @vpho_restaurant for the invitation. 1s-16s |
+| `review-DZlf3twvf44.mp4` | [Original](https://www.instagram.com/reel/DZlf3twvf44/) | Review by @jaimedfoodie at V Pho, Campbell. 0s-12s |
+| `review-DgRTFWfNdB1.mp4` | [Original](https://www.instagram.com/reel/DgRTFWfNdB1/) | Reviewed by @bayarea.moms at iniBurger in the Bay Area. 2s-17s |
+| `review-Df2tBqVT9xL.mp4` | [Original](https://www.instagram.com/reel/Df2tBqVT9xL/) | Review by @hotpa at Slice of Homage Pizza, Sunnyvale. 21s-36s |

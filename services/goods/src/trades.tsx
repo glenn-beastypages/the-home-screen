@@ -268,6 +268,7 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
   const [reason, setReason] = useState("");
   const [busy, setBusy] = useState(false);
   const [actionError, setActionError] = useState("");
+  const [excludedId, setExcludedId] = useState<string>();
   const [counter, setCounter] = useState<Trade | null>(null);
   const poll = useRef<() => void>(() => {});
   const command = useRef(0);
@@ -465,7 +466,24 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
                 </span>
               )}
             </div>
-            <SwapSummary yours={yours} theirs={theirs} state={trade.state} />
+            <SwapSummary
+              yours={yours}
+              theirs={theirs}
+              state={trade.state}
+              protectedCash={trade.cashDifferenceCents}
+              onRemove={
+                pending && incoming
+                  ? (id) => {
+                      setExcludedId(id);
+                      setCounter(trade);
+                    }
+                  : undefined
+              }
+              cash={
+                (trade.agreedCashCents ?? 0) *
+                (userId === trade.sender.id ? 1 : -1)
+              }
+            />
             {protectedShipping && pending && (
               <ShippingTerms
                 yours={totalValue(yours).cents}
@@ -609,9 +627,13 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
       {counter && (
         <TradeComposer
           trade={counter}
+          excludedId={excludedId}
           other={other}
           onUpdate={apply}
-          onClose={() => setCounter(null)}
+          onClose={() => {
+            setCounter(null);
+            setExcludedId(undefined);
+          }}
         />
       )}
       {action && (

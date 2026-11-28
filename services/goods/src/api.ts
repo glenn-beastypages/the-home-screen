@@ -88,6 +88,7 @@ export interface TradeProposal {
   requested: Listing[];
   fulfillment: Fulfillment;
   cashDifferenceCents: number;
+  agreedCashCents?: number;
   revision: number;
 }
 export interface ExchangePlan {
@@ -127,6 +128,7 @@ export interface Trade {
   state: string;
   fulfillment: Fulfillment;
   cashDifferenceCents: number;
+  agreedCashCents?: number;
   createdAt: string;
   expiresAt: string;
   confirmedBy: string[];

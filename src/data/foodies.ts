@@ -2160,6 +2160,11 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "jakinbaycon", "name": "Jakin", "label": "jakinbaycon", "icon": "foodie-jakinbaycon-v130"},
   {"handle": "davefoodeats", "name": "@davefoodeats", "label": "davefoodeats", "icon": "foodie-davefoodeats-v130"},
   { handle: 'dionlimtv', name: 'Dion Lim', label: 'Dion Lim', instagram: 'dionlimtv', icon: 'foodie-dionlimtv-v131', cuisine: 'Local food reporting' },
+  // Batch 132.
+  {"handle": "hotpa", "name": "@hotpa", "label": "hotpa", "icon": "foodie-hotpa-v132"},
+  {"handle": "teawithjxsmine", "name": "@teawithjxsmine", "label": "teawithjxsmine", "icon": "foodie-teawithjxsmine-v132"},
+  {"handle": "jaimedfoodie", "name": "@jaimedfoodie", "label": "jaimedfoodie", "icon": "foodie-jaimedfoodie-v132"},
+  {"handle": "bayarea.moms", "name": "Bay Area Moms", "label": "Bay Area Moms", "icon": "foodie-bayarea-moms-v132"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3186,6 +3191,15 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "hangrypotato", "place": "Favorite Indian Restaurant", "city": "Hayward", "brand": "b_favoriteindianrestaurant", "reel": "https://www.instagram.com/reel/DgL3oUwyrHA/", "credit": "Review by @hangrypotato at Favorite Indian Restaurant, Hayward. The creator thanked the restaurant for hosting.", "clip": true},
   {"by": "foodieberrie", "place": "Little Plearn Thai Kitchen", "city": "Berkeley", "brand": "b_littleplearnthaikitchen", "reel": "https://www.instagram.com/reel/DgL2Z3yy2F5/", "credit": "Review by @foodieberrie at Little Plearn Thai Kitchen, Berkeley.", "clip": true},
   {"by": "dchangshangry", "place": "Fork It Pasta To Go", "city": "San Mateo", "brand": "b_forkitpasta", "reel": "https://www.instagram.com/reel/DgMcgwtTVtA/", "credit": "Review by @dchangshangry at Fork It Pasta To Go, San Mateo.", "clip": "creator"},
+  // Batch 132 — November 28.
+  {"by": "thesnacksensei", "place": "Café Carrusel", "city": "Santa Rosa", "brand": "b_cafecarrusel", "reel": "https://www.instagram.com/reel/DgQfKcDzFPJ/", "credit": "Review by @thesnacksensei at Café Carrusel, Santa Rosa.", "clip": true},
+  {"by": "yulmoo_l", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/DgRJonaBi2I/", "credit": "Review by @yulmoo_l at V Pho, Campbell.", "clip": true},
+  {"by": "victoria.pham17", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/DexvVIIs713/", "credit": "Review by @victoria.pham17 at V Pho, Campbell.", "clip": true},
+  {"by": "bayarea_buzz", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/Dea6wAeoppL/", "credit": "Review by @bayarea_buzz at V Pho, Campbell.", "clip": true},
+  {"by": "teawithjxsmine", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/DbuL3NwuDsn/", "credit": "Review by @teawithjxsmine at V Pho, Campbell. The creator thanked @vpho_restaurant for the invitation.", "clip": "creator"},
+  {"by": "jaimedfoodie", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/DZlf3twvf44/", "credit": "Review by @jaimedfoodie at V Pho, Campbell.", "clip": "creator"},
+  {"by": "bayarea.moms", "place": "iniBurger", "city": "Bay Area", "reel": "https://www.instagram.com/reel/DgRTFWfNdB1/", "credit": "Reviewed by @bayarea.moms at iniBurger in the Bay Area.", "clip": "creator"},
+  {"by": "hotpa", "place": "Slice of Homage Pizza", "city": "Sunnyvale", "brand": "b_sohpizza", "reel": "https://www.instagram.com/reel/Df2tBqVT9xL/", "credit": "Review by @hotpa at Slice of Homage Pizza, Sunnyvale.", "clip": true},
 ]
 
 /*

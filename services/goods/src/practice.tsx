@@ -1,15 +1,8 @@
 import { DeliveryMethodPicker } from "./shipping";
-import { ExchangeMark, ExchangeObject } from "./exchange-object";
+import { PracticeOffer } from "./practice-offer";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowRight, Check, Package, ShoppingBag, Speaker } from "lucide-react";
-import {
-  api,
-  ApiError,
-  money,
-  requestId,
-  type Listing,
-  type Slot,
-} from "./api";
+import { ArrowRight, Check, Package } from "lucide-react";
+import { api, ApiError, money, requestId, type Listing } from "./api";
 import {
   ErrorBox,
   Link,
@@ -20,7 +13,7 @@ import {
   useResource,
 } from "./ui";
 import {
-  practiceShelf,
+  type PracticeTerms,
   stageLabel,
   type PracticeKind,
   type Method,
@@ -119,14 +112,10 @@ export function PracticeStart({
 }) {
   const { user, go, requireUser } = useApp();
   const listing = useResource<{ listing: Listing }>("/listings/" + id);
-  const own = useResource<{ slots: Slot[] }>(
-    user && kind === "trade" ? "/me/inventory" : null,
-  );
   const history = useResource<{ items: Practice[] }>(
     user ? "/practice?kind=" + kind + "&listingId=" + id : null,
   );
   const [method, setMethod] = useState<Method>("shipping"),
-    [offered, setOffered] = useState(""),
     [body, setBody] = useState(""),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false);
@@ -157,29 +146,20 @@ export function PracticeStart({
   )
     return <ErrorBox error="This simulated listing is unavailable." />;
   if (active) return <Loading />;
-  const available =
-    own.data?.slots.flatMap(({ listing }) =>
-      listing &&
-      listing.tradeEnabled &&
-      listing.status === "active" &&
-      !listing.isHidden
-        ? [listing]
-        : [],
-    ) ?? [];
-  const yourChoice = offered || available[0]?.id || "tote";
-  const ownListing = available.find((l) => l.id === yourChoice);
-  const offerItem = ownListing ?? practiceShelf[yourChoice];
+  if (kind === "trade" && user)
+    return (
+      <article className="practice-page practice-trade">
+        <PageTitle title="Make a trade offer" back={"/items/" + id} />
+        <p className="practice-note">{disclosures.trade}</p>
+        <PracticeOffer item={item} />
+      </article>
+    );
   const submit = async () => {
     if (!requireUser() || busy) return;
     setBusy(true);
     setError("");
     try {
-      const payload =
-        kind === "message"
-          ? { body }
-          : kind === "trade"
-            ? { method, offered: yourChoice }
-            : { method };
+      const payload = kind === "message" ? { body } : { method };
       const { id: session } = await api<{ id: string }>("/practice", "POST", {
         listingId: id,
         kind,
@@ -196,12 +176,7 @@ export function PracticeStart({
   return (
     <article
       className={
-        "practice-page" +
-        (kind === "purchase"
-          ? " purchase-review"
-          : kind === "trade" && user
-            ? " practice-trade"
-            : "")
+        "practice-page" + (kind === "purchase" ? " purchase-review" : "")
       }
     >
       <PageTitle
@@ -214,25 +189,7 @@ export function PracticeStart({
         }
         back={"/items/" + id}
       />
-      {kind === "trade" && user && offerItem ? (
-        <div className="exchange-spread practice-spread">
-          <section>
-            <h2>You give</h2>
-            <ExchangeObject
-              item={offerItem}
-              photo={ownListing}
-              symbol={yourChoice === "speaker" ? <Speaker /> : <ShoppingBag />}
-            />
-          </section>
-          <ExchangeMark />
-          <section>
-            <h2>You get</h2>
-            <ExchangeObject item={item} photo={item} />
-          </section>
-        </div>
-      ) : (
-        <ItemSummary item={item} />
-      )}
+      <ItemSummary item={item} />
       <p className="practice-note">{disclosures[kind]}</p>
       {!user ? (
         <button className="button" onClick={() => requireUser()}>
@@ -259,37 +216,6 @@ export function PracticeStart({
             </label>
           ) : (
             <>
-              {kind === "trade" && (
-                <>
-                  <label>
-                    Your offer
-                    <select
-                      value={yourChoice}
-                      onChange={(e) => setOffered(e.target.value)}
-                    >
-                      {available.length > 0 && (
-                        <optgroup label="Your shelf">
-                          {available.map((l) => (
-                            <option key={l.id} value={l.id}>
-                              {l.code} · {l.title} · {money(l.priceCents)}
-                            </option>
-                          ))}
-                        </optgroup>
-                      )}
-                      <optgroup label="Practice shelf">
-                        {Object.entries(practiceShelf).map(([key, l]) => (
-                          <option key={key} value={key}>
-                            {l.code} · {l.title} · {money(l.priceCents)}
-                          </option>
-                        ))}
-                      </optgroup>
-                    </select>
-                  </label>
-                  {own.error && (
-                    <ErrorBox error={own.error} retry={own.reload} />
-                  )}
-                </>
-              )}
               <DeliveryMethodPicker method={method} onChange={setMethod} />
               {kind === "purchase" && (
                 <div className="practice-total">
@@ -302,11 +228,7 @@ export function PracticeStart({
           {error && <ErrorBox error={error} />}
           <button
             className="button"
-            disabled={
-              busy ||
-              (kind === "message" && !body.trim()) ||
-              (kind === "trade" && own.loading)
-            }
+            disabled={busy || (kind === "message" && !body.trim())}
           >
             {kind === "message"
               ? "Send message"
@@ -319,6 +241,39 @@ export function PracticeStart({
     </article>
   );
 }
+function PracticeTotals({ terms }: { terms: PracticeTerms }) {
+  return (
+    <div className="practice-terms">
+      {[
+        ["You give", terms.offered, Math.max(0, terms.cashCents)],
+        ["You get", terms.requested, Math.max(0, -terms.cashCents)],
+      ].map((entry) => {
+        const [label, items, cash] = entry as [
+          string,
+          PracticeTerms["offered"],
+          number,
+        ];
+        const total = items.reduce((n, it) => n + (it.priceCents ?? 0), cash);
+        return (
+          <section key={label}>
+            <h3>
+              {label} · {money(total)}
+            </h3>
+            <ul>
+              {items.map((it) => (
+                <li key={it.id}>
+                  {it.code} · {it.title} ·{" "}
+                  {it.priceCents === null ? "Unpriced" : money(it.priceCents)}
+                </li>
+              ))}
+              {cash > 0 && <li>Cash · {money(cash)}</li>}
+            </ul>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
 type Detail = {
   session: Practice;
   listing: Listing;
@@ -326,6 +281,7 @@ type Detail = {
 };
 export function PracticeDetail({ id }: { id: string }) {
   const { user, requireUser } = useApp();
+  const [editing, setEditing] = useState(false);
   const record = useResource<Detail>(user ? "/practice/" + id : null);
   const [body, setBody] = useState(""),
     [busy, setBusy] = useState(false),
@@ -372,7 +328,7 @@ export function PracticeDetail({ id }: { id: string }) {
       "seller",
     ],
     countered: [
-      "The seller will accept your offered item if you switch to local pickup.",
+      "The seller proposes the same items and cash with local pickup.",
       "Accept pickup counteroffer",
       "accept",
     ],
@@ -454,7 +410,8 @@ export function PracticeDetail({ id }: { id: string }) {
         </>
       ) : (
         <>
-          {s.offer && (
+          {s.offer?.terms && <PracticeTotals terms={s.offer.terms} />}
+          {s.offer && !s.offer.terms && (
             <div className="practice-total">
               <span>Your offer</span>
               <strong>
@@ -488,7 +445,25 @@ export function PracticeDetail({ id }: { id: string }) {
                 )}
             </div>
           </section>
-          {next && (
+          {s.state === "countered" &&
+            (editing ? (
+              <PracticeOffer
+                item={record.data!.listing}
+                session={s}
+                onSaved={() => {
+                  setEditing(false);
+                  record.reload();
+                }}
+              />
+            ) : (
+              <button
+                className="button secondary"
+                onClick={() => setEditing(true)}
+              >
+                Change items or cash
+              </button>
+            ))}
+          {next && !editing && (
             <button
               className="button"
               disabled={busy}

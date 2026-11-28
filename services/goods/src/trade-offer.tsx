@@ -1,3 +1,4 @@
+import { OfferCash, useOfferCash } from "./offer-cash";
 import { ExchangeMark, ExchangeObject } from "./exchange-object";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
 import { ArrowUpRight, Check, Plus, PackageOpen } from "lucide-react";
@@ -55,14 +56,25 @@ export const methodLabel = {
   shipping: "Ship with card holds",
 } satisfies Record<Fulfillment, string>;
 
-function SideHeading({ title, items }: { title: string; items: Listing[] }) {
+function SideHeading({
+  title,
+  items,
+  cash = 0,
+}: {
+  title: string;
+  items: Listing[];
+  cash?: number;
+}) {
   const { cents, unpriced } = totalValue(items);
   const hasPrice = items.length > unpriced;
   return (
     <header className="swap-side-heading">
       <h3>{title}</h3>
       <span className="swap-value">
-        {hasPrice ? money(cents) : "—"}
+        {hasPrice || cash ? money(cents + cash) : "—"}
+        {cash > 0 && (
+          <small className="cash-line">Includes {money(cash)} cash</small>
+        )}
         <small>
           {unpriced > 0
             ? `${unpriced} unpriced`
@@ -89,11 +101,21 @@ export function SwapSummary({
   yours,
   theirs,
   state,
+  onRemove,
+  protectedCash = 0,
+  cash = 0,
 }: {
   yours: Listing[];
   theirs: Listing[];
   state?: string;
+  protectedCash?: number;
+  onRemove?: (id: string) => void;
+  cash?: number;
 }) {
+  const cashTotal = protectedCash
+    ? Math.sign(totalValue(theirs).cents - totalValue(yours).cents) *
+      protectedCash
+    : cash;
   return (
     <div className="swap-summary">
       <div className="swap-sides">
@@ -102,7 +124,14 @@ export function SwapSummary({
           { title: "Their items", items: theirs },
         ].map(({ title, items }) => (
           <section key={title} className="swap-side" aria-label={title}>
-            <SideHeading title={title} items={items} />
+            <SideHeading
+              title={title}
+              items={items}
+              cash={Math.max(
+                0,
+                title === "Your items" ? cashTotal : -cashTotal,
+              )}
+            />
             <ul className="swap-items">
               {items.map((item, index) => (
                 <li key={item.id}>
@@ -122,6 +151,16 @@ export function SwapSummary({
                       </>
                     )}
                   </Link>
+                  {onRemove && (
+                    <button
+                      type="button"
+                      className="text-button item-counter"
+                      aria-label={"Remove " + item.title + " in a counteroffer"}
+                      onClick={() => onRemove(item.id)}
+                    >
+                      Remove from offer
+                    </button>
+                  )}
                   {["accepted", "disputed", "completed"].includes(
                     state ?? "",
                   ) && (
@@ -148,12 +187,13 @@ export const isTradeable = (item: Listing) =>
   !item.owner.isDemo &&
   !item.isHidden;
 
-function PickerSide({
+export function PickerSide({
   title,
   items,
   selected,
   onToggle,
   codeLookup,
+  cash = 0,
   empty,
 }: {
   title: string;
@@ -161,10 +201,16 @@ function PickerSide({
   selected: Listing[];
   onToggle: (item: Listing) => void;
   codeLookup: boolean;
+  cash?: number;
   empty?: ReactNode;
 }) {
   const [code, setCode] = useState("");
   const [notice, setNotice] = useState("");
+  const codeItem = selected.find(
+    (item) =>
+      item.code.replace("-", "") ===
+      code.trim().toUpperCase().replace(/[-\s]/g, ""),
+  );
   const addCode = () => {
     const match = /^([A-Z])-?([1-3])$/.exec(
       code.trim().toUpperCase().replace(/\s/g, ""),
@@ -202,6 +248,7 @@ function PickerSide({
       <SideHeading
         title={title === "Your items" ? "You give" : "You get"}
         items={selected}
+        cash={cash}
       />
       {items.length ? (
         <>
@@ -236,6 +283,9 @@ function PickerSide({
                         </span>
                       </>
                     )}
+                    <span className="pick-action">
+                      {active ? "Included · Remove" : "Add to offer"}
+                    </span>
                   </button>
                 </li>
               );
@@ -274,6 +324,19 @@ function PickerSide({
               >
                 Add
               </button>
+              {codeItem && (
+                <button
+                  type="button"
+                  className="text-button"
+                  onClick={() => {
+                    onToggle(codeItem);
+                    setCode("");
+                    setNotice(codeItem.code + " removed.");
+                  }}
+                >
+                  Remove
+                </button>
+              )}
             </div>
           )}
           {codeLookup && notice && (
@@ -299,6 +362,7 @@ export function TradeComposer({
   theirListing,
   yourListing,
   trade,
+  excludedId,
   other: participant,
   onClose,
   onUpdate,
@@ -307,6 +371,7 @@ export function TradeComposer({
   theirListing?: Listing;
   yourListing?: Listing;
   trade?: Trade;
+  excludedId?: string;
   other?: Profile;
   onClose: () => void;
   onUpdate?: (trade: Trade) => void;
@@ -323,16 +388,17 @@ export function TradeComposer({
   );
   const options = useResource<TradeOptions>("/trade-options");
   const [codeLookup, setCodeLookup] = useState(false);
-  const compareRef = useRef<HTMLDivElement>(null);
   const [ownIds, setOwnIds] = useState<string[]>(
     () =>
-      original?.yours.map((item) => item.id) ??
-      (yourListing ? [yourListing.id] : []),
+      original?.yours
+        .filter((item) => item.id !== excludedId)
+        .map((item) => item.id) ?? (yourListing ? [yourListing.id] : []),
   );
   const [theirIds, setTheirIds] = useState<string[]>(
     () =>
-      original?.theirs.map((item) => item.id) ??
-      (requested ? [requested.id] : []),
+      original?.theirs
+        .filter((item) => item.id !== excludedId)
+        .map((item) => item.id) ?? (requested ? [requested.id] : []),
   );
   const [method, setMethod] = useState<Fulfillment>(
     trade?.fulfillment ?? "meetup",
@@ -343,6 +409,10 @@ export function TradeComposer({
       ? (trade.cashDifferenceCents / 100).toFixed(2)
       : "",
   );
+  const cash = useOfferCash(
+    (trade?.agreedCashCents ?? 0) * (trade?.sender.id === user?.id ? 1 : -1),
+  );
+  const negotiated = method === "shipping" ? 0 : cash.cents;
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   const [sendError, setSendError] = useState("");
@@ -369,6 +439,10 @@ export function TradeComposer({
     (/^\d+(?:\.\d{1,2})?$/.test(cashAmount) &&
       cashCents >= 50 &&
       cashCents <= difference);
+  const totalCash =
+    hasCashAdjustment && validCash
+      ? Math.sign(otherValue.cents - ownValue.cents) * cashCents
+      : negotiated;
   const canHold = Boolean(
     options.data?.shipping &&
     yours.length &&
@@ -383,6 +457,7 @@ export function TradeComposer({
     theirs.length &&
     !staleItems &&
     validCash &&
+    (method === "shipping" || cash.valid) &&
     (method !== "shipping" || canHold),
   );
   const reload = () => {
@@ -409,6 +484,7 @@ export function TradeComposer({
       offeredListingIds: yours.map((item) => item.id),
       requestedListingIds: theirs.map((item) => item.id),
       fulfillment: method,
+      ...(negotiated ? { agreedCashCents: negotiated } : {}),
       ...(hasCashAdjustment ? { cashAdjustmentCents: cashCents } : {}),
       message: note.trim(),
       ...(trade ? { expectedRevision: trade.revision } : {}),
@@ -499,11 +575,12 @@ export function TradeComposer({
                   </button>
                 </div>
               )}
-              <div className="swap-sides exchange-spread" ref={compareRef}>
+              <div className="swap-sides exchange-spread">
                 <PickerSide
                   codeLookup={codeLookup}
                   title="Your items"
                   items={mine}
+                  cash={Math.max(0, totalCash)}
                   selected={yours}
                   onToggle={(item) => toggle(item, ownIds, setOwnIds)}
                   empty={
@@ -531,6 +608,7 @@ export function TradeComposer({
                   codeLookup={codeLookup}
                   title="Their items"
                   items={partner}
+                  cash={Math.max(0, -totalCash)}
                   selected={theirs}
                   onToggle={(item) => toggle(item, theirIds, setTheirIds)}
                   empty="This seller has no available trade listings."
@@ -543,26 +621,23 @@ export function TradeComposer({
                   className="code-lookup-toggle text-button"
                   type="button"
                   aria-expanded={codeLookup}
-                  onClick={() => {
-                    setCodeLookup(!codeLookup);
-                    if (!codeLookup)
-                      requestAnimationFrame(() =>
-                        compareRef.current
-                          ?.querySelector<HTMLInputElement>(".swap-code input")
-                          ?.focus(),
-                      );
-                  }}
+                  onClick={() => setCodeLookup(!codeLookup)}
                 >
                   {codeLookup ? "Hide shelf codes" : "Find by shelf code"}
                 </button>
+              )}
+              {mine.length > 0 && method !== "shipping" && (
+                <OfferCash cash={cash} />
               )}
               {yours.length > 0 && theirs.length > 0 && (
                 <p className="swap-value-note">
                   {ownValue.unpriced || otherValue.unpriced
                     ? "Some items have no listed value."
-                    : difference
-                      ? "Listed values differ by " + money(difference) + "."
-                      : "Both sides have the same listed value."}{" "}
+                    : totalCash
+                      ? "Totals include the proposed cash."
+                      : difference
+                        ? "Listed values differ by " + money(difference) + "."
+                        : "Both sides have the same listed value."}{" "}
                   Values come from the listings.
                 </p>
               )}

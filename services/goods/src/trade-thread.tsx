@@ -231,6 +231,8 @@ export function TradeThread({
                   <time>{time(value.createdAt)}</time>
                 </summary>
                 <SwapSummary
+                  protectedCash={proposal.cashDifferenceCents}
+                  cash={(proposal.agreedCashCents ?? 0) * (mine ? 1 : -1)}
                   yours={mine ? proposal.offered : proposal.requested}
                   theirs={mine ? proposal.requested : proposal.offered}
                 />

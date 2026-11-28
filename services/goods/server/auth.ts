@@ -208,6 +208,7 @@ export async function migrate(
       [13, "./013-saved-searches.sql"],
       [14, "./014-catalog-practice.sql"],
       [15, "./015-catalog-retirement.sql"],
+      [16, "./016-offer-cash.sql"],
     ] as const) {
       const current = await lock.query(
         "SELECT version FROM goods_migrations WHERE version=$1",

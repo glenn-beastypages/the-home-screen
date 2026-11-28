@@ -37,6 +37,7 @@ const offerFields = {
   clientRequestId: clientKey,
   message: z.string().trim().max(2000).optional(),
   fulfillment: fulfillment.default("meetup"),
+  agreedCashCents: z.number().int().min(-500000).max(500000).optional(),
   balanceValues: z.boolean().default(false),
   cashAdjustmentCents: z.number().int().min(50).max(maxShippedValue).optional(),
 };
@@ -191,7 +192,14 @@ function shippingDifference(
   balance: boolean,
   shippingEnabled: boolean,
   adjustment?: number,
+  agreedCash = 0,
 ) {
+  if (method === "shipping" && agreedCash)
+    fail(
+      400,
+      "Use the card-hold adjustment for protected shipping.",
+      "INVALID_CASH_ADJUSTMENT",
+    );
   if (method !== "shipping") {
     if (balance || adjustment !== undefined)
       fail(
@@ -249,6 +257,7 @@ async function recordProposal(
     requested: Awaited<ReturnType<typeof snapshotItems>>;
     fulfillment: z.infer<typeof fulfillment>;
     cashDifferenceCents: number;
+    agreedCashCents: number;
     revision: number;
   },
 ) {
@@ -348,6 +357,7 @@ export async function serializeTrade(
     state: r.state,
     fulfillment: r.fulfillment,
     cashDifferenceCents: r.cash_difference_cents,
+    agreedCashCents: r.agreed_cash_cents,
     createdAt: r.created_at.toISOString(),
     expiresAt: r.expires_at.toISOString(),
     confirmedBy: r.confirmed_by,
@@ -455,6 +465,9 @@ export function registerTrades(
             body.message ?? "",
             body.fulfillment,
             body.balanceValues,
+            ...(body.agreedCashCents
+              ? [{ agreedCashCents: body.agreedCashCents }]
+              : []),
             ...(body.cashAdjustmentCents !== undefined
               ? [body.cashAdjustmentCents]
               : []),
@@ -465,6 +478,9 @@ export function registerTrades(
             body.message ?? "",
             ...(body.fulfillment !== "meetup" || body.balanceValues
               ? [body.fulfillment, body.balanceValues]
+              : []),
+            ...(body.agreedCashCents
+              ? [{ agreedCashCents: body.agreedCashCents }]
               : []),
             ...(body.cashAdjustmentCents !== undefined
               ? [body.cashAdjustmentCents]
@@ -521,6 +537,7 @@ export function registerTrades(
           body.balanceValues,
           shippingEnabled,
           body.cashAdjustmentCents,
+          body.agreedCashCents,
         );
         if (modern) {
           const duplicate = (
@@ -544,8 +561,8 @@ export function registerTrades(
           `INSERT INTO trade_offers
            (id,sender_id,recipient_id,offered_id,requested_id,offered_version,requested_version,
             offered_snapshot,requested_snapshot,client_request_id,request_hash,fulfillment,cash_difference_cents,
-            offered_bundle,requested_bundle,item_ids,proposed_by,plan_required)
-           VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$2,$17)`,
+            offered_bundle,requested_bundle,item_ids,proposed_by,plan_required,agreed_cash_cents)
+           VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$2,$17,$18)`,
           [
             tradeId,
             userId,
@@ -564,6 +581,7 @@ export function registerTrades(
             JSON.stringify(requested),
             itemIds,
             true,
+            body.agreedCashCents ?? 0,
           ],
         );
         const conversation = await createConversation(
@@ -578,6 +596,7 @@ export function registerTrades(
           requested,
           fulfillment: body.fulfillment,
           cashDifferenceCents: cash,
+          agreedCashCents: body.agreedCashCents ?? 0,
           revision: 1,
         });
         await addOfferMessage(
@@ -709,8 +728,12 @@ export function registerTrades(
           body.balanceValues,
           shippingEnabled,
           body.cashAdjustmentCents,
+          body.agreedCashCents,
         );
+        const agreedCash =
+          (body.agreedCashCents ?? 0) * (trade.sender_id === user ? 1 : -1);
         if (
+          trade.agreed_cash_cents === agreedCash &&
           trade.fulfillment === body.fulfillment &&
           trade.cash_difference_cents === cash &&
           itemIds.length === trade.item_ids.length &&
@@ -718,14 +741,14 @@ export function registerTrades(
         )
           fail(
             400,
-            "Change the items or exchange method to send a counteroffer. You can also send a message.",
+            "Change the items, cash or exchange method to send a counteroffer. You can also send a message.",
             "UNCHANGED_OFFER",
           );
         const revision = trade.revision + 1;
         await db.query(
           `UPDATE trade_offers SET offered_id=$2,requested_id=$3,offered_version=$4,requested_version=$5,
            offered_snapshot=$6,requested_snapshot=$7,offered_bundle=$8,requested_bundle=$9,item_ids=$10,
-           fulfillment=$11,cash_difference_cents=$12,proposed_by=$13,revision=$14,plan_required=true,
+           fulfillment=$11,cash_difference_cents=$12,proposed_by=$13,revision=$14,agreed_cash_cents=$15,plan_required=true,
            expires_at=now()+interval '7 days',updated_at=now() WHERE id=$1`,
           [
             tradeId,
@@ -742,6 +765,7 @@ export function registerTrades(
             cash,
             user,
             revision,
+            agreedCash,
           ],
         );
         await recordProposal(db, tradeId, user, "countered", {
@@ -749,6 +773,7 @@ export function registerTrades(
           requested,
           fulfillment: body.fulfillment,
           cashDifferenceCents: cash,
+          agreedCashCents: agreedCash,
           revision,
         });
         const conversation = await createConversation(

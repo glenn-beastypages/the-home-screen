@@ -2853,3 +2853,133 @@ button:focus-visible {
     display: none;
   }
 }
+
+.offer-cash {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: start;
+  margin-block: 0.75rem;
+}
+.offer-cash label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 650;
+  flex: 1 1 9rem;
+}
+.offer-cash input,
+.offer-cash select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  font: inherit;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--line);
+  background: var(--paper, white);
+  color: inherit;
+}
+.offer-cash small,
+.swap-side-heading .cash-line {
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.pick-action {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 0.2rem;
+}
+.practice-bundle .swap-side {
+  min-width: 0;
+}
+.practice-bundle .swap-code {
+  display: flex;
+  flex-wrap: wrap;
+}
+.practice-bundle .swap-code input {
+  flex: 1 1 4rem;
+}
+.practice-bundle .swap-picker-list {
+  max-height: 22rem;
+  overflow-y: auto;
+}
+.practice-bundle .swap-choice {
+  width: 100%;
+}
+.practice-bundle .exchange-mark {
+  align-self: start;
+}
+.practice-terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.practice-terms ul {
+  padding-left: 1rem;
+}
+.item-counter {
+  margin: 0.1rem 0.5rem 0.45rem;
+  text-decoration: underline;
+}
+
+.swap-choice:not(.exchange-lead) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 3px 5px;
+}
+.swap-choice:not(.exchange-lead) .item-photo {
+  grid-row: 1 / 3;
+}
+.swap-choice:not(.exchange-lead) .swap-item-text {
+  grid-column: 2;
+  overflow-wrap: break-word;
+}
+.swap-choice:not(.exchange-lead) .swap-choice-icon {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+.swap-choice:not(.exchange-lead) .pick-action {
+  grid-column: 2;
+  text-align: left;
+  font-size: 0.68rem;
+  padding: 0;
+}
+.practice-bundle .swap-side-heading {
+  justify-content: start;
+  gap: 0.25rem;
+}
+.practice-bundle .swap-value {
+  flex-wrap: wrap;
+}
+.practice-bundle .swap-code input {
+  font-size: 16px;
+  padding: 0.4rem;
+}
+.practice-bundle > .button:last-child {
+  position: sticky;
+  bottom: calc(55px + env(safe-area-inset-bottom));
+  z-index: 2;
+}
+@media (max-width: 480px) {
+  .swap-choice:not(.exchange-lead) {
+    grid-template-columns: minmax(0, 1fr) 21px;
+  }
+  .swap-choice:not(.exchange-lead) .item-photo {
+    display: none;
+  }
+  .swap-choice:not(.exchange-lead) .swap-item-text,
+  .swap-choice:not(.exchange-lead) .pick-action {
+    grid-column: 1;
+  }
+  .swap-choice:not(.exchange-lead) .swap-choice-icon {
+    grid-column: 2;
+  }
+  .practice-bundle .exchange-spread {
+    padding-inline: 0;
+  }
+}
+.swap-composer-body > .offer-cash {
+  margin-inline: clamp(12px, 3vw, 22px);
+}
