@@ -130,7 +130,9 @@ export function OfferCash({
               ? "Enter $0.01 to " + money(maxCashCents) + "."
               : simulated
                 ? "Practice only. No payment is made."
-                : "Pay your trade partner in person at pickup. BSTY does not collect this amount."}
+                : cash.direction > 0
+                  ? "You pay your partner at pickup."
+                  : "Your partner pays you at pickup."}
           </small>
         </label>
       )}

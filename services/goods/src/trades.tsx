@@ -9,7 +9,15 @@ import {
   Flag,
   MessageCircle,
 } from "lucide-react";
-import { api, ApiError, requestId, time, type Page, type Trade } from "./api";
+import {
+  api,
+  ApiError,
+  money,
+  requestId,
+  time,
+  type Page,
+  type Trade,
+} from "./api";
 import {
   Avatar,
   Dialog,
@@ -46,7 +54,7 @@ function statusText(trade: Trade, userId: string) {
         ? "Cancellation requested"
         : "Exchange in progress";
     case "completed":
-      return "Completed";
+      return "Trade complete";
     case "disputed":
       return "Under review";
     case "invalidated":
@@ -148,7 +156,7 @@ function TradeList({ tab, userId }: { tab: string; userId: string }) {
             }
             body={
               tab === "open"
-                ? "Pick an item you want and offer something from your shelf."
+                ? "Offer one of your listings for an item you want."
                 : ""
             }
             action={{
@@ -373,6 +381,18 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
     (!protectedShipping || shipping.data?.canConfirm);
   const arranged = trade.fulfillment === "arranged_shipping";
   const method = methodLabel[trade.fulfillment];
+  const yourCash =
+    (trade.agreedCashCents ?? 0) * (userId === trade.sender.id ? 1 : -1);
+  let receiptInstructions = actionCopy.confirm.body;
+  if (protectedShipping) {
+    receiptInstructions =
+      "Check the parcel first. When both of you confirm, BSTY settles the agreed cash difference and releases the remaining holds.";
+  } else if (trade.fulfillment === "meetup" && yourCash) {
+    receiptInstructions =
+      yourCash > 0
+        ? `Confirm after checking your items and giving your partner ${money(yourCash)} in cash.`
+        : `Confirm after checking your items and receiving ${money(-yourCash)} in cash.`;
+  }
 
   function choose(name: Action) {
     setReason("");
@@ -424,7 +444,14 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
 
   return (
     <div className="swap-page">
-      <Link className="swap-back" to="/trades">
+      <Link
+        className="swap-back"
+        to={
+          pending || accepted || trade.state === "disputed"
+            ? "/trades"
+            : "/trades?tab=history"
+        }
+      >
         <ArrowLeft size={16} /> Trades
       </Link>
       <header className="swap-workspace-heading">
@@ -455,9 +482,11 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               <h2>
                 {pending
                   ? "Current offer"
-                  : accepted || completed
-                    ? "Agreed items"
-                    : "Trade items"}
+                  : accepted || trade.state === "disputed"
+                    ? "Reserved items"
+                    : completed
+                      ? "Items exchanged"
+                      : "Trade items"}
               </h2>
               {pending && (
                 <span>
@@ -470,6 +499,7 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               yours={yours}
               theirs={theirs}
               state={trade.state}
+              fulfillment={trade.fulfillment}
               protectedCash={trade.cashDifferenceCents}
               onRemove={
                 pending && incoming
@@ -479,10 +509,7 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
                     }
                   : undefined
               }
-              cash={
-                (trade.agreedCashCents ?? 0) *
-                (userId === trade.sender.id ? 1 : -1)
-              }
+              cash={yourCash}
             />
             {protectedShipping && pending && (
               <ShippingTerms
@@ -531,7 +558,7 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
                 )}
               </div>
             )}
-            {trade.conversationId && (
+            {trade.conversationId && !completed && (
               <div className="swap-controls swap-jump-row">
                 <a
                   href="#trade-conversation"
@@ -568,60 +595,59 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
                 }}
               />
             )}
-          {(accepted || completed) && (
+          {accepted && (
             <section className="swap-receipt" aria-label="Receipt confirmation">
-              <div className="swap-section-heading">
-                <Check size={19} aria-hidden />
-                <h2>{completed ? "Trade complete" : "Confirm receipt"}</h2>
-              </div>
-              <div className="swap-confirmations">
-                <span>
-                  {confirmed ? "✓ You confirmed" : "You · awaiting receipt"}
-                </span>
-                <span>
-                  {theirReceipt
-                    ? `✓ ${other.name} confirmed`
-                    : `${other.name} · awaiting receipt`}
-                </span>
-              </div>
-              {accepted && (
-                <div className="swap-controls">
-                  {canConfirm && (
-                    <button
-                      className="button"
-                      onClick={() => choose("confirm")}
-                    >
-                      I received my items
-                    </button>
-                  )}
-                  {arranged &&
-                    planAgreed &&
-                    !canConfirm &&
-                    !confirmed &&
-                    !cancelRequested && (
-                      <span className="swap-subtle">
-                        Add tracking for both parcels to confirm receipt.
-                      </span>
-                    )}
-                  {canCancel && (
-                    <button
-                      className="text-button"
-                      onClick={() => choose("cancel")}
-                    >
-                      {cancelRequested
-                        ? "Agree to cancel"
-                        : "Request cancellation"}
-                    </button>
-                  )}
-                  <button
-                    className="text-button"
-                    disabled={Boolean(shipping.data?.resolving)}
-                    onClick={() => choose("dispute")}
-                  >
-                    <Flag size={15} /> Report a problem
-                  </button>
+              {(canConfirm || confirmed || theirReceipt) && (
+                <div className="swap-section-heading">
+                  <Check size={19} aria-hidden />
+                  <h2>{confirmed ? "Receipt status" : "Confirm receipt"}</h2>
                 </div>
               )}
+              {(confirmed || theirReceipt) && (
+                <div className="swap-confirmations">
+                  <span>
+                    {confirmed ? "✓ You confirmed" : "You · awaiting receipt"}
+                  </span>
+                  <span>
+                    {theirReceipt
+                      ? `✓ ${other.name} confirmed`
+                      : `${other.name} · awaiting receipt`}
+                  </span>
+                </div>
+              )}
+              <div className="swap-controls">
+                {canConfirm && (
+                  <button className="button" onClick={() => choose("confirm")}>
+                    I received my items
+                  </button>
+                )}
+                {arranged &&
+                  planAgreed &&
+                  !canConfirm &&
+                  !confirmed &&
+                  !cancelRequested && (
+                    <span className="swap-subtle">
+                      Add tracking for both parcels to confirm receipt.
+                    </span>
+                  )}
+                {canCancel && (
+                  <button
+                    className="text-button"
+                    onClick={() => choose("cancel")}
+                  >
+                    {cancelRequested
+                      ? "Agree to cancel"
+                      : "Request cancellation"}
+                  </button>
+                )}
+                <button
+                  className="text-button"
+                  disabled={Boolean(shipping.data?.resolving)}
+                  onClick={() => choose("dispute")}
+                >
+                  <Flag size={15} /> Report a problem
+                </button>
+              </div>
             </section>
           )}
           {!pending && !accepted && !completed && (
@@ -654,8 +680,8 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
           }}
         >
           <p className="muted">
-            {protectedShipping && action.name === "confirm"
-              ? "Confirm after checking the parcel. Once you both confirm, BSTY settles any agreed cash difference and releases the rest of the holds."
+            {action.name === "confirm"
+              ? receiptInstructions
               : actionCopy[action.name].body}
           </p>
           {action.name === "dispute" && (

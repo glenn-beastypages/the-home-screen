@@ -55,37 +55,53 @@ function SideHeading({
   title,
   items,
   cash = 0,
+  summary,
 }: {
   title: string;
   items: Listing[];
   cash?: number;
+  summary?: "single" | "bundle";
 }) {
   const { cents, unpriced } = totalValue(items);
   const hasPrice = items.length > unpriced;
   return (
-    <header className="swap-side-heading">
+    <header
+      className={
+        "swap-side-heading" +
+        (summary === "single" ? " single-item-heading" : "")
+      }
+    >
       <h3>{title}</h3>
-      <span className="swap-value">
-        {hasPrice || cash ? money(cents + cash) : "—"}
-        {cash > 0 && (
-          <small className="cash-line">Includes {money(cash)} cash</small>
-        )}
-        <small>
-          {unpriced > 0
-            ? `${unpriced} unpriced`
-            : `${items.length} ${items.length === 1 ? "item" : "items"}`}
-        </small>
-      </span>
+      {summary !== "single" && (
+        <span className="swap-value">
+          {hasPrice || cash ? money(cents + cash) : "—"}
+          {!summary && cash > 0 && (
+            <small className="cash-line">Includes {money(cash)} cash</small>
+          )}
+          <small>
+            {unpriced > 0
+              ? `${unpriced} unpriced`
+              : `${items.length} ${items.length === 1 ? "item" : "items"}`}
+          </small>
+        </span>
+      )}
     </header>
   );
 }
 
-function ItemText({ item }: { item: Listing }) {
+function ItemText({
+  item,
+  showCode = false,
+}: {
+  item: Listing;
+  showCode?: boolean;
+}) {
   return (
     <span className="swap-item-text">
       <strong>{item.title}</strong>
       <small>
-        {item.code} · {item.condition} ·{" "}
+        {showCode && item.code + " · "}
+        {item.condition} ·{" "}
         {item.priceCents === null ? "Unpriced" : money(item.priceCents)}
       </small>
     </span>
@@ -96,6 +112,7 @@ export function SwapSummary({
   yours,
   theirs,
   state,
+  fulfillment,
   onRemove,
   protectedCash = 0,
   cash = 0,
@@ -103,6 +120,7 @@ export function SwapSummary({
   yours: Listing[];
   theirs: Listing[];
   state?: string;
+  fulfillment: Fulfillment;
   protectedCash?: number;
   onRemove?: (id: string) => void;
   cash?: number;
@@ -113,6 +131,21 @@ export function SwapSummary({
     : cash;
   return (
     <div className="swap-summary">
+      {cashTotal !== 0 && (
+        <p className="swap-cash-term">
+          <strong>
+            {fulfillment === "meetup"
+              ? "Cash at pickup"
+              : protectedCash
+                ? "Protected cash"
+                : "Proposed cash"}
+          </strong>
+          <span>
+            {money(Math.abs(cashTotal))} from{" "}
+            {cashTotal > 0 ? "you" : "your partner"}
+          </span>
+        </p>
+      )}
       <div className="swap-sides">
         {[
           { title: "Your items", items: yours },
@@ -121,6 +154,9 @@ export function SwapSummary({
           <section key={title} className="swap-side" aria-label={title}>
             <SideHeading
               title={title}
+              summary={
+                yours.length > 1 || theirs.length > 1 ? "bundle" : "single"
+              }
               items={items}
               cash={Math.max(
                 0,
@@ -146,7 +182,7 @@ export function SwapSummary({
                       </>
                     )}
                   </Link>
-                  {onRemove && (
+                  {onRemove && items.length > 1 && (
                     <button
                       type="button"
                       className="text-button item-counter"
@@ -156,22 +192,19 @@ export function SwapSummary({
                       Remove from offer
                     </button>
                   )}
-                  {["accepted", "disputed", "completed"].includes(
-                    state ?? "",
-                  ) && (
-                    <span
-                      className={`swap-item-state status-${state === "completed" ? "traded" : "reserved"}`}
-                    >
-                      {state === "completed" ? "Traded" : "Reserved"}
-                    </span>
-                  )}
                 </li>
               ))}
             </ul>
           </section>
         ))}
       </div>
-      <p className="swap-value-note">Estimated value from listing prices</p>
+      {(yours.length > 1 || theirs.length > 1) && (
+        <p className="swap-value-note">
+          {cashTotal
+            ? "Totals include listed values and cash."
+            : "Totals use listed values."}
+        </p>
+      )}
     </div>
   );
 }
@@ -267,19 +300,20 @@ export function PickerSide({
                       <ExchangeObject
                         item={item}
                         photo={item}
+                        showCode={codeLookup}
                         selected={active}
                       />
                     ) : (
                       <>
                         <Photo listing={item} />
-                        <ItemText item={item} />
+                        <ItemText item={item} showCode={codeLookup} />
                         <span className="swap-choice-icon">
                           {active ? <Check size={15} /> : <Plus size={15} />}
                         </span>
                       </>
                     )}
                     <span className="pick-action">
-                      {active ? "Included · Remove" : "Add to offer"}
+                      {active ? "Remove" : "Add to offer"}
                     </span>
                   </button>
                 </li>
@@ -625,18 +659,9 @@ export function TradeComposer({
               {mine.length > 0 && !staleItems && method === "meetup" && (
                 <OfferCash cash={cash} yours={yours} theirs={theirs} />
               )}
-              {yours.length > 0 && theirs.length > 0 && (
+              {(ownValue.unpriced > 0 || otherValue.unpriced > 0) && (
                 <p className="swap-value-note">
-                  {ownValue.unpriced || otherValue.unpriced
-                    ? "Some items have no listed value."
-                    : totalCash
-                      ? "Totals include the proposed cash."
-                      : difference
-                        ? method === "meetup"
-                          ? ""
-                          : "Listed values differ by " + money(difference) + "."
-                        : "Both sides have the same listed value."}{" "}
-                  Values come from the listings.
+                  Unpriced items are excluded from totals.
                 </p>
               )}
               {mine.length > 0 && interestItem && !yours.length && (
@@ -767,7 +792,6 @@ export function TradeComposer({
                         ? "Choose what you’ll give."
                         : "Choose what you’d like to get."}
               </strong>
-              {ready && <small>They can accept, counter, or decline.</small>}
             </span>
             {!mine.length && interestItem ? (
               <button

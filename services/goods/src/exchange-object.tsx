@@ -14,6 +14,7 @@ export function ExchangeObject({
   item,
   photo,
   selected,
+  showCode = false,
   symbol,
 }: {
   item: {
@@ -24,6 +25,7 @@ export function ExchangeObject({
   };
   photo?: Listing;
   selected?: boolean;
+  showCode?: boolean;
   symbol?: ReactNode;
 }) {
   return (
@@ -40,7 +42,7 @@ export function ExchangeObject({
             {symbol || <PackageOpen size={52} strokeWidth={1.4} />}
           </span>
         )}
-        <span className="shelf-ticket">Shelf {item.code}</span>
+        {showCode && <span className="shelf-ticket">Shelf {item.code}</span>}
         {selected !== undefined && (
           <span className="exchange-check" aria-hidden="true">
             {selected ? <Check size={17} /> : <Plus size={17} />}

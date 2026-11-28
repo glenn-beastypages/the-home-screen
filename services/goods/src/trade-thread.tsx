@@ -47,6 +47,7 @@ export function TradeThread({
   const [messages, setMessages] = useState<Message[]>([]);
   const [next, setNext] = useState<string | null>(null);
   const [message, setMessage] = useState("");
+  const [showHistory, setShowHistory] = useState(false);
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [older, setOlder] = useState(false);
@@ -159,8 +160,10 @@ export function TradeThread({
         : actor === trade.recipient.id
           ? trade.recipient.name
           : null;
+  const completed = trade.state === "completed";
+  const events = completed && !showHistory ? [] : trade.events;
   const timeline = [
-    ...trade.events.map((event) => ({ type: "event" as const, value: event })),
+    ...events.map((event) => ({ type: "event" as const, value: event })),
     ...messages.map((message) => ({
       type: "message" as const,
       value: message,
@@ -171,9 +174,22 @@ export function TradeThread({
     <section className="swap-thread" aria-labelledby="trade-conversation">
       <header className="swap-section-heading">
         <h2 id="trade-conversation">Conversation</h2>
-        <span>Private</span>
+        {completed && trade.events.length > 0 ? (
+          <button
+            type="button"
+            className="text-button"
+            aria-expanded={showHistory}
+            aria-controls="trade-log"
+            onClick={() => setShowHistory(!showHistory)}
+          >
+            {showHistory ? "Hide trade history" : "Show trade history"}
+          </button>
+        ) : (
+          <span>Private</span>
+        )}
       </header>
       <div
+        id="trade-log"
         ref={log}
         onScroll={(event) => {
           const el = event.currentTarget;
@@ -186,7 +202,7 @@ export function TradeThread({
       >
         {loading && <Loading />}
         {readError && <ErrorBox error={readError} />}
-        {!loading && !timeline.length && !readError && (
+        {!completed && !loading && !timeline.length && !readError && (
           <p className="swap-subtle">Start the conversation with a message.</p>
         )}
         {next && (
@@ -231,6 +247,7 @@ export function TradeThread({
                   <time>{time(value.createdAt)}</time>
                 </summary>
                 <SwapSummary
+                  fulfillment={proposal.fulfillment}
                   protectedCash={proposal.cashDifferenceCents}
                   cash={(proposal.agreedCashCents ?? 0) * (mine ? 1 : -1)}
                   yours={mine ? proposal.offered : proposal.requested}

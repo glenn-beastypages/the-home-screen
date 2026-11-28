@@ -229,18 +229,26 @@
 .swap-items li + li {
   border-top: 1px solid var(--line);
 }
-.swap-item-state {
-  display: inline-block;
-  margin: 0 0 6px 8px;
-  padding: 2px 4px;
-  font-size: 10px;
-  font-weight: 700;
+.swap-side-heading.single-item-heading {
+  min-height: 0;
+  padding-block: 10px;
 }
-.swap-item-state.status-reserved {
+.swap-cash-term {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin: 0;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
   background: var(--accent-soft);
+  font-size: 14px;
 }
-.swap-item-state.status-traded {
-  background: var(--soft);
+.swap-thread .swap-section-heading > button {
+  margin-left: auto;
+}
+.swap-thread .swap-log:empty {
+  display: none;
 }
 .swap-value-note {
   margin: 0;
