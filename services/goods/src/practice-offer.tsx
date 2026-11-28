@@ -87,12 +87,9 @@ export function PracticeOffer({
     wants = theirs.filter((it) => requested.includes(it.id));
   const toggle = (ids: string[], id: string) =>
     ids.includes(id) ? ids.filter((key) => key !== id) : [...ids, id];
-  const ready =
-    !!yours.length &&
-    !!wants.length &&
-    yours.length === ownIds.length &&
-    wants.length === requested.length &&
-    cash.valid;
+  const staleItems =
+    yours.length !== ownIds.length || wants.length !== requested.length;
+  const ready = !!yours.length && !!wants.length && !staleItems && cash.valid;
   return (
     <form
       className="form practice-bundle"
@@ -151,8 +148,7 @@ export function PracticeOffer({
           cash={Math.max(0, -cash.cents)}
         />
       </div>
-      {(yours.length !== ownIds.length ||
-        wants.length !== requested.length) && (
+      {staleItems && (
         <button
           type="button"
           className="text-button"
@@ -168,7 +164,9 @@ export function PracticeOffer({
         Totals use listing prices.
         {!owned.length && " Sample items are available on your practice shelf."}
       </small>
-      <OfferCash cash={cash} simulated />
+      {!staleItems && (
+        <OfferCash cash={cash} yours={yours} theirs={wants} simulated />
+      )}
       <DeliveryMethodPicker method={method} onChange={setMethod} />
       {error && <ErrorBox error={error} />}
       <button className="button" disabled={!ready || busy}>

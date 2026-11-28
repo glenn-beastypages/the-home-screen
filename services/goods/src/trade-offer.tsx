@@ -1,4 +1,4 @@
-import { OfferCash, useOfferCash } from "./offer-cash";
+import { OfferCash, useOfferCash, totalValue } from "./offer-cash";
 import { ExchangeMark, ExchangeObject } from "./exchange-object";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
 import { ArrowUpRight, Check, Plus, PackageOpen } from "lucide-react";
@@ -29,12 +29,7 @@ import {
 } from "./ui";
 import { ShippingTerms, type TradeOptions } from "./shipping";
 
-export function totalValue(items: Listing[]) {
-  return {
-    cents: items.reduce((total, item) => total + (item.priceCents ?? 0), 0),
-    unpriced: items.filter((item) => item.priceCents === null).length,
-  };
-}
+export { totalValue } from "./offer-cash";
 
 export function tradeSides(trade: Trade, userId: string) {
   return trade.sender.id === userId
@@ -443,15 +438,16 @@ export function TradeComposer({
     hasCashAdjustment && validCash
       ? Math.sign(otherValue.cents - ownValue.cents) * cashCents
       : negotiated;
+  const staleItems =
+    ownIds.length !== yours.length || theirIds.length !== theirs.length;
   const canHold = Boolean(
     options.data?.shipping &&
+    !staleItems &&
     yours.length &&
     theirs.length &&
     [...yours, ...theirs].every((item) => (item.priceCents ?? 0) >= 50) &&
     Math.max(ownValue.cents, otherValue.cents) <= options.data.maxShippedValue,
   );
-  const staleItems =
-    ownIds.length !== yours.length || theirIds.length !== theirs.length;
   const ready = Boolean(
     yours.length &&
     theirs.length &&
@@ -626,8 +622,8 @@ export function TradeComposer({
                   {codeLookup ? "Hide shelf codes" : "Find by shelf code"}
                 </button>
               )}
-              {mine.length > 0 && method === "meetup" && (
-                <OfferCash cash={cash} />
+              {mine.length > 0 && !staleItems && method === "meetup" && (
+                <OfferCash cash={cash} yours={yours} theirs={theirs} />
               )}
               {yours.length > 0 && theirs.length > 0 && (
                 <p className="swap-value-note">
@@ -636,7 +632,9 @@ export function TradeComposer({
                     : totalCash
                       ? "Totals include the proposed cash."
                       : difference
-                        ? "Listed values differ by " + money(difference) + "."
+                        ? method === "meetup"
+                          ? ""
+                          : "Listed values differ by " + money(difference) + "."
                         : "Both sides have the same listed value."}{" "}
                   Values come from the listings.
                 </p>
@@ -706,8 +704,10 @@ export function TradeComposer({
                           }}
                         />
                         {ownValue.cents < otherValue.cents
-                          ? "Add cash to my offer"
-                          : "Request cash to balance the trade"}
+                          ? "Add cash to my offer · " + money(difference)
+                          : "Request " +
+                            money(difference) +
+                            " to balance the trade"}
                       </label>
                     )}
                     {hasCashAdjustment && (
