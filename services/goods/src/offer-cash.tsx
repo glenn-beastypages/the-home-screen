@@ -62,7 +62,7 @@ export function OfferCash({
               ? "Enter $0.01 to " + money(500000) + "."
               : simulated
                 ? "Practice only. No payment is made."
-                : "Settle this amount with your trade partner. BSTY won’t collect it."}
+                : "Pay your trade partner in person at pickup. BSTY does not collect this amount."}
           </small>
         </label>
       )}

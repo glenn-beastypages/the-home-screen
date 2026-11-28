@@ -412,7 +412,7 @@ export function TradeComposer({
   const cash = useOfferCash(
     (trade?.agreedCashCents ?? 0) * (trade?.sender.id === user?.id ? 1 : -1),
   );
-  const negotiated = method === "shipping" ? 0 : cash.cents;
+  const negotiated = method === "meetup" ? cash.cents : 0;
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   const [sendError, setSendError] = useState("");
@@ -457,7 +457,7 @@ export function TradeComposer({
     theirs.length &&
     !staleItems &&
     validCash &&
-    (method === "shipping" || cash.valid) &&
+    (method !== "meetup" || cash.valid) &&
     (method !== "shipping" || canHold),
   );
   const reload = () => {
@@ -626,7 +626,7 @@ export function TradeComposer({
                   {codeLookup ? "Hide shelf codes" : "Find by shelf code"}
                 </button>
               )}
-              {mine.length > 0 && method !== "shipping" && (
+              {mine.length > 0 && method === "meetup" && (
                 <OfferCash cash={cash} />
               )}
               {yours.length > 0 && theirs.length > 0 && (
@@ -669,7 +669,13 @@ export function TradeComposer({
                         name="exchange-method"
                         value={key}
                         checked={method === key}
-                        onChange={() => setMethod(key)}
+                        onChange={() => {
+                          setMethod(key);
+                          if (key !== "meetup") {
+                            cash.setDirection(0);
+                            cash.setAmount("");
+                          }
+                        }}
                       />
                       {methodLabel[key]}
                     </label>

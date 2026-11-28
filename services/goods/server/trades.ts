@@ -194,10 +194,12 @@ function shippingDifference(
   adjustment?: number,
   agreedCash = 0,
 ) {
-  if (method === "shipping" && agreedCash)
+  if (method !== "meetup" && agreedCash)
     fail(
       400,
-      "Use the card-hold adjustment for protected shipping.",
+      method === "shipping"
+        ? "Use the card-hold adjustment for protected shipping."
+        : "Cash can be exchanged at local pickup. Remove it to ship to each other.",
       "INVALID_CASH_ADJUSTMENT",
     );
   if (method !== "shipping") {
@@ -1172,6 +1174,12 @@ export function registerTrades(
           if (t.state !== "pending" || t.expires_at.getTime() <= Date.now())
             fail(409, "This offer is no longer pending.", "TRADE_UNAVAILABLE");
           if (body.action === "accept") {
+            if (t.agreed_cash_cents && t.fulfillment !== "meetup")
+              fail(
+                409,
+                "Send a counteroffer with local pickup or remove the cash to ship.",
+                "CASH_REQUIRES_PICKUP",
+              );
             if (await blocked(db, t.sender_id, t.recipient_id))
               fail(403, "These accounts cannot interact.", "BLOCKED");
             for (const [bundle, owner] of [

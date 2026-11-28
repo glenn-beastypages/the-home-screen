@@ -495,9 +495,19 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               <div className="swap-controls">
                 {incoming ? (
                   <>
-                    <button className="button" onClick={() => choose("accept")}>
-                      Accept trade
-                    </button>
+                    {trade.agreedCashCents && trade.fulfillment !== "meetup" ? (
+                      <p>
+                        Send a counteroffer with local pickup or remove the cash
+                        to ship.
+                      </p>
+                    ) : (
+                      <button
+                        className="button"
+                        onClick={() => choose("accept")}
+                      >
+                        Accept trade
+                      </button>
+                    )}
                     <button
                       className="button secondary"
                       onClick={() => setCounter(trade)}
