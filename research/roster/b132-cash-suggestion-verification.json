@@ -1,0 +1,95 @@
+{
+  "releasedCommit": "484cacfd38c3109e58911996ae7061b99de529f6",
+  "goodsSource": "a8d8439b2405772d42c06575173b8f07f7015524",
+  "deploy": "dep-dc5h1756iffs73drhqcg",
+  "liveAt": "2026-11-28T17:47:17.185287Z",
+  "checkedAt": "2026-11-28T17:48:54.482Z",
+  "production": {
+    "healthAndAssets": {
+      "pagesHealth": true,
+      "goodsHealth": true,
+      "googleSignInAdvertised": true,
+      "beastySignInAdvertised": true,
+      "verifiedAt": "2026-11-28T17:47:33.103Z",
+      "goodsStylesheet": "/goods/assets/index-yRHWYr35.css",
+      "goodsStylesheetSha256": "918ac0918f5bd314f80728ba13cfd70f9baf9c2a7b25d8e0763af8e457a4c862",
+      "goodsScript": "/goods/assets/index-DfXcltGf.js",
+      "goodsScriptSha256": "a595247a5c01a9a218a29e6f72456c28771649879e748e9084d7a3c491142c9c"
+    },
+    "publicChrome": {
+      "surface": "Signed-in Google Chrome, public BSTY Goods practice offer",
+      "path": "/goods/practice/new/trade/4bb6b7b0-0f85-463d-b495-bc9af18dae16",
+      "observations": [
+        "On page reload the $18 canvas tote and $10 Converse produced Request $8.",
+        "Skip left Cash at Items only and the Send trade offer button available.",
+        "Adding the photography book, Pentax camera and 49ers jacket gave $42 across two items versus $90 across three items. Chrome showed Add $48.",
+        "Clicking Add $48 filled 48.00, selected I’ll add cash, and showed $90 on both sides.",
+        "Editing the amount to 12.50 changed the totals to $54.50 and $90."
+      ],
+      "submittedInPersonalAccount": false
+    },
+    "watch": {
+      "Chrome": {
+        "replayed": [
+          "DgQfKcDzFPJ",
+          "DgRJonaBi2I",
+          "DexvVIIs713",
+          "Dea6wAeoppL",
+          "DbuL3NwuDsn",
+          "DZlf3twvf44",
+          "DgRTFWfNdB1",
+          "Df2tBqVT9xL",
+          "DfSmtNEhdNn"
+        ],
+        "backgrounds": [
+          "b_cafecarrusel",
+          "b_sohpizza",
+          "b_vpho"
+        ]
+      },
+      "iPhone WebKit": {
+        "replayed": [
+          "DgQfKcDzFPJ",
+          "DgRJonaBi2I",
+          "DexvVIIs713",
+          "Dea6wAeoppL",
+          "DbuL3NwuDsn",
+          "DZlf3twvf44",
+          "DgRTFWfNdB1",
+          "Df2tBqVT9xL",
+          "DfSmtNEhdNn"
+        ],
+        "backgrounds": [
+          "b_cafecarrusel",
+          "b_sohpizza",
+          "b_vpho"
+        ]
+      }
+    },
+    "releaseTransitions": [
+      "2026-11-28T17:34:20.699Z 502",
+      "2026-11-28T17:35:45.704Z previous",
+      "2026-11-28T17:43:34.093Z 502",
+      "2026-11-28T17:47:18.260Z 502",
+      "2026-11-28T17:47:28.379Z current"
+    ]
+  },
+  "isolated": {
+    "desktopAndMobileChromeCases": 16,
+    "serverTests": 53,
+    "memberAndHostChecks": 41,
+    "acceptedAndSkippedPickup": [
+      "Recipient reloads the skipped offer and sees $90.10 and $42.25 with zero agreed cash.",
+      "Both people reload the unedited suggestion. Both see $90.10 per side and the correct payer for $47.85.",
+      "Recipient accepts the proposed pickup trade and the sender still sees the agreed cash after refresh."
+    ],
+    "screenshots": [
+      "b132/cash-choice.png",
+      "b132/cash-recipient-mobile.png"
+    ]
+  },
+  "limits": [
+    "A fresh two-member exchange on this release was verified in isolated accounts. The mail connector withheld the verification codes for two new public QA accounts.",
+    "No real money, card authorizations, postage purchases or physical parcels were exchanged."
+  ]
+}
