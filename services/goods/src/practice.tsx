@@ -70,7 +70,12 @@ export function PracticeHistory({
         {items.map((s) => (
           <li key={s.id}>
             <Link to={"/practice/" + s.id}>
-              <strong>{s.title}</strong>
+              <strong>
+                {s.offer?.terms?.requested[0]?.title ?? s.title}
+                {s.offer?.terms && s.offer.terms.requested.length > 1
+                  ? ` + ${s.offer.terms.requested.length - 1} more`
+                  : ""}
+              </strong>
               <span>
                 {s.seller} · {stageLabel[s.state]}
               </span>
@@ -242,28 +247,51 @@ export function PracticeStart({
   );
 }
 function PracticeTotals({ terms }: { terms: PracticeTerms }) {
+  const sides = [
+    {
+      label: "You give",
+      items: terms.offered,
+      cash: Math.max(0, terms.cashCents),
+      linkItems: false,
+    },
+    {
+      label: "You get",
+      items: terms.requested,
+      cash: Math.max(0, -terms.cashCents),
+      linkItems: true,
+    },
+  ];
   return (
     <div className="practice-terms">
-      {[
-        ["You give", terms.offered, Math.max(0, terms.cashCents)],
-        ["You get", terms.requested, Math.max(0, -terms.cashCents)],
-      ].map((entry) => {
-        const [label, items, cash] = entry as [
-          string,
-          PracticeTerms["offered"],
-          number,
-        ];
-        const total = items.reduce((n, it) => n + (it.priceCents ?? 0), cash);
+      {sides.map(({ label, items, cash, linkItems }) => {
+        const total = items.reduce(
+          (sum, item) => sum + (item.priceCents ?? 0),
+          cash,
+        );
+        const unpriced = items.filter(
+          (item) => item.priceCents === null,
+        ).length;
         return (
           <section key={label}>
             <h3>
-              {label} · {money(total)}
+              {label} ·{" "}
+              {cash || unpriced < items.length
+                ? money(total)
+                : "Value not listed"}
+              {unpriced > 0 && (cash > 0 || unpriced < items.length)
+                ? ` + ${unpriced} unpriced`
+                : ""}
             </h3>
             <ul>
               {items.map((it) => (
                 <li key={it.id}>
-                  {it.code} · {it.title} ·{" "}
-                  {it.priceCents === null ? "Unpriced" : money(it.priceCents)}
+                  {it.code} ·{" "}
+                  {linkItems ? (
+                    <Link to={"/items/" + it.id}>{it.title}</Link>
+                  ) : (
+                    it.title
+                  )}{" "}
+                  · {it.priceCents === null ? "Unpriced" : money(it.priceCents)}
                 </li>
               ))}
               {cash > 0 && <li>Cash · {money(cash)}</li>}
@@ -359,9 +387,18 @@ export function PracticeDetail({ id }: { id: string }) {
   return (
     <article className="practice-page">
       <PageTitle title={kindNames[s.kind]} back={destination[s.kind]} />
-      <ItemSummary
-        item={{ ...record.data!.listing, priceCents: s.priceCents }}
-      />
+      {s.offer?.terms ? (
+        <Link
+          className="back-link"
+          to={"/sellers/" + record.data!.listing.owner.id}
+        >
+          {s.seller} <ArrowRight size={16} />
+        </Link>
+      ) : (
+        <ItemSummary
+          item={{ ...record.data!.listing, priceCents: s.priceCents }}
+        />
+      )}
       <p className="practice-note">{disclosures[s.kind]}</p>
       {s.kind === "message" ? (
         <>
