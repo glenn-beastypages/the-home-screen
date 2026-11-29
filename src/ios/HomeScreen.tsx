@@ -202,6 +202,34 @@ export function HomeScreen({ onOpen, receding, hidden, inert, jumpToCity, jumpTo
     screen whose bottom row is a support menu.
   */
   const [dockSet, setDockSet] = useState(0)
+  const dockRef = useRef<HTMLDivElement>(null)
+  const restartDockCycle = useRef<(() => void) | null>(null)
+  useEffect(() => {
+    if (hidden || receding || inert) return
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    let timer: number | undefined
+    const restart = () => {
+      window.clearInterval(timer)
+      if (document.hidden || motion.matches) return
+      timer = window.setInterval(() => {
+        // Keep an icon in place while someone is aiming at it or using the keyboard.
+        const dock = dockRef.current
+        if (dock?.matches(':focus-within, :active')) return
+        if (window.matchMedia('(hover: hover)').matches && dock?.matches(':hover')) return
+        setDockSet(current => (current + 1) % DOCK_SETS.length)
+      }, 5000)
+    }
+    restartDockCycle.current = restart
+    restart()
+    document.addEventListener('visibilitychange', restart)
+    motion.addEventListener('change', restart)
+    return () => {
+      window.clearInterval(timer)
+      restartDockCycle.current = null
+      document.removeEventListener('visibilitychange', restart)
+      motion.removeEventListener('change', restart)
+    }
+  }, [hidden, receding, inert])
   const [dragging, setDragging] = useState(false)
   /*
     The finger's offset lives in a REF and is written straight to the node, not
@@ -1630,7 +1658,10 @@ export function HomeScreen({ onOpen, receding, hidden, inert, jumpToCity, jumpTo
               className={`dock-switch-btn${i === dockSet ? ' is-on' : ''}`}
               aria-pressed={i === dockSet}
               aria-label={`${set.name}, dock set ${i + 1} of ${DOCK_SETS.length}`}
-              onClick={() => gate('dock', () => setDockSet(i))}
+              onClick={() => gate('dock', () => {
+                setDockSet(i)
+                restartDockCycle.current?.()
+              })}
             >
               {i + 1}
             </button>
@@ -1638,7 +1669,7 @@ export function HomeScreen({ onOpen, receding, hidden, inert, jumpToCity, jumpTo
         </div>
       </div>
 
-      <div className="dock">
+      <div className="dock" ref={dockRef}>
         {DOCK_SETS[dockSet].apps.map((app) => (
           <AppIcon
             key={app.id}
