@@ -1414,3 +1414,24 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DZlf3twvf44.mp4` | [Original](https://www.instagram.com/reel/DZlf3twvf44/) | Review by @jaimedfoodie at V Pho, Campbell. 0s-12s |
 | `review-DgRTFWfNdB1.mp4` | [Original](https://www.instagram.com/reel/DgRTFWfNdB1/) | Reviewed by @bayarea.moms at iniBurger in the Bay Area. 2s-17s |
 | `review-Df2tBqVT9xL.mp4` | [Original](https://www.instagram.com/reel/Df2tBqVT9xL/) | Review by @hotpa at Slice of Homage Pizza, Sunnyvale. 21s-36s |
+
+<!-- Batch 133. -->
+| `review-DgTbbK9yqxI.mp4` | [Original](https://www.instagram.com/reel/DgTbbK9yqxI/) | Review by @whofedandrew at Ocean Subs, San Francisco. 8s-23s |
+| `review-De-De9cSraw.mp4` | [Original](https://www.instagram.com/reel/De-De9cSraw/) | Review by @nomwithelaine at Hard Knox Cafe, San Francisco. 2s-17s |
+| `review-Dfx5SMMtDSa.mp4` | [Original](https://www.instagram.com/reel/Dfx5SMMtDSa/) | Review by @martiebautista at Hard Knox Cafe on Clement Street. 16s-31s |
+| `review-Dbemg0wMuKA.mp4` | [Original](https://www.instagram.com/p/Dbemg0wMuKA/) | Posted by @gyroking_sf for Gyro King. 0s-12s |
+| `review-DVaZaxwgqRr.mp4` | [Original](https://www.instagram.com/reel/DVaZaxwgqRr/) | Review by @melsotel, shared by @thewinkydinkydogs in Oakland. 22s-37s |
+| `review-DgT2MIugfdN.mp4` | [Original](https://www.instagram.com/p/DgT2MIugfdN/) | Posted by @surisansf for Surisan. 0s-14s |
+| `review-DgE41bYCG0H.mp4` | [Original](https://www.instagram.com/reel/DgE41bYCG0H/) | Review by @sfbayfood at Surisan, San Francisco. 0s-14s |
+| `review-DeZZmQ4NIsq.mp4` | [Original](https://www.instagram.com/reel/DeZZmQ4NIsq/) | Review by @irenedony at Surisan, San Francisco. 2s-17s |
+| `review-Dd-YIgTJzf1.mp4` | [Original](https://www.instagram.com/reel/Dd-YIgTJzf1/) | Review by @bayarea.foodie.adventures at Surisan, San Francisco. 0s-14s |
+| `review-DdYBnRRvZjt.mp4` | [Original](https://www.instagram.com/reel/DdYBnRRvZjt/) | Review by @zoegabon at Surisan, San Francisco. 1s-16s |
+| `review-DbL6d2oyBRs.mp4` | [Original](https://www.instagram.com/reel/DbL6d2oyBRs/) | Review by @eatwith_ange at Surisan, San Francisco. 0s-12s |
+| `review-DbEF74Ipsz5.mp4` | [Original](https://www.instagram.com/reel/DbEF74Ipsz5/) | Review by @food_adventures21 at Surisan, San Francisco. 2s-17s |
+| `review-DaoHgGByf86.mp4` | [Original](https://www.instagram.com/reel/DaoHgGByf86/) | Review by @whatbexsaid at Surisan, San Francisco. 1s-16s |
+| `review-DaVm_FSPUFy.mp4` | [Original](https://www.instagram.com/reel/DaVm_FSPUFy/) | Review by @officialdannyali at Surisan, San Francisco. Surisan hosted the visit. 1s-16s |
+| `review-DaPCqK_Mp5o.mp4` | [Original](https://www.instagram.com/reel/DaPCqK_Mp5o/) | Review by @agnespittioni at Surisan, San Francisco. 0s-6s |
+| `review-DaNpc1sRw8W.mp4` | [Original](https://www.instagram.com/reel/DaNpc1sRw8W/) | Review by @rsvpwithdanii at Surisan, San Francisco. 0s-11s |
+| `review-DL8Qv3ySodm.mp4` | [Original](https://www.instagram.com/reel/DL8Qv3ySodm/) | Review by @takeoutwithtuck at Winky Dinky Dogs, Oakland. 9s-24s |
+| `review-Ddb3bNaBR-O.mp4` | [Original](https://www.instagram.com/p/Ddb3bNaBR-O/) | Posted by @mayorbarbaralee at the Oakland Black-Eyed Pea Festival on Telegraph Avenue. 2s-17s |
+| `review-DevC6d1pBak.mp4` | [Original](https://www.instagram.com/reel/DevC6d1pBak/) | Posted by @towerburgersf for Tower Burger. 5s-20s |

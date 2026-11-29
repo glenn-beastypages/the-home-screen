@@ -1348,4 +1348,11 @@ export const ADDED_ON: Record<string, string> = {
   b_foodieteawithjxsmine: '2026-11-28',
   b_foodiejaimedfoodie: '2026-11-28',
   b_foodiebayareamoms: '2026-11-28',
+  // Batch 133.
+  b_hardknoxcafe: '2026-11-29',
+  b_surisan: '2026-11-29',
+  b_towerburger: '2026-11-29',
+  b_foodiewhatbexsaid: '2026-11-29',
+  b_foodieofficialdannyali: '2026-11-29',
+  b_foodiersvpwithdanii: '2026-11-29',
 }

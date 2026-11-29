@@ -1125,7 +1125,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "zoegabon",
     "name": "@zoegabon",
-    "label": "zoegabon"
+    "label": "zoegabon",
+    "icon": "foodie-zoegabon-v133"
   },
   {
   "handle": "martiwantsmore",
@@ -1167,7 +1168,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "melsotel",
     "name": "@melsotel",
-    "label": "melsotel"
+    "label": "melsotel",
+    "icon": "foodie-melsotel-v133"
   },
   {
     "handle": "sanleandroeats",
@@ -2165,6 +2167,10 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "teawithjxsmine", "name": "@teawithjxsmine", "label": "teawithjxsmine", "icon": "foodie-teawithjxsmine-v132"},
   {"handle": "jaimedfoodie", "name": "@jaimedfoodie", "label": "jaimedfoodie", "icon": "foodie-jaimedfoodie-v132"},
   {"handle": "bayarea.moms", "name": "Bay Area Moms", "label": "Bay Area Moms", "icon": "foodie-bayarea-moms-v132"},
+  // Batch 133.
+  {"handle": "whatbexsaid", "name": "@whatbexsaid", "label": "whatbexsaid", "icon": "foodie-whatbexsaid-v133"},
+  {"handle": "officialdannyali", "name": "@officialdannyali", "label": "officialdannyali", "icon": "foodie-officialdannyali-v133"},
+  {"handle": "rsvpwithdanii", "name": "@rsvpwithdanii", "label": "rsvpwithdanii", "icon": "foodie-rsvpwithdanii-v133"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3200,6 +3206,23 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "jaimedfoodie", "place": "V Pho", "city": "Campbell", "brand": "b_vpho", "reel": "https://www.instagram.com/reel/DZlf3twvf44/", "credit": "Review by @jaimedfoodie at V Pho, Campbell.", "clip": "creator"},
   {"by": "bayarea.moms", "place": "iniBurger", "city": "Bay Area", "reel": "https://www.instagram.com/reel/DgRTFWfNdB1/", "credit": "Reviewed by @bayarea.moms at iniBurger in the Bay Area.", "clip": "creator"},
   {"by": "hotpa", "place": "Slice of Homage Pizza", "city": "Sunnyvale", "brand": "b_sohpizza", "reel": "https://www.instagram.com/reel/Df2tBqVT9xL/", "credit": "Review by @hotpa at Slice of Homage Pizza, Sunnyvale.", "clip": true},
+  // Batch 133 — November 29.
+  {"by": "whofedandrew", "place": "Ocean Subs", "city": "San Francisco", "brand": "b_oceansubs", "reel": "https://www.instagram.com/reel/DgTbbK9yqxI/", "credit": "Review by @whofedandrew at Ocean Subs, San Francisco.", "clip": true},
+  {"by": "nomwithelaine", "place": "Hard Knox Cafe", "city": "San Francisco", "brand": "b_hardknoxcafe", "reel": "https://www.instagram.com/reel/De-De9cSraw/", "credit": "Review by @nomwithelaine at Hard Knox Cafe, San Francisco.", "clip": true},
+  {"by": "martiebautista", "place": "Hard Knox Cafe", "city": "San Francisco", "brand": "b_hardknoxcafe", "reel": "https://www.instagram.com/reel/Dfx5SMMtDSa/", "credit": "Review by @martiebautista at Hard Knox Cafe on Clement Street.", "clip": true},
+  {"by": "melsotel", "place": "Winky Dinky Dogs", "city": "Oakland", "brand": "b_winkydinkydogs", "reel": "https://www.instagram.com/reel/DVaZaxwgqRr/", "credit": "Review by @melsotel, shared by @thewinkydinkydogs in Oakland.", "clip": true},
+  {"by": "sfbayfood", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DgE41bYCG0H/", "credit": "Review by @sfbayfood at Surisan, San Francisco.", "clip": true},
+  {"by": "irenedony", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DeZZmQ4NIsq/", "credit": "Review by @irenedony at Surisan, San Francisco.", "clip": true},
+  {"by": "bayarea.foodie.adventures", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/Dd-YIgTJzf1/", "credit": "Review by @bayarea.foodie.adventures at Surisan, San Francisco.", "clip": true},
+  {"by": "zoegabon", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DdYBnRRvZjt/", "credit": "Review by @zoegabon at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "eatwith_ange", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DbL6d2oyBRs/", "credit": "Review by @eatwith_ange at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "food_adventures21", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DbEF74Ipsz5/", "credit": "Review by @food_adventures21 at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "whatbexsaid", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DaoHgGByf86/", "credit": "Review by @whatbexsaid at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "officialdannyali", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DaVm_FSPUFy/", "credit": "Review by @officialdannyali at Surisan, San Francisco. Surisan hosted the visit.", "clip": "creator"},
+  {"by": "agnespittioni", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DaPCqK_Mp5o/", "credit": "Review by @agnespittioni at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "rsvpwithdanii", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DaNpc1sRw8W/", "credit": "Review by @rsvpwithdanii at Surisan, San Francisco.", "clip": "creator"},
+  {"by": "takeoutwithtuck", "place": "Winky Dinky Dogs", "city": "Oakland", "brand": "b_winkydinkydogs", "reel": "https://www.instagram.com/reel/DL8Qv3ySodm/", "credit": "Review by @takeoutwithtuck at Winky Dinky Dogs, Oakland.", "clip": true},
+  {"by": "mayorbarbaralee", "place": "Winky Dinky Dogs at the Oakland Black-Eyed Pea Festival", "city": "Oakland", "brand": "b_winkydinkydogs", "reel": "https://www.instagram.com/p/Ddb3bNaBR-O/", "credit": "Posted by @mayorbarbaralee at the Oakland Black-Eyed Pea Festival on Telegraph Avenue.", "clip": true},
 ]
 
 /*

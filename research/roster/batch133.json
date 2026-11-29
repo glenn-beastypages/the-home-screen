@@ -1,0 +1,429 @@
+{
+  "previousCutoffRow": 254503,
+  "cutoffRow": 254804,
+  "lastGlennRow": 254804,
+  "posts": [
+    {
+      "by": "whofedandrew",
+      "place": "Ocean Subs",
+      "city": "San Francisco",
+      "brand": "b_oceansubs",
+      "reel": "https://www.instagram.com/reel/DgTbbK9yqxI/",
+      "credit": "Review by @whofedandrew at Ocean Subs, San Francisco.",
+      "clip": true,
+      "code": "DgTbbK9yqxI",
+      "asset": "/clips/review-DgTbbK9yqxI.mp4",
+      "poster": "/clips/review-DgTbbK9yqxI-poster.webp",
+      "messageRow": 254645,
+      "postingAccount": "whofedandrew",
+      "excerpt": "8s-23s of 46s -> 2108KB"
+    },
+    {
+      "by": "nomwithelaine",
+      "place": "Hard Knox Cafe",
+      "city": "San Francisco",
+      "brand": "b_hardknoxcafe",
+      "reel": "https://www.instagram.com/reel/De-De9cSraw/",
+      "credit": "Review by @nomwithelaine at Hard Knox Cafe, San Francisco.",
+      "clip": true,
+      "code": "De-De9cSraw",
+      "asset": "/clips/review-De-De9cSraw.mp4",
+      "poster": "/clips/review-De-De9cSraw-poster.webp",
+      "messageRow": 254648,
+      "postingAccount": "nomwithelaine",
+      "excerpt": "2s-17s of 33s -> 1930KB"
+    },
+    {
+      "by": "martiebautista",
+      "place": "Hard Knox Cafe",
+      "city": "San Francisco",
+      "brand": "b_hardknoxcafe",
+      "reel": "https://www.instagram.com/reel/Dfx5SMMtDSa/",
+      "credit": "Review by @martiebautista at Hard Knox Cafe on Clement Street.",
+      "clip": true,
+      "code": "Dfx5SMMtDSa",
+      "asset": "/clips/review-Dfx5SMMtDSa.mp4",
+      "poster": "/clips/review-Dfx5SMMtDSa-poster.webp",
+      "messageRow": 254650,
+      "postingAccount": "martiebautista",
+      "excerpt": "16s-31s of 55s -> 1997KB"
+    },
+    {
+      "by": "gyroking_sf",
+      "place": "Gyro King",
+      "city": "San Francisco",
+      "brand": "b_gyroking",
+      "reel": "https://www.instagram.com/p/Dbemg0wMuKA/",
+      "credit": "Posted by @gyroking_sf for Gyro King.",
+      "clip": "primary",
+      "code": "Dbemg0wMuKA",
+      "asset": "/clips/review-Dbemg0wMuKA.mp4",
+      "poster": "/clips/review-Dbemg0wMuKA-poster.webp",
+      "messageRow": 254652,
+      "postingAccount": "gyroking_sf",
+      "excerpt": "0s-12s of 12s -> 1568KB"
+    },
+    {
+      "by": "melsotel",
+      "place": "Winky Dinky Dogs",
+      "city": "Oakland",
+      "brand": "b_winkydinkydogs",
+      "reel": "https://www.instagram.com/reel/DVaZaxwgqRr/",
+      "credit": "Review by @melsotel, shared by @thewinkydinkydogs in Oakland.",
+      "clip": true,
+      "code": "DVaZaxwgqRr",
+      "asset": "/clips/review-DVaZaxwgqRr.mp4",
+      "poster": "/clips/review-DVaZaxwgqRr-poster.webp",
+      "messageRow": 254758,
+      "postingAccount": "thewinkydinkydogs",
+      "excerpt": "22s-37s of 166s -> 2071KB"
+    },
+    {
+      "by": "surisansf",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/p/DgT2MIugfdN/",
+      "credit": "Posted by @surisansf for Surisan.",
+      "clip": "primary",
+      "code": "DgT2MIugfdN",
+      "asset": "/clips/review-DgT2MIugfdN.mp4",
+      "poster": "/clips/review-DgT2MIugfdN-poster.webp",
+      "messageRow": 254763,
+      "postingAccount": "surisansf",
+      "excerpt": "0s-14s of 14s -> 1460KB"
+    },
+    {
+      "by": "sfbayfood",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DgE41bYCG0H/",
+      "credit": "Review by @sfbayfood at Surisan, San Francisco.",
+      "clip": true,
+      "code": "DgE41bYCG0H",
+      "asset": "/clips/review-DgE41bYCG0H.mp4",
+      "poster": "/clips/review-DgE41bYCG0H-poster.webp",
+      "messageRow": 254765,
+      "postingAccount": "sfbayfood",
+      "excerpt": "0s-14s of 14s -> 2400KB"
+    },
+    {
+      "by": "irenedony",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DeZZmQ4NIsq/",
+      "credit": "Review by @irenedony at Surisan, San Francisco.",
+      "clip": true,
+      "code": "DeZZmQ4NIsq",
+      "asset": "/clips/review-DeZZmQ4NIsq.mp4",
+      "poster": "/clips/review-DeZZmQ4NIsq-poster.webp",
+      "messageRow": 254767,
+      "postingAccount": "irenedony",
+      "excerpt": "2s-17s of 29s -> 3467KB"
+    },
+    {
+      "by": "bayarea.foodie.adventures",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/Dd-YIgTJzf1/",
+      "credit": "Review by @bayarea.foodie.adventures at Surisan, San Francisco.",
+      "clip": true,
+      "code": "Dd-YIgTJzf1",
+      "asset": "/clips/review-Dd-YIgTJzf1.mp4",
+      "poster": "/clips/review-Dd-YIgTJzf1-poster.webp",
+      "messageRow": 254769,
+      "postingAccount": "bayarea.foodie.adventures",
+      "excerpt": "0s-14s of 14s -> 2570KB"
+    },
+    {
+      "by": "zoegabon",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DdYBnRRvZjt/",
+      "credit": "Review by @zoegabon at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DdYBnRRvZjt",
+      "asset": "/clips/review-DdYBnRRvZjt.mp4",
+      "poster": "/clips/review-DdYBnRRvZjt-poster.webp",
+      "messageRow": 254772,
+      "postingAccount": "zoegabon",
+      "excerpt": "1s-16s of 29s -> 2734KB"
+    },
+    {
+      "by": "eatwith_ange",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DbL6d2oyBRs/",
+      "credit": "Review by @eatwith_ange at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DbL6d2oyBRs",
+      "asset": "/clips/review-DbL6d2oyBRs.mp4",
+      "poster": "/clips/review-DbL6d2oyBRs-poster.webp",
+      "messageRow": 254774,
+      "postingAccount": "eatwith_ange",
+      "excerpt": "0s-12s of 12s -> 1847KB"
+    },
+    {
+      "by": "food_adventures21",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DbEF74Ipsz5/",
+      "credit": "Review by @food_adventures21 at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DbEF74Ipsz5",
+      "asset": "/clips/review-DbEF74Ipsz5.mp4",
+      "poster": "/clips/review-DbEF74Ipsz5-poster.webp",
+      "messageRow": 254776,
+      "postingAccount": "food_adventures21",
+      "excerpt": "2s-17s of 27s -> 2204KB"
+    },
+    {
+      "by": "whatbexsaid",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DaoHgGByf86/",
+      "credit": "Review by @whatbexsaid at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DaoHgGByf86",
+      "asset": "/clips/review-DaoHgGByf86.mp4",
+      "poster": "/clips/review-DaoHgGByf86-poster.webp",
+      "messageRow": 254779,
+      "postingAccount": "whatbexsaid",
+      "excerpt": "1s-16s of 18s -> 2531KB"
+    },
+    {
+      "by": "officialdannyali",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DaVm_FSPUFy/",
+      "credit": "Review by @officialdannyali at Surisan, San Francisco. Surisan hosted the visit.",
+      "clip": "creator",
+      "code": "DaVm_FSPUFy",
+      "asset": "/clips/review-DaVm_FSPUFy.mp4",
+      "poster": "/clips/review-DaVm_FSPUFy-poster.webp",
+      "messageRow": 254783,
+      "postingAccount": "officialdannyali",
+      "excerpt": "1s-16s of 112s -> 1538KB"
+    },
+    {
+      "by": "agnespittioni",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DaPCqK_Mp5o/",
+      "credit": "Review by @agnespittioni at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DaPCqK_Mp5o",
+      "asset": "/clips/review-DaPCqK_Mp5o.mp4",
+      "poster": "/clips/review-DaPCqK_Mp5o-poster.webp",
+      "messageRow": 254785,
+      "postingAccount": "agnespittioni",
+      "excerpt": "0s-6s of 6s -> 1405KB"
+    },
+    {
+      "by": "rsvpwithdanii",
+      "place": "Surisan",
+      "city": "San Francisco",
+      "brand": "b_surisan",
+      "reel": "https://www.instagram.com/reel/DaNpc1sRw8W/",
+      "credit": "Review by @rsvpwithdanii at Surisan, San Francisco.",
+      "clip": "creator",
+      "code": "DaNpc1sRw8W",
+      "asset": "/clips/review-DaNpc1sRw8W.mp4",
+      "poster": "/clips/review-DaNpc1sRw8W-poster.webp",
+      "messageRow": 254788,
+      "postingAccount": "rsvpwithdanii",
+      "excerpt": "0s-11s of 11s -> 2271KB"
+    },
+    {
+      "by": "takeoutwithtuck",
+      "place": "Winky Dinky Dogs",
+      "city": "Oakland",
+      "brand": "b_winkydinkydogs",
+      "reel": "https://www.instagram.com/reel/DL8Qv3ySodm/",
+      "credit": "Review by @takeoutwithtuck at Winky Dinky Dogs, Oakland.",
+      "clip": true,
+      "code": "DL8Qv3ySodm",
+      "asset": "/clips/review-DL8Qv3ySodm.mp4",
+      "poster": "/clips/review-DL8Qv3ySodm-poster.webp",
+      "messageRow": 254791,
+      "postingAccount": "takeoutwithtuck",
+      "excerpt": "9s-24s of 38s -> 1825KB"
+    },
+    {
+      "by": "mayorbarbaralee",
+      "place": "Winky Dinky Dogs at the Oakland Black-Eyed Pea Festival",
+      "city": "Oakland",
+      "brand": "b_winkydinkydogs",
+      "reel": "https://www.instagram.com/p/Ddb3bNaBR-O/",
+      "credit": "Posted by @mayorbarbaralee at the Oakland Black-Eyed Pea Festival on Telegraph Avenue.",
+      "clip": true,
+      "code": "Ddb3bNaBR-O",
+      "asset": "/clips/review-Ddb3bNaBR-O.mp4",
+      "poster": "/clips/review-Ddb3bNaBR-O-poster.webp",
+      "messageRow": 254793,
+      "postingAccount": "mayorbarbaralee",
+      "excerpt": "2s-17s of 37s -> 2582KB"
+    },
+    {
+      "by": "towerburgersf",
+      "place": "Tower Burger",
+      "city": "San Francisco",
+      "brand": "b_towerburger",
+      "reel": "https://www.instagram.com/reel/DevC6d1pBak/",
+      "credit": "Posted by @towerburgersf for Tower Burger.",
+      "clip": "primary",
+      "code": "DevC6d1pBak",
+      "asset": "/clips/review-DevC6d1pBak.mp4",
+      "poster": "/clips/review-DevC6d1pBak-poster.webp",
+      "messageRow": 254796,
+      "postingAccount": "towerburgersf",
+      "excerpt": "5s-20s of 53s -> 2061KB"
+    }
+  ],
+  "reconfirmedPosts": [],
+  "placements": {
+    "san-francisco-goods2-106": "b_hardknoxcafe",
+    "san-francisco-goods-7": "b_surisan",
+    "san-francisco-goods2-107": "b_towerburger",
+    "beasty-diner2-3": "b_hardknoxcafe",
+    "beasty-korean2-0": "b_surisan",
+    "beasty-burgers2-5": "b_towerburger",
+    "beasty-foodies2-394": "b_foodiewhatbexsaid",
+    "beasty-foodies2-15": "b_foodieofficialdannyali",
+    "beasty-foodies2-395": "b_foodiersvpwithdanii",
+    "beasty-foodies2-14": "b_foodiezoegabon"
+  },
+  "listings": {
+    "b_hardknoxcafe": {
+      "name": "Hard Knox Cafe",
+      "city": "San Francisco",
+      "cityPage": "More goods"
+    },
+    "b_surisan": {
+      "name": "Surisan",
+      "city": "San Francisco",
+      "cityPage": "Goods"
+    },
+    "b_towerburger": {
+      "name": "Tower Burger",
+      "city": "San Francisco",
+      "cityPage": "More goods"
+    }
+  },
+  "menus": {
+    "b_hardknoxcafe": {
+      "pricedItems": 9,
+      "source": "https://www.hardknoxcafe.com/menus/clement-st"
+    },
+    "b_surisan": {
+      "pricedItems": 19,
+      "source": "https://surisansf.com/menu"
+    },
+    "b_towerburger": {
+      "pricedItems": 0,
+      "source": "https://www.instagram.com/towerburgersf/"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_hardknoxcafe",
+      "asset": "/icons/hard-knox-cafe-v133.webp",
+      "source": "https://popmenucloud.com/fecpuqtx/e025575b-aaf6-4332-be47-6cdf5b139a60.png",
+      "attachment": "IMG_1518",
+      "disposition": "Matched supplied wordmark to the restaurant’s transparent original; padded on ivory."
+    },
+    {
+      "profilePage": "b_surisan",
+      "asset": "/icons/surisan-v133.webp",
+      "source": "https://www.instagram.com/surisansf/",
+      "attachment": "IMG_1532",
+      "disposition": "Cropped supplied square wordmark, matching the Korean lettering and restaurant sign."
+    },
+    {
+      "profilePage": "b_towerburger",
+      "asset": "/icons/tower-burger-v133.webp",
+      "source": "https://www.instagram.com/towerburgersf/",
+      "attachment": "IMG_1540",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiezoegabon",
+      "asset": "/icons/foodie-zoegabon-v133.webp",
+      "source": "https://www.instagram.com/zoegabon/",
+      "attachment": "IMG_1533",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiewhatbexsaid",
+      "asset": "/icons/foodie-whatbexsaid-v133.webp",
+      "source": "https://www.instagram.com/whatbexsaid/",
+      "attachment": "IMG_1534",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodieofficialdannyali",
+      "asset": "/icons/foodie-officialdannyali-v133.webp",
+      "source": "https://www.instagram.com/officialdannyali/",
+      "attachment": "IMG_1535",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiersvpwithdanii",
+      "asset": "/icons/foodie-rsvpwithdanii-v133.webp",
+      "source": "https://www.instagram.com/rsvpwithdanii/",
+      "attachment": "IMG_1536",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiemelsotel",
+      "asset": "/icons/foodie-melsotel-v133.webp",
+      "source": "https://www.instagram.com/melsotel/",
+      "attachment": "IMG_1537",
+      "disposition": "Matched enlarged supplied photo to official profile square. Restored corners and checked at phone size."
+    }
+  ],
+  "attachmentLedger": {
+    "IMG_1518": "Hard Knox wordmark",
+    "IMG_1519": "Clement Street branch",
+    "IMG_1522": "Clement Street contact details",
+    "IMG_1530": "Surisan location and account",
+    "IMG_1531": "Surisan phone and email",
+    "IMG_1532": "Surisan wordmark",
+    "IMG_1533": "@zoegabon Heavy Hitter",
+    "IMG_1534": "@whatbexsaid Newbie",
+    "IMG_1535": "@officialdannyali Heavy Hitter",
+    "IMG_1536": "@rsvpwithdanii Newbie",
+    "IMG_1537": "@melsotel updated portrait. Original reviewer identified in the restaurant repost.",
+    "IMG_1540": "Tower Burger mark",
+    "IMG_1541": "Tower Burger address and contact details"
+  },
+  "backgroundChecks": {
+    "b_hardknoxcafe": "/clips/review-De-De9cSraw.mp4",
+    "b_surisan": "/clips/review-DgT2MIugfdN.mp4",
+    "b_towerburger": "/clips/review-DevC6d1pBak.mp4",
+    "b_gyroking": "/clips/review-Dbemg0wMuKA.mp4"
+  },
+  "creatorPlacements": {
+    "zoegabon": "Heavy Hitter",
+    "officialdannyali": "Heavy Hitter",
+    "whatbexsaid": "Newbie",
+    "rsvpwithdanii": "Newbie"
+  },
+  "goodsDescriptionSize": "15px",
+  "sourceDecisions": [
+    "Hard Knox’s supplied profile lists Clement Street. Its phone number matches the awning in the @martiebautista footage. The SoMa shop is a separate branch.",
+    "The two captionless posts show Gyro King on Grove Street and the Surisan sign, respectively.",
+    "Surisan links all ten submitted reviews and plays three alongside its own film. The rest play on their creator pages and in Watch.",
+    "Winky Dinky Dogs credited @melsotel for the review it reposted. The mayor filmed a festival on Telegraph, credited separately from the restaurant visit.",
+    "The 8:57 a.m. message asked about availability and contained no catalog request."
+  ]
+}

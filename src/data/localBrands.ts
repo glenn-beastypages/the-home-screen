@@ -6704,6 +6704,8 @@ export const LOCAL_SEED: LocalSeed[] = [
   {
     slug: 'gyro-king',
     icon: 'gyro-king',
+    instagram: 'gyroking_sf',
+    clip: {"src": "/clips/review-Dbemg0wMuKA.mp4", "poster": "/clips/review-Dbemg0wMuKA-poster.webp", "href": "https://www.instagram.com/p/Dbemg0wMuKA/", "credit": "Posted by @gyroking_sf for Gyro King.", "platform": "Instagram"},
     name: 'Gyro King',
     label: 'Gyro King',
     cuisine: 'Greek',
@@ -98989,4 +98991,234 @@ export const LOCAL_SEED: LocalSeed[] = [
     }
   ]
 },
+  // Batch 133.
+  {
+    "slug": "hard-knox-cafe",
+    "name": "Hard Knox Cafe",
+    "label": "Hard Knox",
+    "cuisine": "Southern soul food and brunch",
+    "tagline": "Chicken and waffles, gumbo and po’boys on Clement Street in the Richmond District.",
+    "color": "#F9EFDA",
+    "icon": "hard-knox-cafe-v133",
+    "prep": 0,
+    "category": "Brunch",
+    "items": [],
+    "sections": [
+      {
+        "name": "Clement Street brunch",
+        "items": [
+          [
+            "Beignets",
+            "",
+            1500
+          ],
+          [
+            "Eggs Benedict",
+            "",
+            1750
+          ],
+          [
+            "Eggs Florentine",
+            "",
+            1700
+          ],
+          [
+            "Hard Knox Omelette",
+            "",
+            1900
+          ],
+          [
+            "Crab Cake Eggs Benedict",
+            "",
+            2400
+          ],
+          [
+            "French Toast",
+            "",
+            1500
+          ],
+          [
+            "Pulled Pork Eggs Benedict",
+            "",
+            1900
+          ],
+          [
+            "Corned Beef Hash",
+            "",
+            2100
+          ],
+          [
+            "Veggie Omelette",
+            "",
+            1800
+          ]
+        ]
+      }
+    ],
+    "menuNote": "From the Clement Street brunch menu",
+    "address": "2448 Clement Street, San Francisco, CA 94121",
+    "phone": "(415) 752-3770",
+    "email": "hardknoxcafe1@gmail.com",
+    "instagram": "hardknoxcafe",
+    "site": "https://www.hardknoxcafe.com/menus/clement-st",
+    "siteCta": "See the full menu"
+  },
+  {
+    "slug": "surisan",
+    "name": "Surisan",
+    "label": "Surisan",
+    "cuisine": "Korean-American restaurant",
+    "tagline": "Korean fried chicken, stone-pot bibimbap and brunch at Fisherman’s Wharf.",
+    "color": "#68271F",
+    "icon": "surisan-v133",
+    "prep": 0,
+    "category": "Korean",
+    "items": [],
+    "sections": [
+      {
+        "name": "K-Brunch",
+        "items": [
+          [
+            "Japchae Rice",
+            "",
+            2400
+          ],
+          [
+            "Locomoco",
+            "",
+            2500
+          ],
+          [
+            "Belly Bap",
+            "",
+            2400
+          ],
+          [
+            "Spicy Tofu Sando",
+            "",
+            2400
+          ],
+          [
+            "Bulgogi Fried Rice",
+            "",
+            2400
+          ],
+          [
+            "Kimchi Fried Rice",
+            "",
+            2500
+          ],
+          [
+            "Creamchi Rice Cake",
+            "",
+            2400
+          ],
+          [
+            "Galbi Sando",
+            "",
+            2900
+          ],
+          [
+            "Dolsot Bibimbap",
+            "",
+            2800
+          ],
+          [
+            "Pimped Up Ramyun",
+            "",
+            2400
+          ],
+          [
+            "K - Katsu",
+            "",
+            2600
+          ],
+          [
+            "Dumpling Tofu Soup",
+            "",
+            2400
+          ],
+          [
+            "K - Tacos",
+            "",
+            2400
+          ],
+          [
+            "Morning Jook",
+            "",
+            2200
+          ],
+          [
+            "Chicken Cup Bap",
+            "",
+            2400
+          ],
+          [
+            "Chicken & Ricotta Waffle",
+            "",
+            2500
+          ]
+        ]
+      },
+      {
+        "name": "Korean Fried Chicken",
+        "items": [
+          [
+            "Korean Fried Chicken Half & Half",
+            "",
+            3200
+          ],
+          [
+            "Korean Fried Chicken Large",
+            "",
+            3100
+          ],
+          [
+            "Korean Fried Chicken Small",
+            "",
+            1700
+          ]
+        ]
+      }
+    ],
+    "menuNote": "Selections from Surisan’s menu",
+    "address": "505 Beach Street, San Francisco, CA 94133",
+    "phone": "(415) 771-8449",
+    "email": "eat@surisansf.com",
+    "instagram": "surisansf",
+    "site": "https://surisansf.com/",
+    "orderUrl": "https://surisansf.com/menu",
+    "clip": {
+      "src": "/clips/review-DgT2MIugfdN.mp4",
+      "poster": "/clips/review-DgT2MIugfdN-poster.webp",
+      "href": "https://www.instagram.com/p/DgT2MIugfdN/",
+      "credit": "Posted by @surisansf for Surisan.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "tower-burger",
+    "name": "Tower Burger",
+    "label": "Tower Burger",
+    "cuisine": "Neighborhood burger counter",
+    "tagline": "Classic burgers and comfort food on Portola Drive.",
+    "color": "#191715",
+    "icon": "tower-burger-v133",
+    "prep": 0,
+    "category": "Burgers",
+    "items": [],
+    "address": "729 Portola Drive, San Francisco, CA 94127",
+    "phone": "(415) 653-1555",
+    "email": "towerburgersf@gmail.com",
+    "instagram": "towerburgersf",
+    "site": "https://www.instagram.com/towerburgersf/",
+    "siteCta": "See Tower Burger on Instagram",
+    "clip": {
+      "src": "/clips/review-DevC6d1pBak.mp4",
+      "poster": "/clips/review-DevC6d1pBak-poster.webp",
+      "href": "https://www.instagram.com/reel/DevC6d1pBak/",
+      "credit": "Posted by @towerburgersf for Tower Burger.",
+      "platform": "Instagram"
+    }
+  },
 ]
