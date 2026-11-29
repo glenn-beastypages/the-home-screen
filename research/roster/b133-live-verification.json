@@ -1,0 +1,36 @@
+{
+  "time": "2026-11-29T17:53:12.648Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "goods": {
+    "/goods/assets/index-DfXcltGf.js": "a595247a5c01a9a218a29e6f72456c28771649879e748e9084d7a3c491142c9c",
+    "/goods/assets/index-yRHWYr35.css": "918ac0918f5bd314f80728ba13cfd70f9baf9c2a7b25d8e0763af8e457a4c862"
+  },
+  "checkedAt": "2026-11-29T17:54:24+00:00",
+  "catalogCommit": "e752e55374960e1e6319d4c77f55eaa7f1a096b7",
+  "releasedCommit": "1b5fe469a0e13f4eb516f66f9943602d3d383d5a",
+  "deploy": "dep-dc6639arlj7c73esi3n0",
+  "goodsSource": "a8d8439b2405772d42c06575173b8f07f7015524",
+  "Chrome": {
+    "played": 19,
+    "cityTilesOpened": 3,
+    "backgroundsPlayed": 4
+  },
+  "iPhoneWebKit": {
+    "played": 19,
+    "cityTilesOpened": 3,
+    "backgroundsPlayed": 4
+  },
+  "hashedMediaAndIcons": 46,
+  "iconsOpened": 8,
+  "attachmentsReviewed": 13,
+  "categorySearch": [
+    "Bagels",
+    "Korean",
+    "Burgers/Hot Dogs",
+    "Breakfast/Diner"
+  ],
+  "goodsLocalHostChecks": 31
+}

@@ -13,3 +13,7 @@ The other clips appear on the existing Ocean Subs, Gyro King and Winky Dinky Dog
 @zoegabon and @officialdannyali join the Heavy Hitters in Foodies overflow. @whatbexsaid and @rsvpwithdanii enter as Newbies. @melsotel receives the supplied replacement portrait. The first Foodies page keeps its existing lineup.
 
 [Clip and artwork ledger](../research/roster/batch133.json) · [Original film credits](../public/clips/CREDITS.md)
+
+On the final public release, desktop Chrome and iPhone WebKit each played all 19 clips, opened all eight enlarged icons and reopened all three restaurants from their city tiles. Both matched the 46 media and artwork files to the release. Chrome also opened Breakfast/Diner, Korean, Burgers/Hot Dogs and Bagels from Search. Bagels now displays its own drawing.
+
+[Live verification record](../research/roster/b133-live-verification.json)
