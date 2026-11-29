@@ -1,5 +1,7 @@
 # BEASTY Pages workflow
 
+Leon has given standing approval to publish completed BEASTY Pages and BSTY Goods changes. Once the checks for the requested work pass, push the release and verify the affected flows on the live site. Ask before publishing only when Leon requests a preview or when a separate action requires his approval.
+
 When Leon says “refetch”, carry the current Glenn intake through completion. Read the fresh Messages thread and all attachments, reconcile every requested business, branch, category, creator and clip against the current catalog, implement the updates, push the release, and verify the final live site. Refetch once more before release to catch late additions. A message summary alone does not complete a refetch.
 
 Icon quality is part of intake. Compare supplied artwork with the business or creator's current official profile/site. Prefer a clear original asset, preserve the actual mark, remove screenshot controls and excess margins, and keep the full lettering inside the phone squircle. Inspect the finished asset at full size and at phone tile size. Correct recoverable crop, padding, alpha and resolution problems during the same task so Glenn does not need to send another “update icon” request. Flag an icon for follow-up only if the supplied and official artwork cannot yield a legible, accurate mark. Record the source and disposition with the batch.
