@@ -5,6 +5,8 @@ good idea" and "Keep them noted too". **Nothing in the app sells an affiliate
 spot yet**, so this is a record of the offer as he described it, not a
 description of anything that runs. It is here so the numbers survive the thread.
 
+**Current business rates (29 November 2026).** The affiliate listing is free. Biggie’s Member is $39 per month and BEASTY Member is $99 per month. The optional BEASTY icon glow adds $6.
+
 ## The offer
 
 His words, from the thread:

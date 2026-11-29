@@ -21,6 +21,7 @@ import type { Perk } from './membership'
  * creation for all Affiliates." That replaces the $69 / $99 figures from the
  * night before, and the per-year reading of them. WHICH YEARS EACH FEE COVERS
  * was re-cut on 2026-09-10; see AFFILIATE_FEES below for the current split.
+ * On 2026-11-29 Leon raised the Tier 3 monthly rate to $99.
  *
  * NOTHING HERE CHARGES A CARD. The free tier begins with a reserved spot and
  * the paid tiers are arranged with the operator once the spot is confirmed;
@@ -39,7 +40,7 @@ export interface AffiliateTier {
   nameLead: string
   nameTail: string
   mark?: 'ribbon' | 'gem'
-  /** Exactly as written by him: 'Free', '$69', '$99'. */
+  /** Display price for the business tier. */
   price: string
   priceNote?: string
   /** The sentence under the price — what this tier is for. */
@@ -133,7 +134,7 @@ export const AFFILIATE_TIERS: AffiliateTier[] = [
     nameLead: 'BEASTY',
     nameTail: 'Member',
     mark: 'gem',
-    price: '$69',
+    price: '$99',
     priceNote: 'per month. Add $6 for the icon glow',
     lead:
       'Includes everything in Tier 2, plus BEASTY’s highest level of business-page customization and customer engagement.',
