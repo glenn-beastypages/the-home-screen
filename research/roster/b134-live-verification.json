@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-30T21:22:26.706Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-C0r5ZrwJ.js": "18835fe3bf1fcc034137f30f3357991fbd7cf0030574fdd9af34de248a84b569",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CBFfeO-5.js": "b2245789b7d21ed6937b09682e6a938ba63f1db1c6569ba9b49ef6261b60c905",
+    "/goods/assets/index-DuKcwC7W.css": "c17b8b18e17abff411aa7a4c742c30bb60c43d7fe71644cfa9028193a20ac800"
+  },
+  "goodsSource": "3a175b9a45237444ea0b99bd8b5098ecd0756ff1",
+  "verifiedAt": "2026-11-30T21:23:00.027361+00:00",
+  "releaseCommit": "a16442a555d92dc595fd9dc89c089d641def35f4",
+  "renderDeploy": "dep-dc6u9qsipgvc739n17lg",
+  "Chrome": {
+    "clipsPlayed": 5,
+    "originalLinksVerified": 1,
+    "backgroundsPlayed": 2,
+    "cityTilesOpened": 4,
+    "enlargedIconsOpened": 5
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 5,
+    "originalLinksVerified": 1,
+    "backgroundsPlayed": 2,
+    "cityTilesOpened": 4,
+    "enlargedIconsOpened": 5
+  },
+  "mediaAndArtworkHashesMatched": 15,
+  "mobileChromeSearch": [
+    "Desi Pizza Bites",
+    "Pizza Zombie",
+    "Rob’s Zombies",
+    "Toki Bliss Pâtisserie",
+    "@liviaxdoll_"
+  ],
+  "goodsLocalHostChecks": 31
+}
