@@ -2171,6 +2171,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "whatbexsaid", "name": "@whatbexsaid", "label": "whatbexsaid", "icon": "foodie-whatbexsaid-v133"},
   {"handle": "officialdannyali", "name": "@officialdannyali", "label": "officialdannyali", "icon": "foodie-officialdannyali-v133"},
   {"handle": "rsvpwithdanii", "name": "@rsvpwithdanii", "label": "rsvpwithdanii", "icon": "foodie-rsvpwithdanii-v133"},
+  {"handle": "liviaxdoll_", "name": "@liviaxdoll_", "label": "liviaxdoll_", "icon": "foodie-liviaxdoll-v134"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3223,6 +3224,11 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "rsvpwithdanii", "place": "Surisan", "city": "San Francisco", "brand": "b_surisan", "reel": "https://www.instagram.com/reel/DaNpc1sRw8W/", "credit": "Review by @rsvpwithdanii at Surisan, San Francisco.", "clip": "creator"},
   {"by": "takeoutwithtuck", "place": "Winky Dinky Dogs", "city": "Oakland", "brand": "b_winkydinkydogs", "reel": "https://www.instagram.com/reel/DL8Qv3ySodm/", "credit": "Review by @takeoutwithtuck at Winky Dinky Dogs, Oakland.", "clip": true},
   {"by": "mayorbarbaralee", "place": "Winky Dinky Dogs at the Oakland Black-Eyed Pea Festival", "city": "Oakland", "brand": "b_winkydinkydogs", "reel": "https://www.instagram.com/p/Ddb3bNaBR-O/", "credit": "Posted by @mayorbarbaralee at the Oakland Black-Eyed Pea Festival on Telegraph Avenue.", "clip": true},
+  // Batch 134.
+  {"by": "thesnacksensei", "place": "United Mexican Bar & Grill", "city": "Hayward", "brand": "b_unitedmexicanbarandgrill", "reel": "https://www.instagram.com/reel/DgVqLtFTZgS/", "credit": "Review by @thesnacksensei at United Mexican Bar & Grill in Hayward.", "clip": true},
+  {"by": "sierra.eats.8", "place": "Nono’s Doughnuts & Cafe", "city": "Berkeley", "brand": "b_nonosdoughnutsberkeley", "reel": "https://www.instagram.com/reel/DgVw_SAylX3/", "credit": "Review by @sierra.eats.8 at Nono’s Doughnuts & Cafe in Berkeley.", "clip": true},
+  {"by": "baeareafo0die", "place": "Spinning Dough", "city": "Millbrae", "brand": "b_spinningdough", "reel": "https://www.instagram.com/reel/DgXuexKRjAQ/", "credit": "Posted by @baeareafo0die at Spinning Dough in Millbrae. The creator wrote the lyrics and credits Joanna as the singer.", "clip": true},
+  {"by": "liviaxdoll_", "place": "MT Music BBQ & Bar", "city": "Richmond", "brand": "b_mtmusicrichmond", "reel": "https://www.instagram.com/reel/DfiIrdPPwLz/", "credit": "Reviewed by @liviaxdoll_ in collaboration with @mtmusicrestaurant."},
 ]
 
 /*

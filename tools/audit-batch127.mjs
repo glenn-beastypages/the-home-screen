@@ -103,6 +103,21 @@ try {
     console.log('Played', post.code, post.by)
   }
 
+  for (const post of batch.linkedPosts ?? []) {
+    const creator = pageOfFoodie(post.by)
+    for (const [brand, reviews] of [[creator, reviewsBy(post.by)], [post.brand, reviewsOf(post.brand)]]) {
+      const index = reviews.findIndex((review) => review.href === post.reel)
+      assert(index >= 0, post.code)
+      await openBrand(brand)
+      const row = page.locator('.foodie-review').nth(index)
+      await row.locator('.foodie-review-head').click()
+      await row.locator('a[href="' + post.reel + '"]').waitFor()
+      assert.equal(await row.locator('video').count(), 0)
+      assert((await row.innerText()).includes('@' + post.collaborator), post.code)
+    }
+    console.log('Verified linked original on both pages', post.code, post.by)
+  }
+
   for (const [brand, expected] of Object.entries(batch.backgroundChecks)) {
     await openBrand(brand)
     const film = page.locator('.brand-film video')
@@ -135,7 +150,7 @@ try {
       assert.equal(await page.locator('.menu-row').count(), count, id)
     }
     await page.getByRole('button', { name: 'Go to the ' + listing.city + ' ' + (listing.cityPage ?? 'More goods') + ' page' }).click()
-    const tile = page.locator('.home-page:not([inert]) .home-grid').getByRole('button', { name: listing.name, exact: true })
+    const tile = page.locator('.home-page:not([inert]) .home-grid').getByRole('button', { name: listing.tileLabel ?? listing.name, exact: true })
     await tile.click()
     await page.getByRole('heading', { name: listing.name, exact: true }).waitFor()
     console.log('Opened city tile', listing.city, listing.name)

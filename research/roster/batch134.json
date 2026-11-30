@@ -1,0 +1,215 @@
+{
+  "previousCutoffRow": 254804,
+  "cutoffRow": 254911,
+  "lastGlennRow": 254911,
+  "posts": [
+    {
+      "by": "thesnacksensei",
+      "place": "United Mexican Bar & Grill",
+      "city": "Hayward",
+      "brand": "b_unitedmexicanbarandgrill",
+      "reel": "https://www.instagram.com/reel/DgVqLtFTZgS/",
+      "credit": "Review by @thesnacksensei at United Mexican Bar & Grill in Hayward.",
+      "clip": true,
+      "code": "DgVqLtFTZgS",
+      "asset": "/clips/review-DgVqLtFTZgS.mp4",
+      "poster": "/clips/review-DgVqLtFTZgS-poster.webp",
+      "messageRow": 254829,
+      "postingAccount": "thesnacksensei",
+      "excerpt": "33s-48s of 89s -> 3183KB"
+    },
+    {
+      "by": "sierra.eats.8",
+      "place": "Nono’s Doughnuts & Cafe",
+      "city": "Berkeley",
+      "brand": "b_nonosdoughnutsberkeley",
+      "reel": "https://www.instagram.com/reel/DgVw_SAylX3/",
+      "credit": "Review by @sierra.eats.8 at Nono’s Doughnuts & Cafe in Berkeley.",
+      "clip": true,
+      "code": "DgVw_SAylX3",
+      "asset": "/clips/review-DgVw_SAylX3.mp4",
+      "poster": "/clips/review-DgVw_SAylX3-poster.webp",
+      "messageRow": 254833,
+      "postingAccount": "sierra.eats.8",
+      "excerpt": "1s-16s of 16s -> 2680KB"
+    },
+    {
+      "by": "desipizzabites_dublin",
+      "place": "Desi Pizza Bites",
+      "city": "Dublin",
+      "brand": "b_desipizzabitesdublin",
+      "reel": "https://www.instagram.com/p/DgK82r1MWEh/",
+      "credit": "Posted by @desipizzabites_dublin for Desi Pizza Bites in Dublin.",
+      "clip": "primary",
+      "code": "DgK82r1MWEh",
+      "asset": "/clips/review-DgK82r1MWEh.mp4",
+      "poster": "/clips/review-DgK82r1MWEh-poster.webp",
+      "messageRow": 254840,
+      "postingAccount": "desipizzabites_dublin",
+      "excerpt": "0s-13s of 13s -> 2818KB"
+    },
+    {
+      "by": "pizzazombie_sanramon",
+      "place": "Pizza Zombie",
+      "city": "San Ramon",
+      "brand": "b_pizzazombiesanramon",
+      "reel": "https://www.instagram.com/reel/DQU-VjJki7N/",
+      "credit": "Posted by @pizzazombie_sanramon for Pizza Zombie in San Ramon.",
+      "clip": "primary",
+      "code": "DQU-VjJki7N",
+      "asset": "/clips/review-DQU-VjJki7N.mp4",
+      "poster": "/clips/review-DQU-VjJki7N-poster.webp",
+      "messageRow": 254851,
+      "postingAccount": "pizzazombie_sanramon",
+      "excerpt": "6s-21s of 21s -> 2134KB"
+    },
+    {
+      "by": "baeareafo0die",
+      "place": "Spinning Dough",
+      "city": "Millbrae",
+      "brand": "b_spinningdough",
+      "reel": "https://www.instagram.com/reel/DgXuexKRjAQ/",
+      "credit": "Posted by @baeareafo0die at Spinning Dough in Millbrae. The creator wrote the lyrics and credits Joanna as the singer.",
+      "clip": true,
+      "code": "DgXuexKRjAQ",
+      "asset": "/clips/review-DgXuexKRjAQ.mp4",
+      "poster": "/clips/review-DgXuexKRjAQ-poster.webp",
+      "messageRow": 254910,
+      "postingAccount": "baeareafo0die",
+      "excerpt": "6s-21s of 42s -> 3469KB"
+    }
+  ],
+  "placements": {
+    "dublin-goods-5": "b_desipizzabitesdublin",
+    "beasty-pizza2-7": "b_desipizzabitesdublin",
+    "san-ramon-goods2-2": "b_pizzazombiesanramon",
+    "beasty-pizza2-8": "b_pizzazombiesanramon",
+    "concord-goods2-5": "b_robszombies",
+    "beasty-sandwiches2-1": "b_robszombies",
+    "milpitas-goods-12": "b_tokiblissmilpitas",
+    "beasty-sweets2-5": "b_tokiblissmilpitas",
+    "beasty-bakery2-1": "b_tokiblissmilpitas",
+    "beasty-foodies2-396": "b_foodieliviaxdoll"
+  },
+  "listings": {
+    "b_desipizzabitesdublin": {
+      "name": "Desi Pizza Bites",
+      "city": "Dublin",
+      "cityPage": "Goods"
+    },
+    "b_pizzazombiesanramon": {
+      "name": "Pizza Zombie",
+      "city": "San Ramon",
+      "cityPage": "More goods"
+    },
+    "b_robszombies": {
+      "name": "Rob’s Zombies",
+      "city": "Concord",
+      "cityPage": "More goods",
+      "tileLabel": "Rob’s Zombies, no website"
+    },
+    "b_tokiblissmilpitas": {
+      "name": "Toki Bliss Pâtisserie",
+      "city": "Milpitas",
+      "cityPage": "Goods"
+    }
+  },
+  "menus": {
+    "b_desipizzabitesdublin": {
+      "pricedItems": 0,
+      "source": "https://desi-pizza-bites.square.site/"
+    },
+    "b_pizzazombiesanramon": {
+      "pricedItems": 0,
+      "source": "https://order.online/store/pizza-zombie-san-ramon-23217774/"
+    },
+    "b_robszombies": {
+      "pricedItems": 0,
+      "source": "https://www.instagram.com/robs_zombies/"
+    },
+    "b_tokiblissmilpitas": {
+      "pricedItems": 0,
+      "source": "https://mylightspeed.app/AMCCFPKV/C-ordering"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_desipizzabitesdublin",
+      "asset": "/icons/desi-pizza-bites-dublin-v134.webp",
+      "source": "https://www.instagram.com/desipizzabites_dublin/",
+      "attachment": "IMG_1566",
+      "disposition": "Matched the official round mark. Used the higher-resolution supplied mark and set it on white as requested."
+    },
+    {
+      "profilePage": "b_pizzazombiesanramon",
+      "asset": "/icons/pizza-zombie-san-ramon-v134.webp",
+      "source": "https://www.instagram.com/pizzazombie_sanramon/",
+      "attachment": "IMG_1575",
+      "disposition": "Used Glenn’s requested orange slice version. Compared with the official profile’s ringed version and removed the screenshot surround."
+    },
+    {
+      "profilePage": "b_robszombies",
+      "asset": "/icons/robs-zombies-v134.webp",
+      "source": "https://www.instagram.com/robs_zombies/",
+      "attachment": "IMG_1580",
+      "disposition": "Matched the official zombie avatar and cropped the sharper supplied illustration on black."
+    },
+    {
+      "profilePage": "b_tokiblissmilpitas",
+      "asset": "/icons/toki-bliss-milpitas-v134.webp",
+      "source": "https://images.squarespace-cdn.com/content/v1/68c784aa79871e39432cb69a/17906520-bc32-4141-aa09-dbec7763e349/TBlogoF.png",
+      "attachment": "IMG_1615",
+      "disposition": "Used the original transparent mark from the business site. The supplied screenshot shows the same gold lettering."
+    },
+    {
+      "profilePage": "b_foodieliviaxdoll",
+      "asset": "/icons/foodie-liviaxdoll-v134.webp",
+      "source": "https://www.instagram.com/liviaxdoll_/",
+      "attachment": "IMG_1568",
+      "disposition": "The official profile showed the same portrait as the attachment in a 1,077-pixel square. Used the full square and checked the 60-pixel squircle."
+    }
+  ],
+  "attachmentLedger": {
+    "IMG_1566": "Desi Pizza Bites round artwork",
+    "IMG_1567": "Dublin store and official ordering link",
+    "IMG_1568": "Portrait and Mediocre placement for @liviaxdoll_. Matched the supplied portrait to the official profile.",
+    "IMG_1569": "Pizza Zombie round badge",
+    "IMG_1570": "Pizza Zombie contact information",
+    "IMG_1571": "Pizza Zombie San Ramon profile",
+    "IMG_1572": "Pizza Zombie pickup address and order menu",
+    "IMG_1575": "Replacement Pizza Zombie icon, selected by Glenn",
+    "IMG_1577": "Rob’s Zombies contact information",
+    "IMG_1578": "Concord address and profile",
+    "IMG_1579": "Rob’s Zombies artwork",
+    "IMG_1580": "Cleaner copy of Rob’s Zombies artwork",
+    "IMG_1615": "Toki Bliss artwork",
+    "IMG_1616": "Toki Bliss Milpitas profile and address",
+    "IMG_1617": "Toki Bliss website contact details"
+  },
+  "backgroundChecks": {
+    "b_desipizzabitesdublin": "/clips/review-DgK82r1MWEh.mp4",
+    "b_pizzazombiesanramon": "/clips/review-DQU-VjJki7N.mp4"
+  },
+  "goodsDescriptionSize": "15px",
+  "sourceDecisions": [
+    "Rob’s Zombies was absent under its name, profile, phone and street address. Added it once as a deli and sandwiches business with the website-pilot flag. Concord’s existing deli seat stays.",
+    "The current Pastries seat on Sweets is occupied. Toki Bliss goes on More sweets and More bakeries, with Pastries shown on its business page.",
+    "United Mexican Bar & Grill, Nono’s Doughnuts & Cafe and Spinning Dough reuse their existing venue and creator pages."
+  ],
+  "linkedPosts": [
+    {
+      "code": "DfiIrdPPwLz",
+      "reel": "https://www.instagram.com/reel/DfiIrdPPwLz/",
+      "messageRow": 254843,
+      "attachment": "IMG_1568",
+      "requestedFoodieTier": "Mediocre",
+      "status": "Verified in signed-in Chrome. Linked on the creator and business pages. Instagram limits the original video’s audience, so it is kept on Instagram.",
+      "by": "liviaxdoll_",
+      "collaborator": "mtmusicrestaurant",
+      "brand": "b_mtmusicrichmond"
+    }
+  ],
+  "creatorPlacements": {
+    "liviaxdoll_": "Mediocre"
+  }
+}

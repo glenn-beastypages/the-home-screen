@@ -1435,3 +1435,10 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DL8Qv3ySodm.mp4` | [Original](https://www.instagram.com/reel/DL8Qv3ySodm/) | Review by @takeoutwithtuck at Winky Dinky Dogs, Oakland. 9s-24s |
 | `review-Ddb3bNaBR-O.mp4` | [Original](https://www.instagram.com/p/Ddb3bNaBR-O/) | Posted by @mayorbarbaralee at the Oakland Black-Eyed Pea Festival on Telegraph Avenue. 2s-17s |
 | `review-DevC6d1pBak.mp4` | [Original](https://www.instagram.com/reel/DevC6d1pBak/) | Posted by @towerburgersf for Tower Burger. 5s-20s |
+
+<!-- Batch 134. -->
+| `review-DgVqLtFTZgS.mp4` | [Original](https://www.instagram.com/reel/DgVqLtFTZgS/) | Review by @thesnacksensei at United Mexican Bar & Grill in Hayward. 33s-48s |
+| `review-DgVw_SAylX3.mp4` | [Original](https://www.instagram.com/reel/DgVw_SAylX3/) | Review by @sierra.eats.8 at Nono’s Doughnuts & Cafe in Berkeley. 1s-16s |
+| `review-DgK82r1MWEh.mp4` | [Original](https://www.instagram.com/p/DgK82r1MWEh/) | Posted by @desipizzabites_dublin for Desi Pizza Bites in Dublin. 0s-13s |
+| `review-DQU-VjJki7N.mp4` | [Original](https://www.instagram.com/reel/DQU-VjJki7N/) | Posted by @pizzazombie_sanramon for Pizza Zombie in San Ramon. 6s-21s |
+| `review-DgXuexKRjAQ.mp4` | [Original](https://www.instagram.com/reel/DgXuexKRjAQ/) | Posted by @baeareafo0die at Spinning Dough in Millbrae. The creator wrote the lyrics and credits Joanna as the singer. 6s-21s |

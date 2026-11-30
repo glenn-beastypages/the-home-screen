@@ -2936,4 +2936,15 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-394': 'b_foodiewhatbexsaid',
   'beasty-foodies2-15': 'b_foodieofficialdannyali',
   'beasty-foodies2-395': 'b_foodiersvpwithdanii',
+  // Batch 134.
+  'dublin-goods-5': 'b_desipizzabitesdublin',
+  'beasty-pizza2-7': 'b_desipizzabitesdublin',
+  'san-ramon-goods2-2': 'b_pizzazombiesanramon',
+  'beasty-pizza2-8': 'b_pizzazombiesanramon',
+  'concord-goods2-5': 'b_robszombies',
+  'beasty-sandwiches2-1': 'b_robszombies',
+  'milpitas-goods-12': 'b_tokiblissmilpitas',
+  'beasty-sweets2-5': 'b_tokiblissmilpitas',
+  'beasty-bakery2-1': 'b_tokiblissmilpitas',
+  'beasty-foodies2-396': 'b_foodieliviaxdoll',
 }
