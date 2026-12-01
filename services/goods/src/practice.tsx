@@ -1,3 +1,4 @@
+import { KeepItem, useItemReview, type ItemReview } from "./trade-item-review";
 import { DeliveryMethodPicker } from "./shipping";
 import { PracticeOffer } from "./practice-offer";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -246,7 +247,13 @@ export function PracticeStart({
     </article>
   );
 }
-function PracticeTotals({ terms }: { terms: PracticeTerms }) {
+function PracticeTotals({
+  terms,
+  review,
+}: {
+  terms: PracticeTerms;
+  review?: ItemReview;
+}) {
   const sides = [
     {
       label: "You give",
@@ -264,34 +271,40 @@ function PracticeTotals({ terms }: { terms: PracticeTerms }) {
   return (
     <div className="practice-terms">
       {sides.map(({ label, items, cash, linkItems }) => {
-        const total = items.reduce(
+        const kept = items.filter((it) => !review?.excluded.includes(it.id));
+        const total = kept.reduce(
           (sum, item) => sum + (item.priceCents ?? 0),
           cash,
         );
-        const unpriced = items.filter(
-          (item) => item.priceCents === null,
-        ).length;
+        const unpriced = kept.filter((item) => item.priceCents === null).length;
         return (
           <section key={label}>
             <h3>
               {label} ·{" "}
-              {cash || unpriced < items.length
+              {cash || unpriced < kept.length
                 ? money(total)
                 : "Value not listed"}
-              {unpriced > 0 && (cash > 0 || unpriced < items.length)
+              {unpriced > 0 && (cash > 0 || unpriced < kept.length)
                 ? ` + ${unpriced} unpriced`
                 : ""}
             </h3>
             <ul>
               {items.map((it) => (
-                <li key={it.id}>
-                  {it.code} ·{" "}
-                  {linkItems ? (
-                    <Link to={"/items/" + it.id}>{it.title}</Link>
-                  ) : (
-                    it.title
-                  )}{" "}
-                  · {it.priceCents === null ? "Unpriced" : money(it.priceCents)}
+                <li
+                  key={it.id}
+                  data-removed={review?.excluded.includes(it.id) || undefined}
+                >
+                  <span>
+                    {it.code} ·{" "}
+                    {linkItems ? (
+                      <Link to={"/items/" + it.id}>{it.title}</Link>
+                    ) : (
+                      it.title
+                    )}{" "}
+                    ·{" "}
+                    {it.priceCents === null ? "Unpriced" : money(it.priceCents)}
+                  </span>
+                  {review && <KeepItem item={it} review={review} />}
                 </li>
               ))}
               {cash > 0 && <li>Cash · {money(cash)}</li>}
@@ -309,12 +322,15 @@ type Detail = {
 };
 export function PracticeDetail({ id }: { id: string }) {
   const { user, requireUser } = useApp();
-  const [editing, setEditing] = useState(false);
+  const [editingOffer, setEditingOffer] = useState<string>();
   const record = useResource<Detail>(user ? "/practice/" + id : null);
   const [body, setBody] = useState(""),
     [busy, setBusy] = useState(false),
     [error, setError] = useState("");
   const s = record.data?.session;
+  const offerKey = id + "/" + s?.version;
+  const review = useItemReview(offerKey);
+  const editing = editingOffer === offerKey;
   if (!user)
     return (
       <button className="button" onClick={() => requireUser()}>
@@ -447,7 +463,15 @@ export function PracticeDetail({ id }: { id: string }) {
         </>
       ) : (
         <>
-          {s.offer?.terms && <PracticeTotals terms={s.offer.terms} />}
+          {s.offer?.terms && !editing && (
+            <>
+              {review.excluded.length > 0 && <h2>Your counteroffer draft</h2>}
+              <PracticeTotals
+                terms={s.offer.terms}
+                review={s.state === "countered" ? review : undefined}
+              />
+            </>
+          )}
           {s.offer && !s.offer.terms && (
             <div className="practice-total">
               <span>Your offer</span>
@@ -460,47 +484,60 @@ export function PracticeDetail({ id }: { id: string }) {
             <span>Fulfillment</span>
             <strong>{ship ? "Shipping" : "Local pickup"}</strong>
           </div>
-          <section className="practice-status" aria-live="polite">
-            {s.state === "complete" ? (
-              <Check size={22} />
-            ) : (
-              <Package size={22} />
-            )}
-            <div>
-              <h2>{stageLabel[s.state]}</h2>
-              <p>
-                {next?.[0] ||
-                  (s.state === "complete"
-                    ? "Your simulated exchange is complete."
-                    : "This simulated exchange was canceled.")}
-              </p>
-              {ship &&
-                ["transit", "received", "complete"].includes(s.state) && (
-                  <small>
-                    Practice tracking · BSTY-{s.id.slice(0, 8).toUpperCase()}
-                  </small>
-                )}
-            </div>
-          </section>
+          {!editing && !review.excluded.length && (
+            <section className="practice-status" aria-live="polite">
+              {s.state === "complete" ? (
+                <Check size={22} />
+              ) : (
+                <Package size={22} />
+              )}
+              <div>
+                <h2>{stageLabel[s.state]}</h2>
+                <p>
+                  {next?.[0] ||
+                    (s.state === "complete"
+                      ? "Your simulated exchange is complete."
+                      : "This simulated exchange was canceled.")}
+                </p>
+                {ship &&
+                  ["transit", "received", "complete"].includes(s.state) && (
+                    <small>
+                      Practice tracking · BSTY-{s.id.slice(0, 8).toUpperCase()}
+                    </small>
+                  )}
+              </div>
+            </section>
+          )}
           {s.state === "countered" &&
             (editing ? (
-              <PracticeOffer
-                item={record.data!.listing}
-                session={s}
-                onSaved={() => {
-                  setEditing(false);
-                  record.reload();
-                }}
-              />
+              <>
+                <PracticeOffer
+                  item={record.data!.listing}
+                  session={s}
+                  excludedIds={review.excluded}
+                  onSaved={() => {
+                    setEditingOffer(undefined);
+                    record.reload();
+                  }}
+                />
+                <button
+                  className="text-button"
+                  onClick={() => setEditingOffer(undefined)}
+                >
+                  Back to offer
+                </button>
+              </>
             ) : (
               <button
                 className="button secondary"
-                onClick={() => setEditing(true)}
+                onClick={() => setEditingOffer(offerKey)}
               >
-                Change items or cash
+                {review.excluded.length
+                  ? "Review counteroffer"
+                  : "Change items or cash"}
               </button>
             ))}
-          {next && !editing && (
+          {next && !editing && !review.excluded.length && (
             <button
               className="button"
               disabled={busy}
@@ -509,17 +546,18 @@ export function PracticeDetail({ id }: { id: string }) {
               {next[1]}
             </button>
           )}
-          {["confirmed", "offered", "countered"].includes(s.state) && (
-            <button
-              className="text-button"
-              disabled={busy}
-              onClick={() => void act("cancel")}
-            >
-              {s.state === "countered"
-                ? "Decline counteroffer"
-                : "Cancel " + kindNames[s.kind].toLowerCase()}
-            </button>
-          )}
+          {!editing &&
+            ["confirmed", "offered", "countered"].includes(s.state) && (
+              <button
+                className="text-button"
+                disabled={busy}
+                onClick={() => void act("cancel")}
+              >
+                {s.state === "countered"
+                  ? "Decline counteroffer"
+                  : "Cancel " + kindNames[s.kind].toLowerCase()}
+              </button>
+            )}
           <Link className="back-link" to={destination[s.kind]}>
             {s.kind === "trade" ? "View trades" : "View orders"}{" "}
             <ArrowRight size={16} />

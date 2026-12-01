@@ -1,3 +1,4 @@
+import { useItemReview } from "./trade-item-review";
 import { PracticeHistory } from "./practice";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -276,7 +277,7 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
   const [reason, setReason] = useState("");
   const [busy, setBusy] = useState(false);
   const [actionError, setActionError] = useState("");
-  const [excludedId, setExcludedId] = useState<string>();
+  const review = useItemReview(id + "/" + trade?.revision);
   const [counter, setCounter] = useState<Trade | null>(null);
   const poll = useRef<() => void>(() => {});
   const command = useRef(0);
@@ -481,7 +482,9 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               <ArrowLeftRight size={19} aria-hidden />
               <h2>
                 {pending
-                  ? "Current offer"
+                  ? review.excluded.length && incoming
+                    ? "Your counteroffer draft"
+                    : "Current offer"
                   : accepted || trade.state === "disputed"
                     ? "Reserved items"
                     : completed
@@ -501,17 +504,10 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               state={trade.state}
               fulfillment={trade.fulfillment}
               protectedCash={trade.cashDifferenceCents}
-              onRemove={
-                pending && incoming
-                  ? (id) => {
-                      setExcludedId(id);
-                      setCounter(trade);
-                    }
-                  : undefined
-              }
+              review={pending && incoming ? review : undefined}
               cash={yourCash}
             />
-            {protectedShipping && pending && (
+            {protectedShipping && pending && !review.excluded.length && (
               <ShippingTerms
                 yours={totalValue(yours).cents}
                 theirs={totalValue(theirs).cents}
@@ -522,7 +518,8 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
               <div className="swap-controls">
                 {incoming ? (
                   <>
-                    {trade.agreedCashCents && trade.fulfillment !== "meetup" ? (
+                    {review.excluded.length ? null : trade.agreedCashCents &&
+                      trade.fulfillment !== "meetup" ? (
                       <p>
                         Send a counteroffer with local pickup or remove the cash
                         to ship.
@@ -536,10 +533,14 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
                       </button>
                     )}
                     <button
-                      className="button secondary"
+                      className={
+                        review.excluded.length ? "button" : "button secondary"
+                      }
                       onClick={() => setCounter(trade)}
                     >
-                      Counteroffer
+                      {review.excluded.length
+                        ? "Review counteroffer"
+                        : "Counteroffer"}
                     </button>
                     <button
                       className="text-button"
@@ -663,13 +664,10 @@ function TradeWorkspace({ id, userId }: { id: string; userId: string }) {
       {counter && (
         <TradeComposer
           trade={counter}
-          excludedId={excludedId}
+          excludedIds={review.excluded}
           other={other}
           onUpdate={apply}
-          onClose={() => {
-            setCounter(null);
-            setExcludedId(undefined);
-          }}
+          onClose={() => setCounter(null)}
         />
       )}
       {action && (

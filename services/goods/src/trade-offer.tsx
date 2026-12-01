@@ -1,3 +1,4 @@
+import { KeepItem, type ItemReview } from "./trade-item-review";
 import { OfferCash, useOfferCash, totalValue } from "./offer-cash";
 import { ExchangeMark, ExchangeObject } from "./exchange-object";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
@@ -113,7 +114,7 @@ export function SwapSummary({
   theirs,
   state,
   fulfillment,
-  onRemove,
+  review,
   protectedCash = 0,
   cash = 0,
 }: {
@@ -122,13 +123,15 @@ export function SwapSummary({
   state?: string;
   fulfillment: Fulfillment;
   protectedCash?: number;
-  onRemove?: (id: string) => void;
+  review?: ItemReview;
   cash?: number;
 }) {
-  const cashTotal = protectedCash
-    ? Math.sign(totalValue(theirs).cents - totalValue(yours).cents) *
-      protectedCash
-    : cash;
+  const changed = Boolean(review?.excluded.length);
+  const cashTotal =
+    protectedCash && !changed
+      ? Math.sign(totalValue(theirs).cents - totalValue(yours).cents) *
+        protectedCash
+      : cash;
   return (
     <div className="swap-summary">
       {cashTotal !== 0 && (
@@ -155,9 +158,13 @@ export function SwapSummary({
             <SideHeading
               title={title}
               summary={
-                yours.length > 1 || theirs.length > 1 ? "bundle" : "single"
+                cashTotal || changed || yours.length > 1 || theirs.length > 1
+                  ? "bundle"
+                  : "single"
               }
-              items={items}
+              items={items.filter(
+                (item) => !review?.excluded.includes(item.id),
+              )}
               cash={Math.max(
                 0,
                 title === "Your items" ? cashTotal : -cashTotal,
@@ -165,7 +172,10 @@ export function SwapSummary({
             />
             <ul className="swap-items">
               {items.map((item, index) => (
-                <li key={item.id}>
+                <li
+                  key={item.id}
+                  data-removed={review?.excluded.includes(item.id) || undefined}
+                >
                   <Link
                     className={
                       state && index === 0 ? "trade-receipt-photo" : "swap-item"
@@ -182,16 +192,7 @@ export function SwapSummary({
                       </>
                     )}
                   </Link>
-                  {onRemove && items.length > 1 && (
-                    <button
-                      type="button"
-                      className="text-button item-counter"
-                      aria-label={"Remove " + item.title + " in a counteroffer"}
-                      onClick={() => onRemove(item.id)}
-                    >
-                      Remove from offer
-                    </button>
-                  )}
+                  {review && <KeepItem item={item} review={review} />}
                 </li>
               ))}
             </ul>
@@ -391,7 +392,7 @@ export function TradeComposer({
   theirListing,
   yourListing,
   trade,
-  excludedId,
+  excludedIds = [],
   other: participant,
   onClose,
   onUpdate,
@@ -400,7 +401,7 @@ export function TradeComposer({
   theirListing?: Listing;
   yourListing?: Listing;
   trade?: Trade;
-  excludedId?: string;
+  excludedIds?: string[];
   other?: Profile;
   onClose: () => void;
   onUpdate?: (trade: Trade) => void;
@@ -420,19 +421,21 @@ export function TradeComposer({
   const [ownIds, setOwnIds] = useState<string[]>(
     () =>
       original?.yours
-        .filter((item) => item.id !== excludedId)
+        .filter((item) => !excludedIds.includes(item.id))
         .map((item) => item.id) ?? (yourListing ? [yourListing.id] : []),
   );
   const [theirIds, setTheirIds] = useState<string[]>(
     () =>
       original?.theirs
-        .filter((item) => item.id !== excludedId)
+        .filter((item) => !excludedIds.includes(item.id))
         .map((item) => item.id) ?? (requested ? [requested.id] : []),
   );
   const [method, setMethod] = useState<Fulfillment>(
     trade?.fulfillment ?? "meetup",
   );
-  const [balance, setBalance] = useState(Boolean(trade?.cashDifferenceCents));
+  const [balance, setBalance] = useState(
+    Boolean(trade?.cashDifferenceCents && !excludedIds.length),
+  );
   const [cashAmount, setCashAmount] = useState(
     trade?.cashDifferenceCents
       ? (trade.cashDifferenceCents / 100).toFixed(2)

@@ -10,10 +10,12 @@ import { practiceShelf, type Method, type Practice } from "./practice-types";
 export function PracticeOffer({
   item,
   session,
+  excludedIds = [],
   onSaved,
 }: {
   item: Listing;
   session?: Practice;
+  excludedIds?: string[];
   onSaved?: () => void;
 }) {
   const { go } = useApp();
@@ -23,10 +25,14 @@ export function PracticeOffer({
   );
   const prior = session?.offer?.terms;
   const [offered, setOffered] = useState<string[] | null>(
-    prior?.offered.map((it) => it.id) ?? null,
+    prior?.offered
+      .map((it) => it.id)
+      .filter((id) => !excludedIds.includes(id)) ?? null,
   );
   const [requested, setRequested] = useState(
-    prior?.requested.map((it) => it.id) ?? [item.id],
+    prior?.requested
+      .map((it) => it.id)
+      .filter((id) => !excludedIds.includes(id)) ?? [item.id],
   );
   const [method, setMethod] = useState<Method>(session ? "pickup" : "shipping");
   const cash = useOfferCash(prior?.cashCents ?? 0);
