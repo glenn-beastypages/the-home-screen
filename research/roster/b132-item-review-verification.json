@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-01T00:58:36.024Z",
+  "id": "dep-dc71epuklokc73ckav30",
+  "releaseCommit": "57b9c684eadcc45771b5aae140db2c5e390c4318",
+  "liveAt": "2026-12-01T00:56:14.386406Z",
+  "goodsSource": "1a4b7057e8c10b4356c64447e99af5cb6b5ecb7d",
+  "lastGlennIncomingRow": 254911,
+  "feedbackDate": "2026-11-27",
+  "hostAssets": {
+    "pagesHealth": true,
+    "goodsHealth": true,
+    "googleSignInAdvertised": true,
+    "beastySignInAdvertised": true,
+    "verifiedAt": "2026-12-01T00:56:37.878Z",
+    "goodsStylesheet": "/goods/assets/index-BBXwda6l.css",
+    "goodsStylesheetSha256": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9",
+    "goodsScript": "/goods/assets/index-C6-uqZ5h.js",
+    "goodsScriptSha256": "22e2731f07d498b3fabeee0911f28250c5a89c3b3b489d3cbbac20a4852f64c3"
+  },
+  "livePracticeWalk": {
+    "surface": "Signed-in Google Chrome on beastypages.com/goods",
+    "scenario": "Private practice trade with the Mission Shelf simulated seller",
+    "observations": [
+      "Before publication, the incoming two-for-three pickup counteroffer only offered Change items or cash, Accept pickup counteroffer, and Decline counteroffer.",
+      "After publication, Your turn opened the same saved $42-for-$90 bundle with all five Keep item checkboxes.",
+      "Unchecking the book and Pentax camera changed the listing totals to $18 and $40 and replaced the accept action with Review counteroffer. Restoring the camera returned its side to $90.",
+      "The editor preserved both removals. Adding the book using A2 showed Request $2. Removing it again by code restored Add $22.",
+      "Applying $22 balanced the totals at $40 each. Editing it to $5, sending and refreshing showed $23 versus $40, with only the kept items.",
+      "The simulated seller accepted the pickup proposal. After both simulation steps, Completed and the $5 cash term survived a second refresh."
+    ],
+    "sideEffect": "One completed private practice entry. No real trade, payment, shipping label or inventory reservation."
+  },
+  "isolatedMemberWalk": [
+    "A recipient could remove or restore either item in a one-for-one private pickup offer on a phone. Only the unmodified offer could be accepted.",
+    "The recipient replaced the camera by shelf code and changed the cash from $48 to $28. Both accounts reloaded the persisted $70-for-$70 counteroffer.",
+    "Both people see the agreed items reserved. The removed camera remains available for a different trade."
+  ],
+  "regression": {
+    "serverTests": 53,
+    "desktopAndMobileChromeCases": 16,
+    "focusedChromeRerun": 10,
+    "actualHostChecks": 31
+  },
+  "pages": {
+    "latestRequest": "Spinning Dough",
+    "clip": "DgXuexKRjAQ",
+    "verifiedIn": [
+      "Chrome",
+      "iPhone WebKit"
+    ],
+    "playbackRetry": "The first WebKit run timed out waiting for a video to advance. The independent rerun played all five excerpts."
+  },
+  "evidence": [
+    "b132/item-review/member-pick-mobile.png",
+    "b132/item-review/member-counter-desktop.png"
+  ]
+}

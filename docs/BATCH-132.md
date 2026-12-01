@@ -13,3 +13,9 @@ Practice and member trades support bundles and an optional amount either person 
 Two isolated accounts negotiated two-for-three and three-for-five offers, reversed the pickup cash payer, and exchanged private messages in desktop and mobile Chrome. The shipping counteroffer removed cash before the traders exchanged tracking numbers and confirmed receipt. A separate pickup trade preserved its $8.50 term through a retry and both confirmations. The 53 server tests included the approved marketplace photo fixture. Payment providers, addresses and tracking numbers in these tests were fixtures.
 
 [Live release and Chrome verification](../research/roster/b132-cash-suggestion-verification.json) · [Cash suggestion](../research/roster/b132/cash-choice.png) · [Recipient’s mobile view](../research/roster/b132/cash-recipient-mobile.png)
+
+### November 30 item review
+
+Recipients can keep or remove each item in an incoming offer, including the only item on either side. The draft shows revised listing totals. Reviewing the counteroffer lets the recipient add a replacement by shelf code or adjust pickup cash. The other trader must agree before the items are reserved. Practice counteroffers use the same item controls.
+
+[Browser verification](../research/roster/b132-item-review-verification.json) · [Mobile recipient view](../research/roster/b132/item-review/member-pick-mobile.png) · [Revised offer on desktop](../research/roster/b132/item-review/member-counter-desktop.png)
