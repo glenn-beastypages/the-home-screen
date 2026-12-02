@@ -1442,3 +1442,18 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DgK82r1MWEh.mp4` | [Original](https://www.instagram.com/p/DgK82r1MWEh/) | Posted by @desipizzabites_dublin for Desi Pizza Bites in Dublin. 0s-13s |
 | `review-DQU-VjJki7N.mp4` | [Original](https://www.instagram.com/reel/DQU-VjJki7N/) | Posted by @pizzazombie_sanramon for Pizza Zombie in San Ramon. 6s-21s |
 | `review-DgXuexKRjAQ.mp4` | [Original](https://www.instagram.com/reel/DgXuexKRjAQ/) | Posted by @baeareafo0die at Spinning Dough in Millbrae. The creator wrote the lyrics and credits Joanna as the singer. 6s-21s |
+
+<!-- Batch 135. -->
+| `review-DgX6Z8VBSuB.mp4` | [Original](https://www.instagram.com/reel/DgX6Z8VBSuB/) | Review by @liveitholistic at Lucky Three Seven, Oakland. 24s-39s |
+| `review-DfqVfaDAxdL.mp4` | [Original](https://www.instagram.com/p/DfqVfaDAxdL/) | Posted by @olesia_cake_studio, showing Olesia Cake Studio’s mini cupcake cart at a private event. 2s-17s |
+| `review-DgazpBqS5Df.mp4` | [Original](https://www.instagram.com/reel/DgazpBqS5Df/) | Review by @heraldh at Wagyu Factory, Oakland. Check the restaurant for current prices and offerings. 41s-56s |
+| `review-DgayiTaBsQ6.mp4` | [Original](https://www.instagram.com/reel/DgayiTaBsQ6/) | Review by @yummylouey at Mumu Hot Pot — Pleasanton, Pleasanton. 1s-16s |
+| `review-C7AUP7FyQiR.mp4` | [Original](https://www.instagram.com/reel/C7AUP7FyQiR/) | Review by @yourglobalfoodiebff at Thanh Long, San Francisco. 3s-18s |
+| `review-Df59fX4sNb5.mp4` | [Original](https://www.instagram.com/reel/Df59fX4sNb5/) | Review by @taranexploro at Thanh Long, San Francisco. 46s-61s |
+| `review-Dgbbo2vSkHf.mp4` | [Original](https://www.instagram.com/reel/Dgbbo2vSkHf/) | Review by @thesauceboss_ at Thanh Long, San Francisco. 5s-20s |
+| `review-DUpP5XuEVev.mp4` | [Original](https://www.instagram.com/reel/DUpP5XuEVev/) | Review by @thesnacksensei at Thanh Long, San Francisco. 32s-47s |
+| `review-DN1FQ8CwsXF.mp4` | [Original](https://www.instagram.com/reel/DN1FQ8CwsXF/) | Review by @snackateriansf at Thanh Long, San Francisco. 5s-20s |
+| `review-CvXdB43t3H_.mp4` | [Original](https://www.instagram.com/reel/CvXdB43t3H_/) | Review by @daeatzwitbri at Thanh Long, San Francisco. 3s-18s |
+| `review-DSEaHOAkScz.mp4` | [Original](https://www.instagram.com/reel/DSEaHOAkScz/) | Review by @mama_sheedz at Thanh Long, San Francisco. 2s-17s |
+| `review-DBhdqiYN0TF.mp4` | [Original](https://www.instagram.com/reel/DBhdqiYN0TF/) | Review by @bayarea_fooddreamz at Thanh Long, San Francisco. 15s-30s |
+| `review-DQuH3TfDpTJ.mp4` | [Original](https://www.instagram.com/reel/DQuH3TfDpTJ/) | Review by @younggotflavors at Thanh Long, San Francisco. 7s-22s |

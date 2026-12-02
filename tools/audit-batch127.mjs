@@ -118,6 +118,17 @@ try {
     console.log('Verified linked original on both pages', post.code, post.by)
   }
 
+  for (const { brand, heading, href, by } of batch.linkedPanels ?? []) {
+    await openBrand(brand)
+    const panel = page.locator('.brand-panel').filter({
+      has: page.getByRole('button', { name: heading, exact: true }),
+    })
+    await panel.getByRole('button', { name: heading, exact: true }).click()
+    await panel.locator('a[href="' + href + '"]').waitFor()
+    if (by) assert((await panel.innerText()).includes('@' + by))
+    console.log('Verified panel link', brand, heading)
+  }
+
   for (const [brand, expected] of Object.entries(batch.backgroundChecks)) {
     await openBrand(brand)
     const film = page.locator('.brand-film video')

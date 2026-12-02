@@ -4322,6 +4322,8 @@ export const LOCAL_SEED: LocalSeed[] = [
     slug: 'olesia-cake-studio',
     clip: {"src": "/clips/olesia-team-event-v86.mp4", "poster": "/clips/olesia-team-event-v86-poster.webp", "href": "https://www.instagram.com/reel/De-OlS9Awuh/", "credit": "Posted by @olesia_cake_studio", "platform": "Instagram"},
 
+    clips: [{"src": "/clips/review-DfqVfaDAxdL.mp4", "poster": "/clips/review-DfqVfaDAxdL-poster.webp", "href": "https://www.instagram.com/p/DfqVfaDAxdL/", "credit": "Posted by @olesia_cake_studio, showing Olesia Cake Studio’s mini cupcake cart at a private event.", "platform": "Instagram"}],
+    panels: [{"head": "Mini cupcake cart", "body": ["Olesia Cake Studio brings mini cupcakes, frosting and toppings to private and corporate events."], "links": [{"label": "See Olesia’s mobile carts", "href": "https://www.olesiacarts.com/"}]}],
     icon: 'olesia-cake-studio',
     name: 'Olesia Cake Studio',
     label: 'Olesia Cake',
@@ -99307,5 +99309,116 @@ export const LOCAL_SEED: LocalSeed[] = [
     "orderUrl": "https://mylightspeed.app/AMCCFPKV/C-ordering",
     "contactOnly": "See the bakery’s ordering menu for current items and availability.",
     "icon": "toki-bliss-milpitas-v134"
+  },
+  // Batch 135.
+  {
+    "slug": "mintlab-visuals",
+    "name": "MINT.LAB Visuals",
+    "label": "MINT.LAB",
+    "cuisine": "AI music videos and visual production",
+    "tagline": "An independent studio making AI music videos, visualizers and commercials.",
+    "color": "#1B130C",
+    "icon": "mintlab-visuals-v135",
+    "prep": 0,
+    "category": "AI visuals",
+    "items": [],
+    "email": "mint.lab.visuals@gmail.com",
+    "site": "https://mintlabvisuals.com/",
+    "siteCta": "View the studio portfolio",
+    "panels": [
+      {
+        "head": "Watch on Instagram",
+        "body": [
+          "AI-generated visuals posted by @mintlabvisuals. The post credits @dazdillinger as the track producer."
+        ],
+        "links": [
+          {
+            "label": "Watch the original on Instagram",
+            "href": "https://www.instagram.com/reel/DgSnx_boee0/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dope-era-oakland",
+    "name": "Dope Era",
+    "label": "Dope Era",
+    "cuisine": "Oakland streetwear",
+    "tagline": "Mistah F.A.B.’s Oakland streetwear shop, with graphic tees, track jackets and sweatsuits.",
+    "color": "#FFFFFF",
+    "icon": "dope-era-oakland-v135",
+    "prep": 0,
+    "category": "Streetwear",
+    "items": [],
+    "address": "1764 Broadway, Oakland, CA 94612",
+    "site": "https://dopeera.com/",
+    "siteCta": "Shop Dope Era",
+    "contactOnly": "Visit the official store for current sizes, styles and prices."
+  },
+  {
+    "slug": "thanh-long",
+    "name": "Thanh Long",
+    "label": "Thanh Long",
+    "cuisine": "Vietnamese seafood restaurant",
+    "tagline": "Whole roasted Dungeness crab and garlic noodles in San Francisco’s Outer Sunset.",
+    "color": "#101010",
+    "icon": "thanh-long-v135",
+    "prep": 0,
+    "category": "Crab and Vietnamese seafood",
+    "items": [],
+    "address": "4101 Judah Street, San Francisco, CA 94122",
+    "phone": "(415) 665-1146",
+    "site": "https://www.thanhlongsf.com/",
+    "siteCta": "Visit Thanh Long",
+    "instagram": "thanhlong_sf",
+    "contactOnly": "For the current menu and reservations, visit Thanh Long’s website.",
+    "panels": [
+      {
+        "head": "Menu and reservations",
+        "body": [
+          "Thanh Long serves roasted Dungeness crab and the An family’s garlic noodles."
+        ],
+        "links": [
+          {
+            "label": "See Thanh Long’s menu",
+            "href": "https://www.thanhlongsf.com/menu/"
+          },
+          {
+            "label": "Reserve a table",
+            "href": "https://www.opentable.com/r/thanh-long-reservations-san-francisco"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mumu-hot-pot-pleasanton",
+    "name": "Mumu Hot Pot — Pleasanton",
+    "label": "Mumu Hot Pot",
+    "cuisine": "Individual hot pot",
+    "tagline": "Individual hot pots with a choice of broths, proteins and vegetables on Stoneridge Drive.",
+    "color": "#EFDAB0",
+    "icon": "mumu-hot-pot-sunnyvale",
+    "prep": 0,
+    "category": "Hot pot",
+    "items": [],
+    "address": "2725 Stoneridge Drive, Suite 103, Pleasanton, CA 94588",
+    "email": "help@mumuhotpot.com",
+    "site": "https://mumuhotpot.com/locations/",
+    "siteCta": "See Mumu locations",
+    "contactOnly": "See Mumu’s menu and select the Pleasanton location for current details.",
+    "panels": [
+      {
+        "head": "Mumu’s menu",
+        "body": [],
+        "links": [
+          {
+            "label": "See the official menu",
+            "href": "https://mumuhotpot.com/menu/"
+          }
+        ]
+      }
+    ]
   },
 ]

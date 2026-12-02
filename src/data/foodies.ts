@@ -2172,6 +2172,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "officialdannyali", "name": "@officialdannyali", "label": "officialdannyali", "icon": "foodie-officialdannyali-v133"},
   {"handle": "rsvpwithdanii", "name": "@rsvpwithdanii", "label": "rsvpwithdanii", "icon": "foodie-rsvpwithdanii-v133"},
   {"handle": "liviaxdoll_", "name": "@liviaxdoll_", "label": "liviaxdoll_", "icon": "foodie-liviaxdoll-v134"},
+  // Batch 135.
+  {"handle": "younggotflavors", "name": "@younggotflavors", "label": "younggotflavors", "icon": "foodie-younggotflavors-v135"},
+  {"handle": "taranexploro", "name": "@taranexploro", "label": "taranexploro", "icon": "foodie-taranexploro-v135"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3229,6 +3232,19 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "sierra.eats.8", "place": "Nono’s Doughnuts & Cafe", "city": "Berkeley", "brand": "b_nonosdoughnutsberkeley", "reel": "https://www.instagram.com/reel/DgVw_SAylX3/", "credit": "Review by @sierra.eats.8 at Nono’s Doughnuts & Cafe in Berkeley.", "clip": true},
   {"by": "baeareafo0die", "place": "Spinning Dough", "city": "Millbrae", "brand": "b_spinningdough", "reel": "https://www.instagram.com/reel/DgXuexKRjAQ/", "credit": "Posted by @baeareafo0die at Spinning Dough in Millbrae. The creator wrote the lyrics and credits Joanna as the singer.", "clip": true},
   {"by": "liviaxdoll_", "place": "MT Music BBQ & Bar", "city": "Richmond", "brand": "b_mtmusicrichmond", "reel": "https://www.instagram.com/reel/DfiIrdPPwLz/", "credit": "Reviewed by @liviaxdoll_ in collaboration with @mtmusicrestaurant."},
+  // Batch 135.
+  {"by": "liveitholistic", "place": "Lucky Three Seven", "city": "Oakland", "brand": "b_luckythreeseven", "reel": "https://www.instagram.com/reel/DgX6Z8VBSuB/", "credit": "Review by @liveitholistic at Lucky Three Seven, Oakland.", "clip": true},
+  {"by": "heraldh", "place": "Wagyu Factory", "city": "Oakland", "brand": "b_wagyufactoryoakland", "reel": "https://www.instagram.com/reel/DgazpBqS5Df/", "credit": "Review by @heraldh at Wagyu Factory, Oakland. Check the restaurant for current prices and offerings.", "clip": true},
+  {"by": "yummylouey", "place": "Mumu Hot Pot — Pleasanton", "city": "Pleasanton", "brand": "b_mumuhotpotpleasanton", "reel": "https://www.instagram.com/reel/DgayiTaBsQ6/", "credit": "Review by @yummylouey at Mumu Hot Pot — Pleasanton, Pleasanton.", "clip": true},
+  {"by": "yourglobalfoodiebff", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/C7AUP7FyQiR/", "credit": "Review by @yourglobalfoodiebff at Thanh Long, San Francisco.", "clip": true},
+  {"by": "taranexploro", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/Df59fX4sNb5/", "credit": "Review by @taranexploro at Thanh Long, San Francisco.", "clip": true},
+  {"by": "thesauceboss_", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/Dgbbo2vSkHf/", "credit": "Review by @thesauceboss_ at Thanh Long, San Francisco.", "clip": true},
+  {"by": "thesnacksensei", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DUpP5XuEVev/", "credit": "Review by @thesnacksensei at Thanh Long, San Francisco.", "clip": true},
+  {"by": "snackateriansf", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DN1FQ8CwsXF/", "credit": "Review by @snackateriansf at Thanh Long, San Francisco.", "clip": true},
+  {"by": "daeatzwitbri", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/CvXdB43t3H_/", "credit": "Review by @daeatzwitbri at Thanh Long, San Francisco.", "clip": true},
+  {"by": "mama_sheedz", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DSEaHOAkScz/", "credit": "Review by @mama_sheedz at Thanh Long, San Francisco.", "clip": true},
+  {"by": "bayarea_fooddreamz", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DBhdqiYN0TF/", "credit": "Review by @bayarea_fooddreamz at Thanh Long, San Francisco.", "clip": true},
+  {"by": "younggotflavors", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DQuH3TfDpTJ/", "credit": "Review by @younggotflavors at Thanh Long, San Francisco.", "clip": true},
 ]
 
 /*
