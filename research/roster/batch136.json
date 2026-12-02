@@ -1,0 +1,634 @@
+{
+  "previousCutoffRow": 255135,
+  "cutoffRow": 255214,
+  "lastGlennRow": 255214,
+  "posts": [
+    {
+      "by": "sierra.eats.8",
+      "place": "Hoagie’s World of Hoagies",
+      "city": "Berkeley",
+      "reel": "https://www.instagram.com/reel/DgbPiXSIYT8/",
+      "credit": "Review by @sierra.eats.8 at Hoagie’s World of Hoagies, Berkeley.",
+      "clip": true,
+      "brand": "b_worldofhoagies",
+      "code": "DgbPiXSIYT8",
+      "asset": "/clips/review-DgbPiXSIYT8.mp4",
+      "poster": "/clips/review-DgbPiXSIYT8-poster.webp",
+      "messageRow": 255137,
+      "postingAccount": "sierra.eats.8",
+      "excerpt": "3s-18s of 31s -> 2696KB"
+    },
+    {
+      "by": "mitsblog",
+      "place": "Must Be Thai & Bar",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/DgY5yZqPYcj/",
+      "credit": "Review by @mitsblog at Must Be Thai & Bar, San Jose.",
+      "clip": true,
+      "brand": "b_mustbethaisanpedro",
+      "code": "DgY5yZqPYcj",
+      "asset": "/clips/review-DgY5yZqPYcj.mp4",
+      "poster": "/clips/review-DgY5yZqPYcj-poster.webp",
+      "messageRow": 255143,
+      "postingAccount": "mitsblog",
+      "excerpt": "7s-22s of 47s -> 3377KB"
+    },
+    {
+      "by": "_foodieshots_",
+      "place": "Must Be Thai & Bar",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/DgJuW50xu1M/",
+      "credit": "Review by @_foodieshots_ at Must Be Thai & Bar, San Jose.",
+      "clip": true,
+      "brand": "b_mustbethaisanpedro",
+      "code": "DgJuW50xu1M",
+      "asset": "/clips/review-DgJuW50xu1M.mp4",
+      "poster": "/clips/review-DgJuW50xu1M-poster.webp",
+      "messageRow": 255145,
+      "postingAccount": "_foodieshots_",
+      "excerpt": "17s-32s of 33s -> 2058KB"
+    },
+    {
+      "by": "martiwantsmore",
+      "place": "Must Be Thai & Bar",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/DgJWPDCztP6/",
+      "credit": "Review by @martiwantsmore at Must Be Thai & Bar, San Jose.",
+      "clip": true,
+      "brand": "b_mustbethaisanpedro",
+      "code": "DgJWPDCztP6",
+      "asset": "/clips/review-DgJWPDCztP6.mp4",
+      "poster": "/clips/review-DgJWPDCztP6-poster.webp",
+      "messageRow": 255147,
+      "postingAccount": "martiwantsmore",
+      "excerpt": "0s-11s of 11s -> 1855KB"
+    },
+    {
+      "by": "_whatarethechances_",
+      "place": "Must Be Thai & Bar",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/Df8v5YtoPus/",
+      "credit": "Review by @_whatarethechances_ at Must Be Thai & Bar, San Jose. See the restaurant’s site for current brunch hours.",
+      "clip": true,
+      "brand": "b_mustbethaisanpedro",
+      "code": "Df8v5YtoPus",
+      "asset": "/clips/review-Df8v5YtoPus.mp4",
+      "poster": "/clips/review-Df8v5YtoPus-poster.webp",
+      "messageRow": 255149,
+      "postingAccount": "_whatarethechances_",
+      "excerpt": "1s-16s of 27s -> 2569KB"
+    },
+    {
+      "by": "alexandereatsworld",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DgbVePQRTGe/",
+      "credit": "Review by @alexandereatsworld at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DgbVePQRTGe",
+      "asset": "/clips/review-DgbVePQRTGe.mp4",
+      "poster": "/clips/review-DgbVePQRTGe-poster.webp",
+      "messageRow": 255154,
+      "postingAccount": "alexandereatsworld",
+      "excerpt": "1s-16s of 32s -> 3070KB"
+    },
+    {
+      "by": "eileenhuynher",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DUUYgi1jdlM/",
+      "credit": "Review by @eileenhuynher at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DUUYgi1jdlM",
+      "asset": "/clips/review-DUUYgi1jdlM.mp4",
+      "poster": "/clips/review-DUUYgi1jdlM-poster.webp",
+      "messageRow": 255156,
+      "postingAccount": "eileenhuynher",
+      "excerpt": "1s-16s of 70s -> 3745KB"
+    },
+    {
+      "by": "foodgiveness",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DYTSsUPTtgu/",
+      "credit": "Review by @foodgiveness at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DYTSsUPTtgu",
+      "asset": "/clips/review-DYTSsUPTtgu.mp4",
+      "poster": "/clips/review-DYTSsUPTtgu-poster.webp",
+      "messageRow": 255158,
+      "postingAccount": "foodgiveness",
+      "excerpt": "14s-29s of 45s -> 2727KB"
+    },
+    {
+      "by": "thesnacksensei",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DdAHHtkSlvO/",
+      "credit": "Review by @thesnacksensei at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DdAHHtkSlvO",
+      "asset": "/clips/review-DdAHHtkSlvO.mp4",
+      "poster": "/clips/review-DdAHHtkSlvO-poster.webp",
+      "messageRow": 255159,
+      "postingAccount": "thesnacksensei",
+      "excerpt": "29s-44s of 90s -> 2494KB"
+    },
+    {
+      "by": "forkandscore",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DQEoAVljYde/",
+      "credit": "Review by @forkandscore at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DQEoAVljYde",
+      "asset": "/clips/review-DQEoAVljYde.mp4",
+      "poster": "/clips/review-DQEoAVljYde-poster.webp",
+      "messageRow": 255162,
+      "postingAccount": "forkandscore",
+      "excerpt": "2s-17s of 176s -> 3367KB"
+    },
+    {
+      "by": "chefmelissaking",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DHn_nXcxEL2/",
+      "credit": "Review by @chefmelissaking at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "DHn_nXcxEL2",
+      "asset": "/clips/review-DHn_nXcxEL2.mp4",
+      "poster": "/clips/review-DHn_nXcxEL2-poster.webp",
+      "messageRow": 255165,
+      "postingAccount": "chefmelissaking",
+      "excerpt": "22s-37s of 46s -> 2529KB"
+    },
+    {
+      "by": "chumperjreats",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/Cn7a4SgDwEp/",
+      "credit": "Review by @chumperjreats at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "Cn7a4SgDwEp",
+      "asset": "/clips/review-Cn7a4SgDwEp.mp4",
+      "poster": "/clips/review-Cn7a4SgDwEp-poster.webp",
+      "messageRow": 255168,
+      "postingAccount": "chumperjreats",
+      "excerpt": "0s-7s of 7s -> 833KB"
+    },
+    {
+      "by": "tonycufoodandtravel",
+      "place": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/C9z4V95J1xk/",
+      "credit": "Review by @tonycufoodandtravel at Hook Fish Co. — Outer Sunset, San Francisco.",
+      "clip": true,
+      "brand": "b_hookfishcooutersunset",
+      "code": "C9z4V95J1xk",
+      "asset": "/clips/review-C9z4V95J1xk.mp4",
+      "poster": "/clips/review-C9z4V95J1xk-poster.webp",
+      "messageRow": 255171,
+      "postingAccount": "tonycufoodandtravel",
+      "excerpt": "79s-94s of 117s -> 2082KB"
+    },
+    {
+      "by": "d_baylock_",
+      "place": "The Station Smashburgers",
+      "city": "Berkeley",
+      "reel": "https://www.instagram.com/reel/DgbQNFVxe8O/",
+      "credit": "Review by @d_baylock_ at The Station Smashburgers, Berkeley.",
+      "clip": true,
+      "brand": "b_thestationberkeley",
+      "code": "DgbQNFVxe8O",
+      "asset": "/clips/review-DgbQNFVxe8O.mp4",
+      "poster": "/clips/review-DgbQNFVxe8O-poster.webp",
+      "messageRow": 255176,
+      "postingAccount": "d_baylock_",
+      "excerpt": "4s-19s of 19s -> 3214KB"
+    },
+    {
+      "by": "valinthebay_",
+      "place": "The Station Smashburgers",
+      "city": "Berkeley",
+      "reel": "https://www.instagram.com/reel/DWh37PziWke/",
+      "credit": "Review by @valinthebay_ at The Station Smashburgers, Berkeley. The creator disclosed a gifted visit.",
+      "clip": true,
+      "brand": "b_thestationberkeley",
+      "code": "DWh37PziWke",
+      "asset": "/clips/review-DWh37PziWke.mp4",
+      "poster": "/clips/review-DWh37PziWke-poster.webp",
+      "messageRow": 255178,
+      "postingAccount": "valinthebay_",
+      "excerpt": "4s-19s of 48s -> 2397KB"
+    },
+    {
+      "by": "eatwithnora",
+      "place": "The Station Smashburgers",
+      "city": "Berkeley",
+      "reel": "https://www.instagram.com/reel/DZY4C8DCJ2G/",
+      "credit": "Review by @eatwithnora at The Station Smashburgers, Berkeley.",
+      "clip": true,
+      "brand": "b_thestationberkeley",
+      "code": "DZY4C8DCJ2G",
+      "asset": "/clips/review-DZY4C8DCJ2G.mp4",
+      "poster": "/clips/review-DZY4C8DCJ2G-poster.webp",
+      "messageRow": 255181,
+      "postingAccount": "eatwithnora",
+      "excerpt": "0s-12s of 12s -> 1484KB"
+    },
+    {
+      "by": "aztec.ed",
+      "place": "Southside Station",
+      "city": "Berkeley",
+      "reel": "https://www.instagram.com/reel/DYckknfuUU2/",
+      "credit": "Review by @aztec.ed at Southside Station, Berkeley.",
+      "clip": "creator",
+      "brand": "b_foodieazteced",
+      "code": "DYckknfuUU2",
+      "asset": "/clips/review-DYckknfuUU2.mp4",
+      "poster": "/clips/review-DYckknfuUU2-poster.webp",
+      "messageRow": 255183,
+      "postingAccount": "aztec.ed",
+      "excerpt": "8s-23s of 29s -> 2273KB"
+    },
+    {
+      "by": "bylauraarante",
+      "place": "Little Lucca",
+      "city": "South San Francisco",
+      "reel": "https://www.instagram.com/reel/DgaqiNPyE_d/",
+      "credit": "Review by @bylauraarante at Little Lucca, South San Francisco.",
+      "clip": true,
+      "brand": "b_littleluccasouthsf",
+      "code": "DgaqiNPyE_d",
+      "asset": "/clips/review-DgaqiNPyE_d.mp4",
+      "poster": "/clips/review-DgaqiNPyE_d-poster.webp",
+      "messageRow": 255187,
+      "postingAccount": "bylauraarante",
+      "excerpt": "5s-20s of 28s -> 1940KB"
+    },
+    {
+      "by": "festusfeasts",
+      "place": "Little Lucca — Burlingame",
+      "city": "Burlingame",
+      "reel": "https://www.instagram.com/reel/Df8RZmhN160/",
+      "credit": "Review by @festusfeasts at Little Lucca — Burlingame, Burlingame.",
+      "clip": true,
+      "brand": "b_littleluccaburlingame",
+      "code": "Df8RZmhN160",
+      "asset": "/clips/review-Df8RZmhN160.mp4",
+      "poster": "/clips/review-Df8RZmhN160-poster.webp",
+      "messageRow": 255189,
+      "postingAccount": "festusfeasts",
+      "excerpt": "33s-48s of 112s -> 2734KB"
+    },
+    {
+      "by": "munchiemood",
+      "place": "Little Lucca",
+      "city": "Bay Area",
+      "reel": "https://www.instagram.com/reel/DYN8vujM3bN/",
+      "credit": "Review by @munchiemood. The picnic is filmed near the Golden Gate Bridge.",
+      "clip": "creator",
+      "brand": "b_foodiemunchiemood",
+      "code": "DYN8vujM3bN",
+      "asset": "/clips/review-DYN8vujM3bN.mp4",
+      "poster": "/clips/review-DYN8vujM3bN-poster.webp",
+      "messageRow": 255193,
+      "postingAccount": "munchiemood",
+      "excerpt": "2s-17s of 18s -> 2842KB"
+    },
+    {
+      "by": "foodgiveness",
+      "place": "Little Lucca",
+      "city": "South San Francisco",
+      "reel": "https://www.instagram.com/reel/DYDtmsoJwaD/",
+      "credit": "Review by @foodgiveness at Little Lucca, South San Francisco.",
+      "clip": true,
+      "brand": "b_littleluccasouthsf",
+      "code": "DYDtmsoJwaD",
+      "asset": "/clips/review-DYDtmsoJwaD.mp4",
+      "poster": "/clips/review-DYDtmsoJwaD-poster.webp",
+      "messageRow": 255196,
+      "postingAccount": "foodgiveness",
+      "excerpt": "18s-33s of 57s -> 2575KB"
+    },
+    {
+      "by": "bayarea.maganda.eats",
+      "place": "Little Lucca",
+      "city": "South San Francisco",
+      "reel": "https://www.instagram.com/reel/DV4nH7LD9wL/",
+      "credit": "Review by @bayarea.maganda.eats at Little Lucca in South San Francisco.",
+      "clip": true,
+      "brand": "b_littleluccasouthsf",
+      "code": "DV4nH7LD9wL",
+      "asset": "/clips/review-DV4nH7LD9wL.mp4",
+      "poster": "/clips/review-DV4nH7LD9wL-poster.webp",
+      "messageRow": 255199,
+      "postingAccount": "bayarea.maganda.eats",
+      "excerpt": "38s-53s of 104s -> 2330KB"
+    },
+    {
+      "by": "hungry4munchies",
+      "place": "Little Lucca",
+      "city": "South San Francisco",
+      "reel": "https://www.instagram.com/reel/DNOxNvYSmAf/",
+      "credit": "Review by @hungry4munchies at Little Lucca in South San Francisco.",
+      "clip": true,
+      "brand": "b_littleluccasouthsf",
+      "code": "DNOxNvYSmAf",
+      "asset": "/clips/review-DNOxNvYSmAf.mp4",
+      "poster": "/clips/review-DNOxNvYSmAf-poster.webp",
+      "messageRow": 255205,
+      "postingAccount": "hungry4munchies",
+      "excerpt": "4s-19s of 139s -> 2405KB"
+    },
+    {
+      "by": "foodandfunfinds",
+      "place": "Little Lucca",
+      "city": "South San Francisco",
+      "reel": "https://www.instagram.com/reel/DOjbNEzAU-B/",
+      "credit": "Review by @foodandfunfinds at Little Lucca in South San Francisco.",
+      "clip": true,
+      "brand": "b_littleluccasouthsf",
+      "code": "DOjbNEzAU-B",
+      "asset": "/clips/review-DOjbNEzAU-B.mp4",
+      "poster": "/clips/review-DOjbNEzAU-B-poster.webp",
+      "messageRow": 255208,
+      "postingAccount": "foodandfunfinds",
+      "excerpt": "1s-16s of 41s -> 2715KB"
+    },
+    {
+      "by": "hotpa",
+      "place": "Lulu’s Little Kitchen",
+      "city": "Albany",
+      "reel": "https://www.instagram.com/reel/DgawCdfTfaX/",
+      "credit": "Review by @hotpa at Lulu’s Little Kitchen in Albany.",
+      "clip": true,
+      "brand": "b_luluslittlekitchenalbany",
+      "code": "DgawCdfTfaX",
+      "asset": "/clips/review-DgawCdfTfaX.mp4",
+      "poster": "/clips/review-DgawCdfTfaX-poster.webp",
+      "messageRow": 255213,
+      "postingAccount": "hotpa",
+      "excerpt": "1s-16s of 58s -> 2651KB"
+    }
+  ],
+  "placements": {
+    "san-jose-goods2-37": "b_mustbethaisanpedro",
+    "beasty-thai2-1": "b_mustbethaisanpedro",
+    "san-francisco-goods2-109": "b_hookfishcooutersunset",
+    "mill-valley-goods2-0": "b_hookfishcomillvalley",
+    "beasty-fish-0": "b_hookfishcooutersunset",
+    "berkeley-goods2-26": "b_thestationberkeley",
+    "beasty-burgers2-6": "b_thestationberkeley",
+    "burlingame-goods2-5": "b_littleluccaburlingame",
+    "beasty-foodies2-399": "b_foodiemitsblog",
+    "beasty-foodies2-400": "b_foodiechumperjreats",
+    "beasty-foodies2-401": "b_foodietonycufoodandtravel",
+    "beasty-foodies2-402": "b_foodieeatwithnora",
+    "beasty-foodies2-403": "b_foodiebylauraarante",
+    "beasty-foodies2-404": "b_foodiemunchiemood",
+    "beasty-foodies2-405": "b_foodiefoodandfunfinds",
+    "albany-goods-9": "b_luluslittlekitchenalbany",
+    "beasty-goods2-128": "b_luluslittlekitchenalbany"
+  },
+  "listings": {
+    "b_mustbethaisanpedro": {
+      "name": "Must Be Thai & Bar",
+      "city": "San Jose",
+      "cityPage": "More goods"
+    },
+    "b_hookfishcooutersunset": {
+      "name": "Hook Fish Co. — Outer Sunset",
+      "city": "San Francisco",
+      "cityPage": "More goods"
+    },
+    "b_hookfishcomillvalley": {
+      "name": "Hook Fish Co. — Mill Valley",
+      "city": "Mill Valley",
+      "cityPage": "More goods"
+    },
+    "b_thestationberkeley": {
+      "name": "The Station Smashburgers",
+      "city": "Berkeley",
+      "cityPage": "More goods"
+    },
+    "b_littleluccaburlingame": {
+      "name": "Little Lucca — Burlingame",
+      "city": "Burlingame",
+      "cityPage": "More goods"
+    },
+    "b_luluslittlekitchenalbany": {
+      "name": "Lulu’s Little Kitchen",
+      "city": "Albany",
+      "cityPage": "Goods"
+    }
+  },
+  "menus": {
+    "b_mustbethaisanpedro": {
+      "pricedItems": 0,
+      "source": "https://www.mustbethaiandbar.com/"
+    },
+    "b_hookfishcooutersunset": {
+      "pricedItems": 0,
+      "source": "https://www.hookfishco.com/"
+    },
+    "b_hookfishcomillvalley": {
+      "pricedItems": 0,
+      "source": "https://www.hookfishco.com/"
+    },
+    "b_thestationberkeley": {
+      "pricedItems": 0,
+      "source": "https://www.thestation-berkeley.com/"
+    },
+    "b_littleluccaburlingame": {
+      "pricedItems": 0,
+      "source": "https://burlingame.littlelucca.com/"
+    },
+    "b_luluslittlekitchenalbany": {
+      "pricedItems": 0,
+      "source": "https://luluslittlekitchen.co/menu"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_mustbethaisanpedro",
+      "asset": "/icons/must-be-thai-san-pedro-v136.webp",
+      "attachment": "IMG_1740",
+      "source": "https://www.mustbethaiandbar.com/",
+      "disposition": "Matched the restaurant’s official white wordmark. Trimmed its margins and left the full lettering on black."
+    },
+    {
+      "profilePage": "b_hookfishcooutersunset",
+      "asset": "/icons/hook-fish-co-v136.webp",
+      "attachment": "IMG_1754",
+      "source": "https://www.hookfishco.com/",
+      "disposition": "Used the supplied hook symbol, matched to the mark in the official wordmark. Removed the screenshot surround and kept the pale-blue background."
+    },
+    {
+      "profilePage": "b_hookfishcomillvalley",
+      "asset": "/icons/hook-fish-co-v136.webp",
+      "attachment": "IMG_1754",
+      "source": "https://www.hookfishco.com/",
+      "disposition": "The two locations share the official Hook Fish Co. mark."
+    },
+    {
+      "profilePage": "b_thestationberkeley",
+      "asset": "/icons/the-station-berkeley-v136.webp",
+      "attachment": "IMG_1769",
+      "source": "https://www.thestation-berkeley.com/",
+      "disposition": "Used the original blue winged bull and circle. Checked the full rings against the supplied cream icon."
+    },
+    {
+      "profilePage": "b_foodiemitsblog",
+      "asset": "/icons/foodie-mitsblog-v136.webp",
+      "attachment": "IMG_1743",
+      "source": "https://www.instagram.com/mitsblog/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodieforkandscore",
+      "asset": "/icons/foodie-forkandscore-v136.webp",
+      "attachment": "IMG_1756",
+      "source": "https://www.instagram.com/forkandscore/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiechefmelissaking",
+      "asset": "/icons/foodie-chefmelissaking-v136.webp",
+      "attachment": "IMG_1757",
+      "source": "https://www.instagram.com/chefmelissaking/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiechumperjreats",
+      "asset": "/icons/foodie-chumperjreats-v136.webp",
+      "attachment": "IMG_1758",
+      "source": "https://www.instagram.com/chumperjreats/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodietonycufoodandtravel",
+      "asset": "/icons/foodie-tonycufoodandtravel-v136.webp",
+      "attachment": "IMG_1759",
+      "source": "https://www.instagram.com/tonycufoodandtravel/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodieeatwithnora",
+      "asset": "/icons/foodie-eatwithnora-v136.webp",
+      "attachment": "IMG_1770",
+      "source": "https://www.instagram.com/eatwithnora/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiebylauraarante",
+      "asset": "/icons/foodie-bylauraarante-v136.webp",
+      "attachment": "IMG_1772",
+      "source": "https://www.instagram.com/bylauraarante/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiemunchiemood",
+      "asset": "/icons/foodie-munchiemood-v136.webp",
+      "attachment": "IMG_1773",
+      "source": "https://www.instagram.com/munchiemood/",
+      "disposition": "Matched the supplied profile image to the current account. Restored the square edges using the official avatar and checked at phone size."
+    },
+    {
+      "profilePage": "b_foodiebayareamagandaeats",
+      "asset": "/icons/foodie-bayarea-maganda-eats-v136.webp",
+      "attachment": "IMG_1774",
+      "source": "https://www.instagram.com/bayarea.maganda.eats/",
+      "disposition": "Matched the supplied circle to the official profile. Restored corner pixels with the matching official square and checked the result at phone size."
+    },
+    {
+      "profilePage": "b_foodiefoodandfunfinds",
+      "asset": "/icons/foodie-foodandfunfinds-v136.webp",
+      "attachment": "IMG_1777",
+      "source": "https://www.instagram.com/foodandfunfinds/",
+      "disposition": "Matched the supplied circle to the official profile. Restored corner pixels with the matching official square and checked the result at phone size."
+    },
+    {
+      "profilePage": "b_luluslittlekitchenalbany",
+      "asset": "/icons/lulus-little-kitchen-albany-v136.webp",
+      "attachment": "IMG_1781",
+      "source": "https://luluslittlekitchen.co/",
+      "disposition": "Used the supplied illustrated mark after verifying the business name and wordmark on its official site. Removed phone controls and black bars and checked the full artwork at phone size."
+    }
+  ],
+  "attachmentLedger": {
+    "IMG_1740": "Must Be Thai & Bar wordmark",
+    "IMG_1741": "Official hours and San Pedro Square address",
+    "IMG_1742": "Official San Pedro account",
+    "IMG_1743": "@mitsblog Heavy Hitter portrait",
+    "IMG_1750": "Hook Fish Co. official profile",
+    "IMG_1752": "Official Outer Sunset and Mill Valley locations",
+    "IMG_1754": "Hook Fish Co. symbol",
+    "IMG_1756": "Fork & Score icon and Mediocre tag",
+    "IMG_1757": "Melissa King replacement icon",
+    "IMG_1758": "@chumperjreats Heavy Hitter portrait",
+    "IMG_1759": "@tonycufoodandtravel Heavy Hitter portrait",
+    "IMG_1766": "The Station official profile and address",
+    "IMG_1768": "The Station site and address",
+    "IMG_1769": "The Station winged-bull mark",
+    "IMG_1770": "@eatwithnora Newbie portrait",
+    "IMG_1772": "@bylauraarante Newbie portrait",
+    "IMG_1773": "@munchiemood Newbie portrait",
+    "IMG_1774": "Bay Area Maganda Eats replacement profile icon",
+    "IMG_1775": "Newbie portrait. No matching account, video file, or Instagram link in the submitted messages.",
+    "IMG_1776": "Explicit request for the second Little Lucca location in Burlingame. Address and phone match the official store site.",
+    "IMG_1777": "Food & Fun Finds Newbie portrait",
+    "IMG_1779": "Archived Instagram contact screenshot. Published the current public business phone from the website Glenn sent.",
+    "IMG_1780": "Verified the Albany address and the official @luluslittlekitchen account.",
+    "IMG_1781": "Illustrated Lulu’s Little Kitchen mark cropped for the directory."
+  },
+  "backgroundChecks": {
+    "b_mustbethaisanpedro": "/clips/review-DgY5yZqPYcj.mp4",
+    "b_hookfishcooutersunset": "/clips/review-DgbVePQRTGe.mp4",
+    "b_thestationberkeley": "/clips/review-DgbQNFVxe8O.mp4",
+    "b_littleluccaburlingame": "/clips/review-Df8RZmhN160.mp4"
+  },
+  "discoveryChecks": [
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Fish",
+      "page": "Fish",
+      "id": "b_hookfishcooutersunset"
+    }
+  ],
+  "creatorPlacements": {
+    "mitsblog": "Heavy Hitter",
+    "chumperjreats": "Heavy Hitter",
+    "tonycufoodandtravel": "Heavy Hitter",
+    "eatwithnora": "Newbie",
+    "bylauraarante": "Newbie",
+    "munchiemood": "Newbie",
+    "forkandscore": "Mediocre",
+    "foodandfunfinds": "Newbie"
+  },
+  "goodsDescriptionSize": "15px",
+  "sourceDecisions": [
+    "Hook Fish Co. opens the Fish category. Both submitted locations have separate directory listings; every submitted Hook Fish reel shows or identifies the Outer Sunset branch.",
+    "Festus Feasts filmed in the El Camino Real shopping plaza in Burlingame. That storefront is distinct from the freestanding Little Lucca in South San Francisco. The @munchiemood picnic does not identify the shop, so the clip plays on the creator page and Watch.",
+    "The Southside Station review identifies the restaurant at 2504 Shattuck Avenue. It plays on @aztec.ed’s profile and Watch, separate from the three reviews of The Station at 2984 Russell Street.",
+    "Maintained the original 24 Foodies and prior overflow seats. Six new tagged creators join More influencers; Fork & Score and Melissa King keep their existing seats with updated artwork.",
+    "The final pass confirmed Glenn’s explicit Burlingame branch request and three more Little Lucca reviews. The unidentified Newbie portrait is recorded separately until its source arrives.",
+    "Lulu’s Little Kitchen is seated on Albany’s Mediterranean tile and BEASTY More eats. The website Glenn sent confirms the branch, menu and current public phone; the supplied Instagram contact panel shows a different number."
+  ],
+  "pendingRequests": [
+    {
+      "messageRow": 255201,
+      "attachment": "IMG_1775",
+      "request": "Clip and add a Newbie Foodie",
+      "missing": "A reel URL, video attachment, or creator handle",
+      "knownLocation": "The signage on the statue’s shirt says Wine & Rock Shop. The shop’s published material identifies the statue as a recurring storefront fixture. The photo does not establish its posting account or the requested reel."
+    }
+  ]
+}

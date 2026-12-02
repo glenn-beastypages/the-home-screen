@@ -357,4 +357,6 @@ export const CITY_PAGES = [
   'Stanford',
   'Corte Madera',
   'Gilroy',
+  // Hook Fish Co. at Proof Lab Beer Garden opens Mill Valley.
+  'Mill Valley',
 ] as const

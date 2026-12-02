@@ -210,6 +210,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   { kind: 'yemeni', heading: 'Yemeni', about: 'Yemeni restaurants and coffee shops', wall: wall('diner'), test: /\byemeni\b/i },
   { kind: 'bagels', heading: 'Bagels', about: 'Bagel shops and bakeries', wall: wall('bakery'), test: /\bbagels?\b/i },
   { kind: 'soulfood', heading: 'Soul Food', about: 'Soul food kitchens and Southern home cooking', wall: wall('diner'), test: /soul food/i },
+  { kind: 'fish', heading: 'Fish', about: 'Fish markets and restaurants featuring fish', wall: wall('sushi') },
 ]
 
 /** Every category page holds his twenty-four. */

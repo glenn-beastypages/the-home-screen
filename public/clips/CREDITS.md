@@ -1457,3 +1457,30 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DSEaHOAkScz.mp4` | [Original](https://www.instagram.com/reel/DSEaHOAkScz/) | Review by @mama_sheedz at Thanh Long, San Francisco. 2s-17s |
 | `review-DBhdqiYN0TF.mp4` | [Original](https://www.instagram.com/reel/DBhdqiYN0TF/) | Review by @bayarea_fooddreamz at Thanh Long, San Francisco. 15s-30s |
 | `review-DQuH3TfDpTJ.mp4` | [Original](https://www.instagram.com/reel/DQuH3TfDpTJ/) | Review by @younggotflavors at Thanh Long, San Francisco. 7s-22s |
+
+<!-- Batch 136. -->
+| `review-DgbPiXSIYT8.mp4` | [Original](https://www.instagram.com/reel/DgbPiXSIYT8/) | Review by @sierra.eats.8 at Hoagie’s World of Hoagies, Berkeley. 3s-18s |
+| `review-DgY5yZqPYcj.mp4` | [Original](https://www.instagram.com/reel/DgY5yZqPYcj/) | Review by @mitsblog at Must Be Thai & Bar, San Jose. 7s-22s |
+| `review-DgJuW50xu1M.mp4` | [Original](https://www.instagram.com/reel/DgJuW50xu1M/) | Review by @_foodieshots_ at Must Be Thai & Bar, San Jose. 17s-32s |
+| `review-DgJWPDCztP6.mp4` | [Original](https://www.instagram.com/reel/DgJWPDCztP6/) | Review by @martiwantsmore at Must Be Thai & Bar, San Jose. 0s-11s |
+| `review-Df8v5YtoPus.mp4` | [Original](https://www.instagram.com/reel/Df8v5YtoPus/) | Review by @_whatarethechances_ at Must Be Thai & Bar, San Jose. See the restaurant’s site for current brunch hours. 1s-16s |
+| `review-DgbVePQRTGe.mp4` | [Original](https://www.instagram.com/reel/DgbVePQRTGe/) | Review by @alexandereatsworld at Hook Fish Co. — Outer Sunset, San Francisco. 1s-16s |
+| `review-DUUYgi1jdlM.mp4` | [Original](https://www.instagram.com/reel/DUUYgi1jdlM/) | Review by @eileenhuynher at Hook Fish Co. — Outer Sunset, San Francisco. 1s-16s |
+| `review-DYTSsUPTtgu.mp4` | [Original](https://www.instagram.com/reel/DYTSsUPTtgu/) | Review by @foodgiveness at Hook Fish Co. — Outer Sunset, San Francisco. 14s-29s |
+| `review-DdAHHtkSlvO.mp4` | [Original](https://www.instagram.com/reel/DdAHHtkSlvO/) | Review by @thesnacksensei at Hook Fish Co. — Outer Sunset, San Francisco. 29s-44s |
+| `review-DQEoAVljYde.mp4` | [Original](https://www.instagram.com/reel/DQEoAVljYde/) | Review by @forkandscore at Hook Fish Co. — Outer Sunset, San Francisco. 2s-17s |
+| `review-DHn_nXcxEL2.mp4` | [Original](https://www.instagram.com/reel/DHn_nXcxEL2/) | Review by @chefmelissaking at Hook Fish Co. — Outer Sunset, San Francisco. 22s-37s |
+| `review-Cn7a4SgDwEp.mp4` | [Original](https://www.instagram.com/reel/Cn7a4SgDwEp/) | Review by @chumperjreats at Hook Fish Co. — Outer Sunset, San Francisco. 0s-7s |
+| `review-C9z4V95J1xk.mp4` | [Original](https://www.instagram.com/reel/C9z4V95J1xk/) | Review by @tonycufoodandtravel at Hook Fish Co. — Outer Sunset, San Francisco. 79s-94s |
+| `review-DgbQNFVxe8O.mp4` | [Original](https://www.instagram.com/reel/DgbQNFVxe8O/) | Review by @d_baylock_ at The Station Smashburgers, Berkeley. 4s-19s |
+| `review-DWh37PziWke.mp4` | [Original](https://www.instagram.com/reel/DWh37PziWke/) | Review by @valinthebay_ at The Station Smashburgers, Berkeley. The creator disclosed a gifted visit. 4s-19s |
+| `review-DZY4C8DCJ2G.mp4` | [Original](https://www.instagram.com/reel/DZY4C8DCJ2G/) | Review by @eatwithnora at The Station Smashburgers, Berkeley. 0s-12s |
+| `review-DYckknfuUU2.mp4` | [Original](https://www.instagram.com/reel/DYckknfuUU2/) | Review by @aztec.ed at Southside Station, Berkeley. 8s-23s |
+| `review-DgaqiNPyE_d.mp4` | [Original](https://www.instagram.com/reel/DgaqiNPyE_d/) | Review by @bylauraarante at Little Lucca, South San Francisco. 5s-20s |
+| `review-Df8RZmhN160.mp4` | [Original](https://www.instagram.com/reel/Df8RZmhN160/) | Review by @festusfeasts at Little Lucca — Burlingame, Burlingame. 33s-48s |
+| `review-DYN8vujM3bN.mp4` | [Original](https://www.instagram.com/reel/DYN8vujM3bN/) | Review by @munchiemood. The picnic is filmed near the Golden Gate Bridge. 2s-17s |
+| `review-DYDtmsoJwaD.mp4` | [Original](https://www.instagram.com/reel/DYDtmsoJwaD/) | Review by @foodgiveness at Little Lucca, South San Francisco. 18s-33s |
+| `review-DV4nH7LD9wL.mp4` | [Original](https://www.instagram.com/reel/DV4nH7LD9wL/) | Review by @bayarea.maganda.eats at Little Lucca in South San Francisco. 38s-53s |
+| `review-DNOxNvYSmAf.mp4` | [Original](https://www.instagram.com/reel/DNOxNvYSmAf/) | Review by @hungry4munchies at Little Lucca in South San Francisco. 4s-19s |
+| `review-DOjbNEzAU-B.mp4` | [Original](https://www.instagram.com/reel/DOjbNEzAU-B/) | Review by @foodandfunfinds at Little Lucca in South San Francisco. 1s-16s |
+| `review-DgawCdfTfaX.mp4` | [Original](https://www.instagram.com/reel/DgawCdfTfaX/) | Review by @hotpa at Lulu’s Little Kitchen in Albany. 1s-16s |

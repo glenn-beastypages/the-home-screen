@@ -97542,7 +97542,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     "site": "https://littlelucca.com/",
     "siteCta": "See the menu",
     "orderUrl": "https://southcity.littlelucca.com/shop/",
-    "instagram": "https://www.instagram.com/littleluccadeli/",
+    "instagram": "littleluccadeli",
     "siteNote": "Prices are from the shop’s September 2025 printed menu, and the sauces to go from its South San Francisco online ordering page. Salad prices vary by size. Prices are subject to change.",
     "panels": [
       {
@@ -99416,6 +99416,179 @@ export const LOCAL_SEED: LocalSeed[] = [
           {
             "label": "See the official menu",
             "href": "https://mumuhotpot.com/menu/"
+          }
+        ]
+      }
+    ]
+  },
+  // Batch 136.
+  {
+    "slug": "must-be-thai-san-pedro",
+    "name": "Must Be Thai & Bar",
+    "label": "Must Be Thai",
+    "cuisine": "Thai restaurant and bar",
+    "tagline": "Thai brunch, regional dishes and cocktails at San Pedro Square in downtown San Jose.",
+    "color": "#111010",
+    "icon": "must-be-thai-san-pedro-v136",
+    "prep": 0,
+    "category": "Thai",
+    "items": [],
+    "address": "18 N San Pedro Street, San Jose, CA 95113",
+    "site": "https://www.mustbethaiandbar.com/",
+    "siteCta": "Visit Must Be Thai & Bar",
+    "orderUrl": "https://mustbethaiandbar.alohaorderonline.com/Engage.aspx#/",
+    "contactOnly": "See the San Pedro restaurant’s site for its menu and current hours."
+  },
+  {
+    "slug": "hook-fish-co-outer-sunset",
+    "name": "Hook Fish Co. — Outer Sunset",
+    "label": "Hook Fish Co.",
+    "cuisine": "Fish market and restaurant",
+    "tagline": "Fish and chips, tacos, poke and a fish counter near Ocean Beach.",
+    "color": "#DAE9ED",
+    "icon": "hook-fish-co-v136",
+    "prep": 0,
+    "category": "Fish",
+    "items": [],
+    "address": "4542 Irving Street, San Francisco, CA 94122",
+    "email": "hello@hookfishco.com",
+    "site": "https://www.hookfishco.com/",
+    "siteCta": "See Hook Fish Co. locations",
+    "orderUrl": "https://hookfishco.square.site/",
+    "contactOnly": "Choose your location to see the current menu and order.",
+    "panels": [
+      {
+        "head": "Both locations",
+        "body": [
+          "Outer Sunset · 4542 Irving Street, San Francisco, CA 94122",
+          "Mill Valley · 254 Shoreline Highway, Mill Valley, CA 94941"
+        ],
+        "links": [
+          {
+            "label": "See locations and hours",
+            "href": "https://www.hookfishco.com/"
+          },
+          {
+            "label": "Choose a location to order",
+            "href": "https://hookfishco.square.site/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hook-fish-co-mill-valley",
+    "name": "Hook Fish Co. — Mill Valley",
+    "label": "Hook Fish Co.",
+    "cuisine": "Fish market and restaurant",
+    "tagline": "Hook Fish Co. serves seafood at Proof Lab Beer Garden in Mill Valley.",
+    "color": "#DAE9ED",
+    "icon": "hook-fish-co-v136",
+    "prep": 0,
+    "category": "Fish",
+    "items": [],
+    "address": "254 Shoreline Highway, Mill Valley, CA 94941",
+    "email": "hello@hookfishco.com",
+    "site": "https://www.hookfishco.com/",
+    "siteCta": "See Hook Fish Co. locations",
+    "orderUrl": "https://hookfishco.square.site/",
+    "contactOnly": "Choose your location to see the current menu and order.",
+    "panels": [
+      {
+        "head": "Both locations",
+        "body": [
+          "Outer Sunset · 4542 Irving Street, San Francisco, CA 94122",
+          "Mill Valley · 254 Shoreline Highway, Mill Valley, CA 94941"
+        ],
+        "links": [
+          {
+            "label": "See locations and hours",
+            "href": "https://www.hookfishco.com/"
+          },
+          {
+            "label": "Choose a location to order",
+            "href": "https://hookfishco.square.site/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "the-station-berkeley",
+    "name": "The Station Smashburgers",
+    "label": "The Station",
+    "cuisine": "Smashburgers, fries and shakes",
+    "tagline": "Smashburgers, fries and shakes on Russell Street in Berkeley.",
+    "color": "#FCF1DF",
+    "icon": "the-station-berkeley-v136",
+    "prep": 0,
+    "category": "Burgers",
+    "items": [],
+    "address": "2984 Russell Street, Berkeley, CA 94705",
+    "site": "https://www.thestation-berkeley.com/",
+    "siteCta": "Visit The Station",
+    "orderUrl": "https://www.thestation-berkeley.com/order",
+    "contactOnly": "See The Station’s menu for current items and prices.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "body": [],
+        "links": [
+          {
+            "label": "See the menu",
+            "href": "https://www.thestation-berkeley.com/menu"
+          },
+          {
+            "label": "Order from The Station",
+            "href": "https://www.thestation-berkeley.com/order"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "little-lucca-burlingame",
+    "name": "Little Lucca — Burlingame",
+    "label": "Little Lucca",
+    "cuisine": "Deli sandwiches",
+    "tagline": "Little Lucca’s Burlingame sandwich shop serves deli sandwiches, Dutch crunch rolls and its signature garlic sauce.",
+    "color": "#1E7B34",
+    "icon": "little-lucca-south-sf-v125",
+    "prep": 0,
+    "category": "Sandwiches",
+    "items": [],
+    "address": "1809 El Camino Real, Burlingame, CA 94010",
+    "phone": "(650) 697-8389",
+    "site": "https://burlingame.littlelucca.com/",
+    "siteCta": "See the Burlingame menu",
+    "contactOnly": "Visit the Burlingame shop’s site for current options and prices."
+  },
+  {
+    "slug": "lulus-little-kitchen-albany",
+    "name": "Lulu’s Little Kitchen",
+    "label": "Lulu’s Little Kitchen",
+    "cuisine": "California-Palestinian halal kitchen",
+    "tagline": "Rice bowls, roti wraps, salads and weekend brunch on Solano Avenue.",
+    "color": "#FFFFFF",
+    "icon": "lulus-little-kitchen-albany-v136",
+    "prep": 0,
+    "category": "Mediterranean",
+    "items": [],
+    "address": "1106 Solano Ave, Albany, CA 94706",
+    "phone": "(510) 529-1441",
+    "instagram": "luluslittlekitchen",
+    "site": "https://luluslittlekitchen.co/",
+    "siteCta": "Visit Lulu’s Little Kitchen",
+    "orderUrl": "https://luluslittlekitchen.co/menu",
+    "contactOnly": "See the current menu, prices and hours on Lulu’s website.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "body": [],
+        "links": [
+          {
+            "label": "See the menu and order",
+            "href": "https://luluslittlekitchen.co/menu"
           }
         ]
       }

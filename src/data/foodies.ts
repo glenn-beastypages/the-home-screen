@@ -492,7 +492,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "chefmelissaking",
     "name": "Melissa King",
-    "label": "Melissa King"
+    "label": "Melissa King",
+    "icon": "foodie-chefmelissaking-v136"
   },
   {
     "handle": "celineeats",
@@ -728,7 +729,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "bayarea.maganda.eats",
     "name": "@bayarea.maganda.eats",
-    "label": "bayarea.maganda.eats"
+    "label": "bayarea.maganda.eats",
+    "icon": "foodie-bayarea-maganda-eats-v136"
   },
   {
     "handle": "forkmeetsfood",
@@ -1870,7 +1872,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   "handle": "forkandscore",
   "name": "Fork & Score",
   "label": "Fork & Score",
-  "icon": "foodie-forkandscore-v112"
+  "icon": "foodie-forkandscore-v136"
 },
 {
   "handle": "edeatstheworld",
@@ -2175,6 +2177,14 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   // Batch 135.
   {"handle": "younggotflavors", "name": "@younggotflavors", "label": "younggotflavors", "icon": "foodie-younggotflavors-v135"},
   {"handle": "taranexploro", "name": "@taranexploro", "label": "taranexploro", "icon": "foodie-taranexploro-v135"},
+  // Batch 136.
+  {"handle": "mitsblog", "name": "@mitsblog", "label": "mitsblog", "icon": "foodie-mitsblog-v136"},
+  {"handle": "chumperjreats", "name": "@chumperjreats", "label": "chumperjreats", "icon": "foodie-chumperjreats-v136"},
+  {"handle": "tonycufoodandtravel", "name": "@tonycufoodandtravel", "label": "tonycufoodandtravel", "icon": "foodie-tonycufoodandtravel-v136"},
+  {"handle": "eatwithnora", "name": "@eatwithnora", "label": "eatwithnora", "icon": "foodie-eatwithnora-v136"},
+  {"handle": "bylauraarante", "name": "@bylauraarante", "label": "bylauraarante", "icon": "foodie-bylauraarante-v136"},
+  {"handle": "munchiemood", "name": "@munchiemood", "label": "munchiemood", "icon": "foodie-munchiemood-v136"},
+  {"handle": "foodandfunfinds", "name": "@foodandfunfinds", "label": "foodandfunfinds", "icon": "foodie-foodandfunfinds-v136"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3245,6 +3255,32 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "mama_sheedz", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DSEaHOAkScz/", "credit": "Review by @mama_sheedz at Thanh Long, San Francisco.", "clip": true},
   {"by": "bayarea_fooddreamz", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DBhdqiYN0TF/", "credit": "Review by @bayarea_fooddreamz at Thanh Long, San Francisco.", "clip": true},
   {"by": "younggotflavors", "place": "Thanh Long", "city": "San Francisco", "brand": "b_thanhlong", "reel": "https://www.instagram.com/reel/DQuH3TfDpTJ/", "credit": "Review by @younggotflavors at Thanh Long, San Francisco.", "clip": true},
+  // Batch 136.
+  {"by": "sierra.eats.8", "place": "Hoagie’s World of Hoagies", "city": "Berkeley", "reel": "https://www.instagram.com/reel/DgbPiXSIYT8/", "credit": "Review by @sierra.eats.8 at Hoagie’s World of Hoagies, Berkeley.", "clip": true, "brand": "b_worldofhoagies"},
+  {"by": "mitsblog", "place": "Must Be Thai & Bar", "city": "San Jose", "reel": "https://www.instagram.com/reel/DgY5yZqPYcj/", "credit": "Review by @mitsblog at Must Be Thai & Bar, San Jose.", "clip": true, "brand": "b_mustbethaisanpedro"},
+  {"by": "_foodieshots_", "place": "Must Be Thai & Bar", "city": "San Jose", "reel": "https://www.instagram.com/reel/DgJuW50xu1M/", "credit": "Review by @_foodieshots_ at Must Be Thai & Bar, San Jose.", "clip": true, "brand": "b_mustbethaisanpedro"},
+  {"by": "martiwantsmore", "place": "Must Be Thai & Bar", "city": "San Jose", "reel": "https://www.instagram.com/reel/DgJWPDCztP6/", "credit": "Review by @martiwantsmore at Must Be Thai & Bar, San Jose.", "clip": true, "brand": "b_mustbethaisanpedro"},
+  {"by": "_whatarethechances_", "place": "Must Be Thai & Bar", "city": "San Jose", "reel": "https://www.instagram.com/reel/Df8v5YtoPus/", "credit": "Review by @_whatarethechances_ at Must Be Thai & Bar, San Jose. See the restaurant’s site for current brunch hours.", "clip": true, "brand": "b_mustbethaisanpedro"},
+  {"by": "alexandereatsworld", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DgbVePQRTGe/", "credit": "Review by @alexandereatsworld at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "eileenhuynher", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DUUYgi1jdlM/", "credit": "Review by @eileenhuynher at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "foodgiveness", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DYTSsUPTtgu/", "credit": "Review by @foodgiveness at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "thesnacksensei", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DdAHHtkSlvO/", "credit": "Review by @thesnacksensei at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "forkandscore", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DQEoAVljYde/", "credit": "Review by @forkandscore at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "chefmelissaking", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DHn_nXcxEL2/", "credit": "Review by @chefmelissaking at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "chumperjreats", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/Cn7a4SgDwEp/", "credit": "Review by @chumperjreats at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "tonycufoodandtravel", "place": "Hook Fish Co. — Outer Sunset", "city": "San Francisco", "reel": "https://www.instagram.com/reel/C9z4V95J1xk/", "credit": "Review by @tonycufoodandtravel at Hook Fish Co. — Outer Sunset, San Francisco.", "clip": true, "brand": "b_hookfishcooutersunset"},
+  {"by": "d_baylock_", "place": "The Station Smashburgers", "city": "Berkeley", "reel": "https://www.instagram.com/reel/DgbQNFVxe8O/", "credit": "Review by @d_baylock_ at The Station Smashburgers, Berkeley.", "clip": true, "brand": "b_thestationberkeley"},
+  {"by": "valinthebay_", "place": "The Station Smashburgers", "city": "Berkeley", "reel": "https://www.instagram.com/reel/DWh37PziWke/", "credit": "Review by @valinthebay_ at The Station Smashburgers, Berkeley. The creator disclosed a gifted visit.", "clip": true, "brand": "b_thestationberkeley"},
+  {"by": "eatwithnora", "place": "The Station Smashburgers", "city": "Berkeley", "reel": "https://www.instagram.com/reel/DZY4C8DCJ2G/", "credit": "Review by @eatwithnora at The Station Smashburgers, Berkeley.", "clip": true, "brand": "b_thestationberkeley"},
+  {"by": "aztec.ed", "place": "Southside Station", "city": "Berkeley", "reel": "https://www.instagram.com/reel/DYckknfuUU2/", "credit": "Review by @aztec.ed at Southside Station, Berkeley.", "clip": "creator"},
+  {"by": "bylauraarante", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DgaqiNPyE_d/", "credit": "Review by @bylauraarante at Little Lucca, South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
+  {"by": "festusfeasts", "place": "Little Lucca — Burlingame", "city": "Burlingame", "reel": "https://www.instagram.com/reel/Df8RZmhN160/", "credit": "Review by @festusfeasts at Little Lucca — Burlingame, Burlingame.", "clip": true, "brand": "b_littleluccaburlingame"},
+  {"by": "munchiemood", "place": "Little Lucca", "city": "Bay Area", "reel": "https://www.instagram.com/reel/DYN8vujM3bN/", "credit": "Review by @munchiemood. The picnic is filmed near the Golden Gate Bridge.", "clip": "creator"},
+  {"by": "foodgiveness", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DYDtmsoJwaD/", "credit": "Review by @foodgiveness at Little Lucca, South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
+  {"by": "bayarea.maganda.eats", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DV4nH7LD9wL/", "credit": "Review by @bayarea.maganda.eats at Little Lucca in South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
+  {"by": "hungry4munchies", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DNOxNvYSmAf/", "credit": "Review by @hungry4munchies at Little Lucca in South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
+  {"by": "foodandfunfinds", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DOjbNEzAU-B/", "credit": "Review by @foodandfunfinds at Little Lucca in South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
+  {"by": "hotpa", "place": "Lulu’s Little Kitchen", "city": "Albany", "reel": "https://www.instagram.com/reel/DgawCdfTfaX/", "credit": "Review by @hotpa at Lulu’s Little Kitchen in Albany.", "clip": true, "brand": "b_luluslittlekitchenalbany"},
 ]
 
 /*

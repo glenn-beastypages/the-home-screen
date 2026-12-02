@@ -1368,4 +1368,18 @@ export const ADDED_ON: Record<string, string> = {
   b_mumuhotpotpleasanton: '2026-12-01',
   b_foodieyounggotflavors: '2026-12-01',
   b_foodietaranexploro: '2026-12-01',
+  // Batch 136.
+  b_mustbethaisanpedro: '2026-12-02',
+  b_hookfishcooutersunset: '2026-12-02',
+  b_hookfishcomillvalley: '2026-12-02',
+  b_thestationberkeley: '2026-12-02',
+  b_littleluccaburlingame: '2026-12-02',
+  b_foodiemitsblog: '2026-12-02',
+  b_foodiechumperjreats: '2026-12-02',
+  b_foodietonycufoodandtravel: '2026-12-02',
+  b_foodieeatwithnora: '2026-12-02',
+  b_foodiebylauraarante: '2026-12-02',
+  b_foodiemunchiemood: '2026-12-02',
+  b_foodiefoodandfunfinds: '2026-12-02',
+  b_luluslittlekitchenalbany: '2026-12-02',
 }
