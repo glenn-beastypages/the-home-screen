@@ -16,3 +16,7 @@ Seven creators join More influencers. Fork & Score, Melissa King and Bay Area Ma
 Glenn also sent a separate Newbie portrait without a matching reel, video file, or handle. The Wine & Rock Shop storefront gives a location for the photo. The reel source and account still need verification.
 
 [Message and artwork ledger](../research/roster/batch136.json) · [Clip credits](../public/clips/CREDITS.md)
+
+The live release played all 25 clips in desktop Chrome and iPhone WebKit. Both browsers opened the six city tiles, the new Fish category, 15 artwork views and a Goods listing. Mobile Chrome found seven entries by search. Desktop Chrome also opened Lulu’s from BEASTY More eats and verified its phone and menu links.
+
+[Live verification](../research/roster/b136-live-verification.json)

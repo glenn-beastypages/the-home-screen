@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-02T13:02:03.118Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-_f27_38t.js": "2a481f1ad511d39de47bec31fad69190780f732b2aef41770375fd79af60fa0c",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-C6-uqZ5h.js": "22e2731f07d498b3fabeee0911f28250c5a89c3b3b489d3cbbac20a4852f64c3",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "1a4b7057e8c10b4356c64447e99af5cb6b5ecb7d",
+  "verifiedAt": "2026-12-02T13:03:52.959557+00:00",
+  "releaseCommit": "3331a03160b41e3c2ab81be651449b80c013a15d",
+  "renderDeploy": "dep-dc815p2jnfac73b022v0",
+  "lastGlennRow": 255214,
+  "Chrome": {
+    "clipsPlayed": 25,
+    "backgroundsPlayed": 4,
+    "directoryTilesOpened": 6,
+    "categoryTilesOpened": 1,
+    "enlargedIconsOpened": 15,
+    "goodsListingOpened": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 25,
+    "backgroundsPlayed": 4,
+    "directoryTilesOpened": 6,
+    "categoryTilesOpened": 1,
+    "enlargedIconsOpened": 15,
+    "goodsListingOpened": true
+  },
+  "mobileChromeSearch": [
+    "Must Be Thai & Bar",
+    "Hook Fish Co. — Outer Sunset",
+    "Hook Fish Co. — Mill Valley",
+    "The Station Smashburgers",
+    "Little Lucca — Burlingame",
+    "Lulu’s Little Kitchen",
+    "@foodandfunfinds"
+  ],
+  "chromeLuluMoreEats": [
+    "Opened from BEASTY More eats",
+    "Public phone link",
+    "Official menu link"
+  ],
+  "mediaAndArtworkHashesMatched": 64,
+  "goodsLocalHostChecks": 31,
+  "previousPlacementCountPreserved": 2506,
+  "pendingRequestRows": [
+    255201
+  ]
+}
