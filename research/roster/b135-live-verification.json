@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-02T02:46:06.865Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-BQ5WMgUD.js": "3d8c59aa908c307412b839fd832bafbfa14d3b753a1bc8cd8802299183ffb28d",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-C6-uqZ5h.js": "22e2731f07d498b3fabeee0911f28250c5a89c3b3b489d3cbbac20a4852f64c3",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "1a4b7057e8c10b4356c64447e99af5cb6b5ecb7d",
+  "verifiedAt": "2026-12-02T02:47:17.031528+00:00",
+  "releaseCommit": "b7c3919dc2ecdddf509dcf37a199aa7f065c3f50",
+  "renderDeploy": "dep-dc7o4b3bc2fs73867n5g",
+  "Chrome": {
+    "clipsPlayed": 13,
+    "panelLinksVerified": 2,
+    "backgroundsPlayed": 2,
+    "directoryTilesOpened": 4,
+    "enlargedIconsOpened": 5
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 13,
+    "panelLinksVerified": 2,
+    "backgroundsPlayed": 2,
+    "directoryTilesOpened": 4,
+    "enlargedIconsOpened": 5
+  },
+  "mobileChromeSearch": [
+    "MINT.LAB Visuals",
+    "Dope Era",
+    "Thanh Long",
+    "Mumu Hot Pot — Pleasanton",
+    "Olesia Cake Studio",
+    "@younggotflavors",
+    "@taranexploro"
+  ],
+  "mediaAndArtworkHashesMatched": 31,
+  "goodsLocalHostChecks": 31
+}

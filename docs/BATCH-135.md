@@ -15,3 +15,7 @@ Thirteen new clips cover Thanh Long, Mumu Hot Pot in Pleasanton, Lucky Three Sev
 MINT.LAB’s AI reel links directly to Instagram, which limits its viewers. The page credits the posting studio and the track producer.
 
 [Message and artwork ledger](../research/roster/batch135.json) · [Clip credits](../public/clips/CREDITS.md)
+
+Desktop Chrome and iPhone WebKit each played all 13 live clips, verified both outbound panel links, opened all five enlarged icons, and reopened all four listings from their directory tiles. Mobile Chrome found all seven updated pages in Search and played both new Foodies’ Thanh Long reviews from their profiles. Pages and Goods health checks passed.
+
+[Live verification record](../research/roster/b135-live-verification.json)
