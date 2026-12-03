@@ -1,0 +1,123 @@
+{
+  "previousCutoffRow": 255432,
+  "lastGlennRow": 255448,
+  "cutoffRow": 255448,
+  "posts": [
+    {
+      "code": "DfVyhWnonjg",
+      "by": "leonthalion",
+      "postingAccount": "leonthalion",
+      "place": "Leon Tha Lion",
+      "brand": "b_leonthalion",
+      "clip": "primary",
+      "reel": "https://www.instagram.com/reel/DfVyhWnonjg/",
+      "asset": "/clips/review-DfVyhWnonjg.mp4",
+      "poster": "/clips/review-DfVyhWnonjg-poster.webp",
+      "credit": "Posted by @leonthalion. Turf dance celebrating the Golden State Valkyries.",
+      "messageRow": 255437,
+      "excerpt": "0s-13s of 13s -> 3863KB"
+    },
+    {
+      "code": "DabFKffyuT6",
+      "by": "musubi_libre",
+      "postingAccount": "musubi_libre",
+      "place": "Musubi Libre",
+      "brand": "b_musubilibrepleasanton",
+      "clip": "primary",
+      "reel": "https://www.instagram.com/reel/DabFKffyuT6/",
+      "asset": "/clips/review-DabFKffyuT6.mp4",
+      "poster": "/clips/review-DabFKffyuT6-poster.webp",
+      "credit": "Posted by @musubi_libre. Musubi and catering preparation.",
+      "messageRow": 255445,
+      "excerpt": "7s-22s of 22s -> 2226KB"
+    },
+    {
+      "code": "DKVbiZMT-T3",
+      "by": "musubi_libre",
+      "postingAccount": "musubi_libre",
+      "place": "Musubi Libre",
+      "brand": "b_musubilibrepleasanton",
+      "clip": "primary",
+      "reel": "https://www.instagram.com/reel/DKVbiZMT-T3/",
+      "asset": "/clips/review-DKVbiZMT-T3.mp4",
+      "poster": "/clips/review-DKVbiZMT-T3-poster.webp",
+      "credit": "Posted by @musubi_libre. Behind the scenes at its Livermore production kitchen. Pleasanton is the pickup address.",
+      "messageRow": 255447,
+      "excerpt": "1s-16s of 22s -> 2839KB"
+    }
+  ],
+  "placements": {
+    "beasty-dancers-7": "b_leonthalion",
+    "pleasanton-goods2-1": "b_musubilibrepleasanton",
+    "beasty-popupcatering-3": "b_musubilibrepleasanton"
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_leonthalion",
+      "asset": "/icons/leon-tha-lion-v138.webp",
+      "attachment": "IMG_1936",
+      "source": "https://www.instagram.com/leonthalion/",
+      "disposition": "Matched Glenn’s image to the current official avatar. Used the sharper screenshot inside the official square and checked the crop at phone size."
+    },
+    {
+      "profilePage": "b_musubilibrepleasanton",
+      "asset": "/icons/musubi-libre-pleasanton-v138.webp",
+      "attachment": "IMG_1938",
+      "source": "https://www.instagram.com/musubi_libre/",
+      "disposition": "Matched Glenn’s image to the current official avatar. Used the sharper screenshot inside the official square and checked the crop at phone size."
+    }
+  ],
+  "backgroundChecks": {},
+  "attachmentLedger": {
+    "IMG_1936": "Matched official @leonthalion avatar.",
+    "IMG_1938": "Matched Musubi Libre’s official seasonal profile mark.",
+    "IMG_1940": "Confirmed the Pleasanton pickup address and phone with Toast."
+  },
+  "listings": {
+    "b_leonthalion": {
+      "name": "Leon Tha Lion"
+    },
+    "b_musubilibrepleasanton": {
+      "name": "Musubi Libre",
+      "city": "Pleasanton",
+      "cityPage": "More goods"
+    }
+  },
+  "menus": {
+    "b_musubilibrepleasanton": {
+      "pricedItems": 0,
+      "source": "https://order.toasttab.com/online/musubilibreeastbay"
+    }
+  },
+  "linkedPanels": [
+    {
+      "brand": "b_musubilibrepleasanton",
+      "heading": "Pickup and pre-orders",
+      "href": "https://order.toasttab.com/online/musubilibreeastbay"
+    },
+    {
+      "brand": "b_musubilibrepleasanton",
+      "heading": "Catering",
+      "href": "mailto:hello@boodlefightgroup.com"
+    }
+  ],
+  "discoveryChecks": [
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Dancers",
+      "page": "Dancers",
+      "id": "b_leonthalion"
+    },
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Pop-up/Catering",
+      "page": "Pop-up/Catering",
+      "id": "b_musubilibrepleasanton"
+    }
+  ],
+  "goodsDescriptionSize": "15px",
+  "sourceDecisions": [
+    "Musubi Libre’s pickup address and contact number were confirmed against the Toast shop Glenn shared. The Livermore post is credited as production footage.",
+    "The current official profile artwork matches both supplied screenshots."
+  ]
+}

@@ -99959,4 +99959,95 @@ export const LOCAL_SEED: LocalSeed[] = [
     "siteCta": "See reservations and waitlist",
     "contactOnly": "Visit ToBang’s site for reservations and current hours."
   },
+  // Batch 138.
+  {
+    "slug": "leon-tha-lion",
+    "name": "Leon Tha Lion",
+    "label": "Leon Tha Lion",
+    "cuisine": "Bay Area turf dancer",
+    "tagline": "Bay Area turf dance performances and freestyle clips.",
+    "color": "#211827",
+    "prep": 0,
+    "category": "Dancers",
+    "icon": "leon-tha-lion-v138",
+    "items": [],
+    "instagram": "leonthalion",
+    "site": "https://www.instagram.com/leonthalion/",
+    "siteCta": "See Leon Tha Lion’s profile",
+    "contactOnly": "See his profile for performances and booking inquiries.",
+    "clip": {
+      "src": "/clips/review-DfVyhWnonjg.mp4",
+      "poster": "/clips/review-DfVyhWnonjg-poster.webp",
+      "href": "https://www.instagram.com/reel/DfVyhWnonjg/",
+      "credit": "Posted by @leonthalion. Turf dance celebrating the Golden State Valkyries.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "musubi-libre-pleasanton",
+    "name": "Musubi Libre",
+    "label": "Musubi Libre",
+    "cuisine": "Musubi pop-up and catering",
+    "tagline": "Musubi, onigiri, and rice plates for pre-order and catering.",
+    "color": "#171916",
+    "prep": 0,
+    "category": "Pop-up/Catering",
+    "icon": "musubi-libre-pleasanton-v138",
+    "items": [],
+    "address": "828 Main St, Pleasanton, CA 94566",
+    "phone": "(925) 491-3393",
+    "email": "hello@boodlefightgroup.com",
+    "instagram": "musubi_libre",
+    "site": "https://order.toasttab.com/online/musubilibreeastbay",
+    "siteCta": "Open the pre-order menu",
+    "orderUrl": "https://order.toasttab.com/online/musubilibreeastbay",
+    "contactOnly": "Order in advance. Pleasanton pickup is at the rear parking door.",
+    "panels": [
+      {
+        "head": "Pickup and pre-orders",
+        "body": [
+          "828 Main Street · use the rear parking door.",
+          "Check the ordering page for availability and pickup times."
+        ],
+        "links": [
+          {
+            "label": "View menu and order",
+            "href": "https://order.toasttab.com/online/musubilibreeastbay"
+          }
+        ]
+      },
+      {
+        "head": "Catering",
+        "body": [
+          "Ask about musubi packs, Filipino dishes, and pickup arrangements for groups."
+        ],
+        "links": [
+          {
+            "label": "Email about catering",
+            "href": "mailto:hello@boodlefightgroup.com"
+          },
+          {
+            "label": "About Musubi Libre",
+            "href": "https://musubi-libre-ver2.square.site/"
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "src": "/clips/review-DabFKffyuT6.mp4",
+      "poster": "/clips/review-DabFKffyuT6-poster.webp",
+      "href": "https://www.instagram.com/reel/DabFKffyuT6/",
+      "credit": "Posted by @musubi_libre. Musubi and catering preparation.",
+      "platform": "Instagram"
+    },
+    "clips": [
+      {
+        "src": "/clips/review-DKVbiZMT-T3.mp4",
+        "poster": "/clips/review-DKVbiZMT-T3-poster.webp",
+        "href": "https://www.instagram.com/reel/DKVbiZMT-T3/",
+        "credit": "Posted by @musubi_libre. Behind the scenes at its Livermore production kitchen. Pleasanton is the pickup address.",
+        "platform": "Instagram"
+      }
+    ]
+  },
 ]

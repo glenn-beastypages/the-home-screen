@@ -1535,3 +1535,11 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DgXrfSWNkLW.mp4` | [Original](https://www.instagram.com/reel/DgXrfSWNkLW/) | Review by @irenedony at Legend Hotpot & Grill, Newark. 2s-17s |
 | `review-DgWIGAFhj_g.mp4` | [Original](https://www.instagram.com/reel/DgWIGAFhj_g/) | Review by @kimoni.eatss at ToBang Korean BBQ, Santa Clara. 1s-16s |
 | `review-Dgffd30Jqez.mp4` | [Original](https://www.instagram.com/reel/Dgffd30Jqez/) | Review by @hungere.for.diy at Wagyu Factory — Oakland, Oakland. 9s-24s |
+
+### Batch 138
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DfVyhWnonjg.mp4` | [Original](https://www.instagram.com/reel/DfVyhWnonjg/) | Posted by @leonthalion. Turf dance celebrating the Golden State Valkyries. 0s-13s |
+| `review-DabFKffyuT6.mp4` | [Original](https://www.instagram.com/reel/DabFKffyuT6/) | Posted by @musubi_libre. Musubi and catering preparation. 7s-22s |
+| `review-DKVbiZMT-T3.mp4` | [Original](https://www.instagram.com/reel/DKVbiZMT-T3/) | Posted by @musubi_libre. Behind the scenes at its Livermore production kitchen. Pleasanton is the pickup address. 1s-16s |

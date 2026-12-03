@@ -115,6 +115,8 @@ export const ICON_LUMA: Record<string, number> = {
   'la-parrilla-loca-oakland-v137': 0.8623,
   'gusto-mio-focacceria-v137': 0.9731,
   'sushi-obsession-v137': 0.886,
+  'leon-tha-lion-v138': 0.0483,
+  'musubi-libre-pleasanton-v138': 0.0854,
   '1850-properties': 0.0671,
   '1up-retro': 0.565,
   '6th-street-burger': 0.6803,
