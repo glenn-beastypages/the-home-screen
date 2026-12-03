@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-03T23:04:15.899Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-BCTrm2qF.js": "4a13f2e5684eeac515958cd94832d5aa0a364a6aae048b1771b74f6bf2166098",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "6389c1f06b3af3ebc38618fa2ac103bcc1a0b2b4",
+  "renderDeploy": "dep-dc8v0a0m7kps73f3jm2g",
+  "lastGlennRow": 255448,
+  "verifiedAt": "2026-12-03T23:05:09.128806+00:00",
+  "Chrome": {
+    "clipsPlayed": 3,
+    "originalCreditsChecked": 3,
+    "panelLinksVerified": 2,
+    "cityTilesOpened": 1,
+    "categoryTilesOpened": 2,
+    "iconViewsOpened": 2,
+    "goodsListingOpened": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 3,
+    "originalCreditsChecked": 3,
+    "panelLinksVerified": 2,
+    "cityTilesOpened": 1,
+    "categoryTilesOpened": 2,
+    "iconViewsOpened": 2,
+    "goodsListingOpened": true
+  },
+  "mediaAndArtworkHashesMatched": 8,
+  "existingDirectorySeatsPreserved": 2556,
+  "directToastNavigation": "Automated Chrome received the Toast browser challenge. The directory link matches Glenn’s official Toast link."
+}
