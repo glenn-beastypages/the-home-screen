@@ -29,3 +29,9 @@ node tools/concierge-hang-tag.mjs 'https://beastypages.com/goods/items/ITEM_UUID
 Replace `ITEM_UUID` with the listing ID from BSTY Goods. Auction bidding and fee collection need a live collection and a separate launch.
 
 [Message and artwork ledger](../research/roster/batch137.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+All 46 excerpts played on the live site in desktop Chrome and iPhone WebKit. Both opened the six city tiles, seven Home Eat location links, the Moraga city wallpaper, the updated concierge page, and a Goods listing. A synthetic applicant submitted and withdrew a request on a local copy of the bundled Pages and Goods host. The QR code decoded from the rendered print proof and reached the matching public sample item in Chrome.
+
+[Live verification record](../research/roster/b137-live-verification.json)
