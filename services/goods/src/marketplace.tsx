@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { CONCIERGE_PATH } from "./resale";
 import {
   ArrowDown,
   ArrowRight,
@@ -125,10 +126,10 @@ export function Home() {
       .slice(0, 4) || [];
   return (
     <div className="market-home">
-      <Link className="closet-announcement" to="/closets-for-a-cause">
-        Closets for a Cause{" "}
+      <Link className="closet-announcement" to={CONCIERGE_PATH}>
+        Purple Ribbon Concierge{" "}
         <span>
-          Meet the concierge <ArrowRight size={14} />
+          See how it works <ArrowRight size={14} />
         </span>
       </Link>
       <section className="market-masthead" aria-labelledby="market-title">

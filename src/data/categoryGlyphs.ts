@@ -16,6 +16,12 @@ export interface CategoryGlyph {
 const ring = (cx: number, cy: number, r: number) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`
 
 export const CATEGORY_GLYPHS: Record<string, CategoryGlyph> = {
+  music: { paths: ["M9 17V5l11-2v13", "M9 17a3 3 0 1 1-3-3h3", "M20 16a3 3 0 1 1-3-3h3"] },
+  streetwear: { paths: ["M8 4 3 8l2 5 3-1v8h8v-8l3 1 2-5-5-4", "M8 4a4 4 0 0 0 8 0"] },
+  boutique: { paths: ["M12 3c-3 0-3 4 0 4v2", "M12 9l9 6v2H3v-2Z"] },
+  tech: { paths: ["M4 5h16v11H4Z", "M2 19h20", "M9 9h6v3H9Z"] },
+  mexican: { paths: ["M3 16a9 9 0 0 1 18 0v2H3Z", "M5 13l3-3 3 2 3-3 4 3", "M7 18h10"] },
+  mediterranean: { paths: ["M3 13h18a9 9 0 0 1-18 0Z", "M7 20h10", "M10 10c-2-4 2-6 4-7 1 4-1 7-4 7Z"] },
   yemeni: { paths: ['M10 9h7l2 11H8Z', 'M11 9V6h5v3', 'M12.5 6V3', 'M9.5 11 4 7l1 6 4 3', 'M17 11h2a3 3 0 0 1 0 6h-.5', 'M7 21h13'] },
   soulfood: { paths: ['M2 12h15v1.5a4.5 4.5 0 0 1-4.5 4.5h-6A4.5 4.5 0 0 1 2 13.5Z', 'M17 13.5h5', 'M7 9c0-2 1.5-2 1.5-4', 'M11.5 9c0-2 1.5-2 1.5-4'] },
   chinese: { paths: ['M5 10h14l-2 11H7Z', 'M5 10l2-4h10l2 4', 'M12 6v4', 'M9 6c0-4 6-4 6 0', 'M15 8l5-7', 'M17 9l4-6'] },

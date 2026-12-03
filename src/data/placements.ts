@@ -738,7 +738,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'walnut-creek-services2-1': 'b_crossfitsweatshop', // Gym seat is TruFusion's
   'richmond-services2-0': 'b_plarkplayspace', //        play space; the Tot Spot precedent
   'beasty-services2-14': 'b_audioaccessoriesmobile', // BEASTY Services is full
-  'beasty-goods2-7': 'b_crayone', //                    all three apparel seats taken
   'beasty-goods2-8': 'b_citybachi', //                  he filed it BEASTY; the shop is Pittsburg
   /* Soul food has no seat: San Jose's Chicken wings is JoJo's and Cookie shop
      is not what they are. Yellow sheet. */
@@ -976,7 +975,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'alameda-goods2-0': 'b_bhanmaevane', //                        Alameda's Asian seat is Pho Nation's; yellow sheet
   'union-city-services2-0': 'b_jollyrogerland', //               no play-centre category; yellow sheet
   'walnut-creek-goods2-2': 'b_paradanewperu', //                 Peruvian — no seat for it, like Las Lomas
-  'beasty-goods2-13': 'b_goodcompenny', //                       Online: the apparel seat is Facet Fine's; yellow sheet
   'livermore-goods-14': 'b_bobaclub', //                         Boba shop
   'alameda-goods-12': 'b_doodlecakes', //                        Bakery
   'walnut-creek-goods-15': 'b_chipcookies', //                   Cookies — their Walnut Creek store
@@ -1239,7 +1237,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
      in the center" of it: seat 10, the third row's second tile. Bust Down & Co.
      left Eats 24 for BEASTY • Services (data/roster.ts), and Frank Jr. English
      went to the yellow sheet behind Services to make room. */
-  'beasty-boutiques-9': 'b_elemonkey', //                          centre of the new Goods sheet
   /* 2026-10-05, BEASTY • Eats became one restaurant per cuisine. The ones whose
      cuisine already had a business, or that are not on his list of 24, go to
      the yellow sheet behind it; Midnite Theories, a skate shop, goes to Goods. */
@@ -2951,7 +2948,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-ai-10': 'b_mintlabvisuals',
   'beasty-mobilecart-1': 'b_olesiacakestudio',
   'oakland-goods2-58': 'b_dopeeraoakland',
-  'beasty-boutiques-2': 'b_dopeeraoakland',
   'san-francisco-goods2-108': 'b_thanhlong',
   'beasty-seafood-16': 'b_thanhlong',
   'pleasanton-goods2-0': 'b_mumuhotpotpleasanton',
@@ -2976,4 +2972,46 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-405': 'b_foodiefoodandfunfinds',
   'albany-goods-9': 'b_luluslittlekitchenalbany',
   'beasty-goods2-128': 'b_luluslittlekitchenalbany',
+  'beasty-artists-0': 'b_macstalgia',
+  'beasty-artists-1': 'b_frank2artistic',
+  'beasty-artists-2': 'b_nayagreen',
+  'beasty-artists-4': 'b_sugarmurals',
+  'beasty-artists-5': 'b_gonzaloyesca',
+  'beasty-artists-7': 'b_inkwallco',
+  // Batch 137.
+  'beasty-streetwear-0': 'b_dopeeraoakland',
+  'beasty-streetwear-1': 'b_elemonkey',
+  'beasty-streetwear-2': 'b_crayone',
+  'beasty-streetwear-3': 'b_goodcompenny',
+  'beasty-tech-0': 'b_looki',
+  'beasty-boutique-0': 'b_facetfine',
+  'beasty-music-0': 'b_alliemcintosh',
+  'beasty-music-1': 'b_lyricsborn',
+  'beasty-mexican-0': 'b_laparrillalocaoakland',
+  'beasty-mediterranean-0': 'b_manakishoven',
+  'san-jose-goods2-38': 'b_manakishovensanjose',
+  'oakland-goods2-59': 'b_laparrillalocaoakland',
+  'brentwood-goods2-5': 'b_teazenteabrentwood',
+  'walnut-creek-goods2-17': 'b_gustomiofocacceria',
+  'bay-area-goods2-4': 'b_sushiobsession',
+  'santa-clara-goods2-5': 'b_tobangkoreanbbq',
+  'beasty-chinese-23': 'b_homeeat',
+  'beasty-cooks-21': 'b_chefgreen510',
+  'beasty-dancers-6': 'b_barbinili',
+  'beasty-boba-18': 'b_teazenteabrentwood',
+  'beasty-pizza2-9': 'b_gustomiofocacceria',
+  'beasty-popupcatering-1': 'b_sushiobsession',
+  'beasty-koreanbbq-8': 'b_tobangkoreanbbq',
+  'beasty-foodies2-406': 'b_foodiehalalfoodiesbayarea',
+  'beasty-foodies2-407': 'b_foodiechopstickfoodies',
+  'beasty-foodies2-408': 'b_foodiebayareakebhukkad',
+  'beasty-foodies2-409': 'b_foodiehijabifoodieexplores',
+  'beasty-foodies2-410': 'b_foodieyaguneats',
+  'beasty-foodies2-411': 'b_foodiemunchiesforthegram',
+  'beasty-foodies2-412': 'b_foodielaselloutt',
+  'beasty-foodies2-413': 'b_foodiesoyalelucatero',
+  'beasty-foodies2-414': 'b_foodieheyshaynamae',
+  'beasty-foodies2-415': 'b_foodiebayfoodies',
+  'beasty-foodies2-416': 'b_foodielindseyvanglv',
+  'beasty-foodies2-417': 'b_foodiesushiobsessedjoanne',
 }

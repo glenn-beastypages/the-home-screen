@@ -1057,7 +1057,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
     "label": "realtorandreviewer"
   },
   {
-    "handle": "xoaramarie",
+    "handle": "xoaramarie", "icon": "foodie-xoaramarie-v137",
     "name": "@xoaramarie",
     "label": "xoaramarie"
   },
@@ -1142,7 +1142,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
     "label": "byhillaryn"
   },
   {
-    "handle": "aly_eats_cali",
+    "handle": "aly_eats_cali", "icon": "foodie-aly-eats-cali-v137",
     "name": "@aly_eats_cali",
     "label": "aly_eats_cali"
   },
@@ -2185,6 +2185,19 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "bylauraarante", "name": "@bylauraarante", "label": "bylauraarante", "icon": "foodie-bylauraarante-v136"},
   {"handle": "munchiemood", "name": "@munchiemood", "label": "munchiemood", "icon": "foodie-munchiemood-v136"},
   {"handle": "foodandfunfinds", "name": "@foodandfunfinds", "label": "foodandfunfinds", "icon": "foodie-foodandfunfinds-v136"},
+  // Batch 137.
+  {"handle": "halalfoodiesbayarea", "name": "@halalfoodiesbayarea", "label": "halalfoodiesbayarea", "icon": "foodie-halalfoodiesbayarea-v137"},
+  {"handle": "chopstickfoodies", "name": "@chopstickfoodies", "label": "chopstickfoodies", "icon": "foodie-chopstickfoodies-v137"},
+  {"handle": "bayareakebhukkad", "name": "@bayareakebhukkad", "label": "bayareakebhukkad", "icon": "foodie-bayareakebhukkad-v137"},
+  {"handle": "hijabifoodieexplores", "name": "@hijabifoodieexplores", "label": "hijabifoodieexplores", "icon": "foodie-hijabifoodieexplores-v137"},
+  {"handle": "yagun.eats", "name": "@yagun.eats", "label": "yagun.eats", "icon": "foodie-yagun-eats-v137"},
+  {"handle": "munchiesforthegram", "name": "@munchiesforthegram", "label": "munchiesforthegram", "icon": "foodie-munchiesforthegram-v137"},
+  {"handle": "laselloutt", "name": "@laselloutt", "label": "laselloutt", "icon": "foodie-laselloutt-v137"},
+  {"handle": "soyalelucatero", "name": "@soyalelucatero", "label": "soyalelucatero", "icon": "foodie-soyalelucatero-v137"},
+  {"handle": "heyshaynamae", "name": "@heyshaynamae", "label": "heyshaynamae", "icon": "foodie-heyshaynamae-v137"},
+  {"handle": "bay_foodies", "name": "@bay_foodies", "label": "bay_foodies", "icon": "foodie-bay-foodies-v137"},
+  {"handle": "lindseyvanglv", "name": "@lindseyvanglv", "label": "lindseyvanglv"},
+  {"handle": "sushiobsessedjoanne", "name": "@sushiobsessedjoanne", "label": "sushiobsessedjoanne", "icon": "foodie-sushiobsessedjoanne-v137"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3281,6 +3294,49 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "hungry4munchies", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DNOxNvYSmAf/", "credit": "Review by @hungry4munchies at Little Lucca in South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
   {"by": "foodandfunfinds", "place": "Little Lucca", "city": "South San Francisco", "reel": "https://www.instagram.com/reel/DOjbNEzAU-B/", "credit": "Review by @foodandfunfinds at Little Lucca in South San Francisco.", "clip": true, "brand": "b_littleluccasouthsf"},
   {"by": "hotpa", "place": "Lulu’s Little Kitchen", "city": "Albany", "reel": "https://www.instagram.com/reel/DgawCdfTfaX/", "credit": "Review by @hotpa at Lulu’s Little Kitchen in Albany.", "clip": true, "brand": "b_luluslittlekitchenalbany"},
+  // Batch 137.
+  {"by": "adamjthelawyer", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DTQ4zKOEi_m/", "credit": "Review by @adamjthelawyer at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "taranexploro", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DQ-qBYvkflD/", "credit": "Review by @taranexploro at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "halalfoodiesbayarea", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DU7C4YjiX_L/", "credit": "Review by @halalfoodiesbayarea at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "girl_being_crazy", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DTWureWDucM/", "credit": "Review by @girl_being_crazy at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "chopstickfoodies", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DedrzuzBvIZ/", "credit": "Review by @chopstickfoodies at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "aly_eats_cali", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/Df8V0OwBEkY/", "credit": "Review by @aly_eats_cali at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "bayareakebhukkad", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DBFgBHRv_O8/", "credit": "Review by @bayareakebhukkad at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "hijabifoodieexplores", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DELNHFjyQv9/", "credit": "Review by @hijabifoodieexplores at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "annna_eats", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DfTgzH2xQ5u/", "credit": "Review by @annna_eats at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "yagun.eats", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DeXte7chwCf/", "credit": "Review by @yagun.eats at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "manakishoven", "place": "Manakish Oven & Grill", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/Dfn8EmzEqsf/", "credit": "Posted by @manakishoven. Archived Thanksgiving 2026 feature.", "clip": true, "brand": "b_manakishoven"},
+  {"by": "charweeezy", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DAW9nXlSRRB/", "credit": "Review by @charweeezy at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "thesnacksensei", "place": "Manakish Oven & Grill", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/CxuRlN2LBHB/", "credit": "Review by @thesnacksensei at Manakish Oven & Grill, Walnut Creek.", "clip": true, "brand": "b_manakishoven"},
+  {"by": "charweeezy", "place": "Manakish Oven & Grill", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/C-_YaskStOA/", "credit": "Review by @charweeezy at Manakish Oven & Grill, Walnut Creek.", "clip": true, "brand": "b_manakishoven"},
+  {"by": "thesnobbiefoodie", "place": "Manakish Oven & Grill", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DePIx-ZJU5R/", "credit": "Review by @thesnobbiefoodie at Manakish Oven & Grill, Walnut Creek.", "clip": true, "brand": "b_manakishoven"},
+  {"by": "teawithjxsmine", "place": "Manakish Oven & Grill — San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/DUUMLusAWnk/", "credit": "Review by @teawithjxsmine at Manakish Oven & Grill — San Jose, San Jose.", "clip": true, "brand": "b_manakishovensanjose"},
+  {"by": "munchiesforthegram", "place": "Manakish Oven & Grill", "city": "", "reel": "https://www.instagram.com/reel/DdMe0qpJK-J/", "credit": "Review by @munchiesforthegram at Manakish Oven & Grill.", "clip": true},
+  {"by": "festusfeasts", "place": "Deli Board", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DgdtkJHC1WE/", "credit": "Review by @festusfeasts at Deli Board, San Francisco.", "clip": true, "brand": "b_deliboard"},
+  {"by": "thesnacksensei", "place": "La Parrilla Loca", "city": "Oakland", "reel": "https://www.instagram.com/reel/DgeByc2IJ6P/", "credit": "Review by @thesnacksensei at La Parrilla Loca, Oakland.", "clip": true, "brand": "b_laparrillalocaoakland"},
+  {"by": "snackateriansf", "place": "La Parrilla Loca", "city": "Oakland", "reel": "https://www.instagram.com/reel/CtmmTCHu9f4/", "credit": "Review by @snackateriansf at La Parrilla Loca, Oakland.", "clip": true, "brand": "b_laparrillalocaoakland"},
+  {"by": "laselloutt", "place": "La Parrilla Loca", "city": "Oakland", "reel": "https://www.instagram.com/reel/DeVUr7DoG2I/", "credit": "Review by @laselloutt at La Parrilla Loca, Oakland.", "clip": true, "brand": "b_laparrillalocaoakland"},
+  {"by": "yetiornot", "place": "La Parrilla Loca", "city": "Oakland", "reel": "https://www.instagram.com/reel/Dd04zz0MzSB/", "credit": "Review by @yetiornot at La Parrilla Loca, Oakland.", "clip": true, "brand": "b_laparrillalocaoakland"},
+  {"by": "soyalelucatero", "place": "La Parrilla Loca", "city": "Oakland", "reel": "https://www.instagram.com/reel/DMtxVP4prPy/", "credit": "Review by @soyalelucatero at La Parrilla Loca, Oakland.", "clip": true, "brand": "b_laparrillalocaoakland"},
+  {"by": "takeoutwithtuck", "place": "Chef Green", "city": "Oakland", "reel": "https://www.instagram.com/reel/Df0a5dYhHm4/", "credit": "Bay Area fried-fish roundup by @takeoutwithtuck, including @chefgreen510.", "clip": true, "brand": "b_chefgreen510"},
+  {"by": "ilisaeatssf", "place": "Jin Pot Shabu House", "city": "San Francisco", "reel": "https://www.instagram.com/reel/Dgd0-Q6h-U9/", "credit": "Review by @ilisaeatssf at Jin Pot Shabu House, San Francisco.", "clip": true, "brand": "b_jinpotshabuhouse"},
+  {"by": "lovemissfit", "place": "TeaZenTea — Brentwood", "city": "Brentwood", "reel": "https://www.instagram.com/reel/DgeXOmMuD_K/", "credit": "Review by @lovemissfit at TeaZenTea — Brentwood, Brentwood.", "clip": true, "brand": "b_teazenteabrentwood"},
+  {"by": "bayarea.maganda.eats", "place": "TeaZenTea — Brentwood", "city": "Brentwood", "reel": "https://www.instagram.com/reel/DgDZtjCPYv0/", "credit": "Review by @bayarea.maganda.eats at TeaZenTea — Brentwood, Brentwood.", "clip": true, "brand": "b_teazenteabrentwood"},
+  {"by": "heyshaynamae", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DgbkDfEpfJR/", "credit": "Posted by @heyshaynamae with @arixochoa at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "thismajourney", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DgLGw-ANDgc/", "credit": "Review by @thismajourney at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "xoaramarie", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DgEIN3HhHjc/", "credit": "Review by @xoaramarie at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "sierra.eats.8", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DbJ8AUroQPk/", "credit": "Review by @sierra.eats.8 at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "bay_foodies", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DYDGX4iBIeG/", "credit": "Review by @bay_foodies at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "dchangshangry", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DXG-1K6ExKX/", "credit": "Review by @dchangshangry at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "foodandsachi", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DWuDekYjxhV/", "credit": "Review by @foodandsachi at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "lindseyvanglv", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DWX6xcEDXsT/", "credit": "Review by @lindseyvanglv at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "baygirlseat", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DVhthLxiFiC/", "credit": "Review by @baygirlseat at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "sushiobsessedjoanne", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "reel": "https://www.instagram.com/reel/DU4bzJvDHy4/", "credit": "Review by @sushiobsessedjoanne at Gusto Mio Focacceria, Walnut Creek.", "clip": true, "brand": "b_gustomiofocacceria"},
+  {"by": "realtorandreviewer", "place": "American Canyon Meet Me in the Street", "city": "American Canyon", "reel": "https://www.instagram.com/reel/DalYRcCPm70/", "credit": "Event roundup by @realtorandreviewer, including Sushi Obsession.", "clip": true, "brand": "b_sushiobsession"},
+  {"by": "justmostie", "place": "Antioch Wine Festival", "city": "Antioch", "reel": "https://www.instagram.com/reel/DYDv5a2TIuZ/", "credit": "Archived Antioch Wine Festival preview by @justmostie featuring Sushi Obsession.", "clip": true, "brand": "b_sushiobsession"},
+  {"by": "irenedony", "place": "Legend Hotpot & Grill", "city": "Newark", "reel": "https://www.instagram.com/reel/DgXrfSWNkLW/", "credit": "Review by @irenedony at Legend Hotpot & Grill, Newark.", "clip": true, "brand": "b_legendhotpotgrill"},
+  {"by": "kimoni.eatss", "place": "ToBang Korean BBQ", "city": "Santa Clara", "reel": "https://www.instagram.com/reel/DgWIGAFhj_g/", "credit": "Review by @kimoni.eatss at ToBang Korean BBQ, Santa Clara.", "clip": true, "brand": "b_tobangkoreanbbq"},
+  {"by": "hungere.for.diy", "place": "Wagyu Factory — Oakland", "city": "Oakland", "reel": "https://www.instagram.com/reel/Dgffd30Jqez/", "credit": "Review by @hungere.for.diy at Wagyu Factory — Oakland, Oakland.", "clip": true, "brand": "b_wagyufactoryoakland"},
 ]
 
 /*

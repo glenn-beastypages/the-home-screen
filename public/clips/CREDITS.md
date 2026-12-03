@@ -1484,3 +1484,54 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DNOxNvYSmAf.mp4` | [Original](https://www.instagram.com/reel/DNOxNvYSmAf/) | Review by @hungry4munchies at Little Lucca in South San Francisco. 4s-19s |
 | `review-DOjbNEzAU-B.mp4` | [Original](https://www.instagram.com/reel/DOjbNEzAU-B/) | Review by @foodandfunfinds at Little Lucca in South San Francisco. 1s-16s |
 | `review-DgawCdfTfaX.mp4` | [Original](https://www.instagram.com/reel/DgawCdfTfaX/) | Review by @hotpa at Lulu’s Little Kitchen in Albany. 1s-16s |
+
+### Batch 137
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DTQ4zKOEi_m.mp4` | [Original](https://www.instagram.com/reel/DTQ4zKOEi_m/) | Review by @adamjthelawyer at Manakish Oven & Grill — San Jose, San Jose. 6s-21s |
+| `review-DQ-qBYvkflD.mp4` | [Original](https://www.instagram.com/reel/DQ-qBYvkflD/) | Review by @taranexploro at Manakish Oven & Grill — San Jose, San Jose. 2s-17s |
+| `review-DU7C4YjiX_L.mp4` | [Original](https://www.instagram.com/reel/DU7C4YjiX_L/) | Review by @halalfoodiesbayarea at Manakish Oven & Grill — San Jose, San Jose. 4s-19s |
+| `review-DTWureWDucM.mp4` | [Original](https://www.instagram.com/reel/DTWureWDucM/) | Review by @girl_being_crazy at Manakish Oven & Grill — San Jose, San Jose. 8s-23s |
+| `review-DedrzuzBvIZ.mp4` | [Original](https://www.instagram.com/reel/DedrzuzBvIZ/) | Review by @chopstickfoodies at Manakish Oven & Grill — San Jose, San Jose. 1s-16s |
+| `review-Df8V0OwBEkY.mp4` | [Original](https://www.instagram.com/reel/Df8V0OwBEkY/) | Review by @aly_eats_cali at Manakish Oven & Grill — San Jose, San Jose. 1s-16s |
+| `review-DBFgBHRv_O8.mp4` | [Original](https://www.instagram.com/reel/DBFgBHRv_O8/) | Review by @bayareakebhukkad at Manakish Oven & Grill — San Jose, San Jose. 3s-18s |
+| `review-DELNHFjyQv9.mp4` | [Original](https://www.instagram.com/reel/DELNHFjyQv9/) | Review by @hijabifoodieexplores at Manakish Oven & Grill — San Jose, San Jose. 4s-19s |
+| `review-DfTgzH2xQ5u.mp4` | [Original](https://www.instagram.com/reel/DfTgzH2xQ5u/) | Review by @annna_eats at Manakish Oven & Grill — San Jose, San Jose. 1s-16s |
+| `review-DeXte7chwCf.mp4` | [Original](https://www.instagram.com/reel/DeXte7chwCf/) | Review by @yagun.eats at Manakish Oven & Grill — San Jose, San Jose. 2s-17s |
+| `review-Dfn8EmzEqsf.mp4` | [Original](https://www.instagram.com/reel/Dfn8EmzEqsf/) | Posted by @manakishoven. Archived Thanksgiving 2026 feature. 0s-15s |
+| `review-DAW9nXlSRRB.mp4` | [Original](https://www.instagram.com/reel/DAW9nXlSRRB/) | Review by @charweeezy at Manakish Oven & Grill — San Jose, San Jose. 57s-72s |
+| `review-CxuRlN2LBHB.mp4` | [Original](https://www.instagram.com/reel/CxuRlN2LBHB/) | Review by @thesnacksensei at Manakish Oven & Grill, Walnut Creek. 67s-82s |
+| `review-C-_YaskStOA.mp4` | [Original](https://www.instagram.com/reel/C-_YaskStOA/) | Review by @charweeezy at Manakish Oven & Grill, Walnut Creek. 27s-42s |
+| `review-DePIx-ZJU5R.mp4` | [Original](https://www.instagram.com/reel/DePIx-ZJU5R/) | Review by @thesnobbiefoodie at Manakish Oven & Grill, Walnut Creek. 3s-18s |
+| `review-DUUMLusAWnk.mp4` | [Original](https://www.instagram.com/reel/DUUMLusAWnk/) | Review by @teawithjxsmine at Manakish Oven & Grill — San Jose, San Jose. 1s-16s |
+| `review-DdMe0qpJK-J.mp4` | [Original](https://www.instagram.com/reel/DdMe0qpJK-J/) | Review by @munchiesforthegram at Manakish Oven & Grill. 0s-12s |
+| `review-DgdtkJHC1WE.mp4` | [Original](https://www.instagram.com/reel/DgdtkJHC1WE/) | Review by @festusfeasts at Deli Board, San Francisco. 56s-71s |
+| `review-DgeByc2IJ6P.mp4` | [Original](https://www.instagram.com/reel/DgeByc2IJ6P/) | Review by @thesnacksensei at La Parrilla Loca, Oakland. 84s-99s |
+| `review-CtmmTCHu9f4.mp4` | [Original](https://www.instagram.com/reel/CtmmTCHu9f4/) | Review by @snackateriansf at La Parrilla Loca, Oakland. 15s-30s |
+| `review-DeVUr7DoG2I.mp4` | [Original](https://www.instagram.com/reel/DeVUr7DoG2I/) | Review by @laselloutt at La Parrilla Loca, Oakland. 15s-30s |
+| `review-Dd04zz0MzSB.mp4` | [Original](https://www.instagram.com/reel/Dd04zz0MzSB/) | Review by @yetiornot at La Parrilla Loca, Oakland. 15s-30s |
+| `review-DMtxVP4prPy.mp4` | [Original](https://www.instagram.com/reel/DMtxVP4prPy/) | Review by @soyalelucatero at La Parrilla Loca, Oakland. 14s-29s |
+| `review-Df-5JZcvhgX.mp4` | [Original](https://www.instagram.com/reel/Df-5JZcvhgX/) | Performed and posted by @missalliemcintosh. Cover of “All I Want for Christmas Is You.” 14s-29s |
+| `review-DeSo5JCv0EN.mp4` | [Original](https://www.instagram.com/reel/DeSo5JCv0EN/) | Performed and posted by @missalliemcintosh. Cover of “Where Have You Been.” 7s-22s |
+| `review-Dgd4-XZz_NM.mp4` | [Original](https://www.instagram.com/reel/Dgd4-XZz_NM/) | Posted by @e40, visiting @chefgreen510 in Oakland. 2s-17s |
+| `review-Df0a5dYhHm4.mp4` | [Original](https://www.instagram.com/reel/Df0a5dYhHm4/) | Bay Area fried-fish roundup by @takeoutwithtuck, including @chefgreen510. 20s-34s |
+| `review-Dgd0-Q6h-U9.mp4` | [Original](https://www.instagram.com/reel/Dgd0-Q6h-U9/) | Review by @ilisaeatssf at Jin Pot Shabu House, San Francisco. 4s-19s |
+| `review-De9DDBhvi3d.mp4` | [Original](https://www.instagram.com/reel/De9DDBhvi3d/) | Performed and posted by @barbin.ili. 12s-27s |
+| `review-DgeXOmMuD_K.mp4` | [Original](https://www.instagram.com/reel/DgeXOmMuD_K/) | Review by @lovemissfit at TeaZenTea — Brentwood, Brentwood. 28s-43s |
+| `review-DgDZtjCPYv0.mp4` | [Original](https://www.instagram.com/reel/DgDZtjCPYv0/) | Review by @bayarea.maganda.eats at TeaZenTea — Brentwood, Brentwood. 77s-92s |
+| `review-DgbkDfEpfJR.mp4` | [Original](https://www.instagram.com/reel/DgbkDfEpfJR/) | Posted by @heyshaynamae with @arixochoa at Gusto Mio Focacceria, Walnut Creek. 14s-29s |
+| `review-DgLGw-ANDgc.mp4` | [Original](https://www.instagram.com/reel/DgLGw-ANDgc/) | Review by @thismajourney at Gusto Mio Focacceria, Walnut Creek. 5s-20s |
+| `review-DgEIN3HhHjc.mp4` | [Original](https://www.instagram.com/reel/DgEIN3HhHjc/) | Review by @xoaramarie at Gusto Mio Focacceria, Walnut Creek. 44s-59s |
+| `review-DbJ8AUroQPk.mp4` | [Original](https://www.instagram.com/reel/DbJ8AUroQPk/) | Review by @sierra.eats.8 at Gusto Mio Focacceria, Walnut Creek. 3s-18s |
+| `review-DYDGX4iBIeG.mp4` | [Original](https://www.instagram.com/reel/DYDGX4iBIeG/) | Review by @bay_foodies at Gusto Mio Focacceria, Walnut Creek. 10s-25s |
+| `review-DXG-1K6ExKX.mp4` | [Original](https://www.instagram.com/reel/DXG-1K6ExKX/) | Review by @dchangshangry at Gusto Mio Focacceria, Walnut Creek. 3s-18s |
+| `review-DWuDekYjxhV.mp4` | [Original](https://www.instagram.com/reel/DWuDekYjxhV/) | Review by @foodandsachi at Gusto Mio Focacceria, Walnut Creek. 6s-21s |
+| `review-DWX6xcEDXsT.mp4` | [Original](https://www.instagram.com/reel/DWX6xcEDXsT/) | Review by @lindseyvanglv at Gusto Mio Focacceria, Walnut Creek. 2s-17s |
+| `review-DVhthLxiFiC.mp4` | [Original](https://www.instagram.com/reel/DVhthLxiFiC/) | Review by @baygirlseat at Gusto Mio Focacceria, Walnut Creek. 1s-16s |
+| `review-DU4bzJvDHy4.mp4` | [Original](https://www.instagram.com/reel/DU4bzJvDHy4/) | Review by @sushiobsessedjoanne at Gusto Mio Focacceria, Walnut Creek. 1s-16s |
+| `review-DalYRcCPm70.mp4` | [Original](https://www.instagram.com/reel/DalYRcCPm70/) | Event roundup by @realtorandreviewer, including Sushi Obsession. 11s-26s |
+| `review-DYDv5a2TIuZ.mp4` | [Original](https://www.instagram.com/reel/DYDv5a2TIuZ/) | Archived Antioch Wine Festival preview by @justmostie featuring Sushi Obsession. 7s-22s |
+| `review-DgXrfSWNkLW.mp4` | [Original](https://www.instagram.com/reel/DgXrfSWNkLW/) | Review by @irenedony at Legend Hotpot & Grill, Newark. 2s-17s |
+| `review-DgWIGAFhj_g.mp4` | [Original](https://www.instagram.com/reel/DgWIGAFhj_g/) | Review by @kimoni.eatss at ToBang Korean BBQ, Santa Clara. 1s-16s |
+| `review-Dgffd30Jqez.mp4` | [Original](https://www.instagram.com/reel/Dgffd30Jqez/) | Review by @hungere.for.diy at Wagyu Factory — Oakland, Oakland. 9s-24s |

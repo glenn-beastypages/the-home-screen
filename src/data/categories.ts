@@ -49,7 +49,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   { kind: 'tattoo', heading: 'Tattoo', about: 'Tattoo artists and studios', wall: wall('tattoo'), test: /tattoo/i },
   { kind: 'athletes', heading: 'Athletes', about: 'Athletes and the brands they run', wall: wall('athletes'), test: /\bathlete/i },
   { kind: 'ai', heading: 'AI', about: 'AI products and the people building them', wall: wall('ai'), test: /\bAI\b|artificial intelligence/ },
-  { kind: 'artists', heading: 'Artists', about: 'Painters, muralists and musicians', wall: wall('artists'), test: /\bartist\b|mural|vinyl art|custom art/i, not: /tattoo/i },
+  { kind: 'artists', heading: 'Art', about: 'Visual artists, painters and muralists', wall: wall('artists') },
   { kind: 'dancers', heading: 'Dancers', about: 'Dancers and dance crews', wall: wall('dancers'), test: /\bdancers?\b|dance crew/i },
   { kind: 'donations', heading: 'Donations', about: 'Causes and foundations to give to', wall: wall('donations'), test: /foundation|non-?profit|charity/i },
   { kind: 'djs', heading: "DJ's", about: 'DJs for parties and events', wall: wall('djs'), test: /\bDJ\b/ },
@@ -211,6 +211,12 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   { kind: 'bagels', heading: 'Bagels', about: 'Bagel shops and bakeries', wall: wall('bakery'), test: /\bbagels?\b/i },
   { kind: 'soulfood', heading: 'Soul Food', about: 'Soul food kitchens and Southern home cooking', wall: wall('diner'), test: /soul food/i },
   { kind: 'fish', heading: 'Fish', about: 'Fish markets and restaurants featuring fish', wall: wall('sushi') },
+  { kind: 'music', heading: 'Artists', about: 'Singers, songwriters and musicians', wall: wall('djs') },
+  { kind: 'streetwear', heading: 'Streetwear', about: 'Streetwear and independent clothing brands', wall: wall('models') },
+  { kind: 'boutique', heading: 'Boutique', about: 'Women’s clothing and fashion boutiques', wall: wall('models') },
+  { kind: 'tech', heading: 'Tech', about: 'Tech products, gadgets and wearable devices', wall: wall('ai') },
+  { kind: 'mexican', heading: 'Mexican', about: 'Mexican kitchens, taquerias and food trucks', wall: wall('foodtrucks') },
+  { kind: 'mediterranean', heading: 'Mediterranean', about: 'Mediterranean restaurants and Levantine kitchens', wall: wall('diner') },
 ]
 
 /** Every category page holds his twenty-four. */

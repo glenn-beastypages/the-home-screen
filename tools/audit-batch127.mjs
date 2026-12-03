@@ -21,6 +21,9 @@ const { pageOfFoodie, reviewsBy, reviewsOf } = await tsImport('../src/data/foodi
 for (const [seat, brand] of Object.entries(batch.placements)) {
   assert.equal(ALL_PLACEMENTS[seat], brand, seat)
 }
+for (const seat of Object.keys(batch.removedPlacements ?? {})) {
+  assert.equal(ALL_PLACEMENTS[seat], undefined, seat)
+}
 for (const post of posts) {
   const clip = REELS.find((reel) => reel.href === post.reel)
   assert.equal(clip?.src, post.asset, post.code)
@@ -155,11 +158,12 @@ try {
   for (const [id, listing] of Object.entries(batch.listings ?? {})) {
     await openBrand(id)
     await page.getByRole('heading', { name: listing.name, exact: true }).waitFor()
-    if (batch.menus[id].pricedItems) {
+    if (batch.menus[id]?.pricedItems) {
       const count = batch.menus[id].pricedItems
       await page.getByRole('button', { name: 'Menu · ' + count + ' items', exact: true }).click()
       assert.equal(await page.locator('.menu-row').count(), count, id)
     }
+    if (!listing.city) continue
     await page.getByRole('button', { name: 'Go to the ' + listing.city + ' ' + (listing.cityPage ?? 'More goods') + ' page' }).click()
     const tile = page.locator('.home-page:not([inert]) .home-grid').getByRole('button', { name: listing.tileLabel ?? listing.name, exact: true })
     await tile.click()
@@ -167,20 +171,33 @@ try {
     console.log('Opened city tile', listing.city, listing.name)
   }
 
-  for (const { group, entry, page: sheet, id, expectMembersOnlyNext } of batch.discoveryChecks ?? []) {
+  for (const { group, entry, page: sheet, id, expectMembersOnlyNext, wallpaper } of batch.discoveryChecks ?? []) {
     const city = group === 'Cities' ? entry : 'BEASTY'
     await navigate(page, base + '/search')
     await page.getByRole('button', { name: group, exact: true }).click()
     await page.locator('#search-drop-' + group.toLowerCase()).getByText(entry, { exact: true }).click()
-    await page.locator('.page-dots [aria-current="page"][aria-label$=", ' + city + ', ' + sheet + '"]').waitFor()
+    const matchingDots = page.locator('.page-dots [aria-label$=", ' + city + ', ' + sheet + '"]')
+    await matchingDots.and(page.locator('[aria-current="page"]')).waitFor()
+    if (wallpaper) {
+      await page.locator(`.home-wallpaper-layer[style*="${wallpaper}"]`).first().waitFor()
+      if (capture) await page.screenshot({ path: capture + '/moraga.jpg' })
+      console.log('Discovered city', city, 'with wallpaper', wallpaper)
+    }
     if (expectMembersOnlyNext) {
       await page.getByRole('button', { name: 'Next page', exact: true }).click()
       await page.getByRole('dialog', { name: 'Sign in or sign up to continue' }).waitFor()
       console.log('Verified guest sign-in prompt on', entry)
       continue
     }
+    if (!id) continue
     const title = batch.listings[id].name
     const tile = page.locator('.home-page:not([inert]) .home-grid').getByRole('button', { name: title, exact: true })
+    for (const dot of await matchingDots.all()) {
+      if (await tile.count()) break
+      if (await dot.getAttribute('aria-current') === 'page') continue
+      await dot.click()
+      await dot.and(page.locator('[aria-current="page"]')).waitFor()
+    }
     await tile.click()
     await page.getByRole('heading', { name: title, exact: true }).waitFor()
     console.log('Discovered', title, 'through', entry, 'on', sheet)
@@ -191,16 +208,29 @@ try {
   await logo.evaluate((img) => img.decode())
   assert.equal(await logo.getAttribute('src'), '/goods/brand/bsty-goods.svg')
   if (batch.goodsIntroduction) {
-    await page.getByRole('link', { name: /Closets for a Cause/ }).click()
-    await page.getByRole('heading', { name: 'Closets for a Cause', exact: true }).waitFor()
+    const conciergeLink = page.getByRole('link', { name: /Purple Ribbon Concierge|Closets for a Cause/ })
+    const updated = (await conciergeLink.getAttribute('href')) === '/goods/purple-ribbon-concierge'
+    const returnTo = updated ? '/purple-ribbon-concierge' : batch.goodsIntroduction
+    const name = updated ? 'Purple Ribbon Concierge' : 'Closets for a Cause'
+    await conciergeLink.click()
+    await page.getByRole('heading', { name, exact: true }).waitFor()
+    assert.equal(new URL(page.url()).pathname, '/goods' + returnTo)
     await page.reload()
-    await page.getByText('How the auction is planned', { exact: true }).waitFor()
+    await page.getByText(updated ? 'Scan the tag and bid online' : 'How the auction is planned', { exact: true }).waitFor()
     const apply = page.getByRole('link', { name: /Sign in to apply/ })
-    assert.equal(await apply.getAttribute('href'), '/goods/login?returnTo=' + encodeURIComponent(batch.goodsIntroduction))
-    if (capture) await page.screenshot({ path: capture + '/closets-for-a-cause.jpg' })
+    assert.equal(await apply.getAttribute('href'), '/goods/login?returnTo=' + encodeURIComponent(returnTo))
+    if (capture) await page.screenshot({ path: capture + '/concierge.jpg' })
     await apply.click()
-    assert.equal(new URL(page.url()).searchParams.get('returnTo'), batch.goodsIntroduction)
+    assert.equal(new URL(page.url()).searchParams.get('returnTo'), returnTo)
     await page.getByRole('link', { name: 'BSTY Goods home', exact: true }).click()
+    if (updated) {
+      await navigate(page, base + '/goods/closets-for-a-cause')
+      await page.getByRole('heading', { name, exact: true }).waitFor()
+      await page.getByRole('heading', { name: 'Closets for a Cause', exact: true }).waitFor()
+      await page.getByText(/planned concierge fee is 9%/).waitFor()
+      await page.getByRole('link', { name: 'BSTY Goods home', exact: true }).click()
+      console.log('Verified Purple Ribbon Concierge, application link and old URL')
+    }
   }
   await page.locator('.product-title').first().click()
   const description = page.locator('.item-detail-block .preserve-lines')
@@ -227,6 +257,7 @@ try {
   const media = [
     ...posts.flatMap((post) => [post.asset, post.poster]),
     ...artwork.map((art) => art.asset),
+    ...[batch.cityWallpaper?.asset].filter(Boolean),
   ]
   const hash = (bytes) => createHash('sha256').update(bytes).digest('hex')
   for (const asset of media) {

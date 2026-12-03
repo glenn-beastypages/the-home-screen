@@ -28,42 +28,48 @@ const goalLabel = {
   fundraiser: "Fundraising collection",
 };
 
+export const CONCIERGE_PATH = "/purple-ribbon-concierge";
+
 function ConciergeIntroduction() {
   return (
     <>
-      <h2>Donate a collection</h2>
+      <h2>Closets for a Cause</h2>
       <p>
-        Give fans a chance to own something from your collection and raise money
-        for a charity you choose.
+        Purple Ribbon Concierge is Biggie’s fundraising service. Through
+        Closets for a Cause, creators can donate clothing and accessories for
+        a collection auction on BSTY Goods.
       </p>
       <ul>
         <li>
           <Boxes size={21} />
           <span>
-            <strong>Choose what to give</strong>Our concierge helps creators and
-            public figures sort and box clothing and accessories.
+            <strong>Build a collection in your name</strong>Choose what to
+            donate. We sort, photograph, and list each piece under your
+            collection name.
           </span>
         </li>
         <li>
           <ClipboardList size={21} />
           <span>
-            <strong>Build your collection page</strong>We catalog and photograph
-            each piece, then work with you to promote your collection on BSTY
-            Goods.
+            <strong>Preview the collection in person</strong>A meet-and-greet
+            can open a one- to two-week display at a partner boutique. Fans can
+            see the pieces before the auction closes.
           </span>
         </li>
         <li>
           <HandHeart size={21} />
           <span>
-            <strong>How the auction is planned</strong>Each collection would run
-            for one week. Fans could place one private bid per item, on as many
-            items as they like. The highest bid for each item would win.
+            <strong>Scan the tag and bid online</strong>Each garment’s QR tag
+            will open its own BSTY Goods listing. Fans at the boutique and online
+            will bid on the same page for each piece. The concierge wraps
+            winning items with purple ribbon and handles fulfillment.
           </span>
         </li>
       </ul>
       <p>
-        Collection proposals are open. The team will confirm the beneficiary,
-        dates, and handling with you before accepting items.
+        Collection proposals are open. Bidding begins when a collection
+        launches. The planned concierge fee is 9% of sales. We’ll confirm
+        the beneficiary, dates, and terms before accepting items.
       </p>
     </>
   );
@@ -138,7 +144,7 @@ export function ManagedResale({
   return (
     <>
       <PageTitle
-        title={fundraiser ? "Closets for a Cause" : "Managed resale"}
+        title={fundraiser ? "Purple Ribbon Concierge" : "Managed resale"}
         back="/"
       />
       <div className="resale-layout">
@@ -196,11 +202,7 @@ export function ManagedResale({
               </p>
               <Link
                 className="button"
-                to={
-                  fundraiser
-                    ? "/login?returnTo=%2Fclosets-for-a-cause"
-                    : "/login?returnTo=%2Fmanaged-resale"
-                }
+                to={`/login?returnTo=${encodeURIComponent(fundraiser ? CONCIERGE_PATH : "/managed-resale")}`}
               >
                 Sign in to apply <ArrowRight size={17} />
               </Link>

@@ -9906,6 +9906,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     cuisine: 'AI video creator',
     tagline: 'AI videos, and how to make them.',
     color: '#14101A',
+    icon: "kory-chester-v137",
     prep: 0,
     category: 'AI',
     clip: {
@@ -9926,6 +9927,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     cuisine: 'AI video creator',
     tagline: 'AI-made comedy clips.',
     color: '#0C1220',
+    icon: "kyvora-ai-v137",
     prep: 0,
     category: 'AI',
     clip: {
@@ -9944,6 +9946,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     cuisine: 'AI video creator',
     tagline: 'AI video edits.',
     color: '#121418',
+    icon: "stgdesignz-v137",
     prep: 0,
     category: 'AI',
     clip: {
@@ -15188,7 +15191,7 @@ export const LOCAL_SEED: LocalSeed[] = [
       "address": "2905 N Main St, Walnut Creek, CA 94597",
       "phone": "(925) 949-8334",
       "email": "connect@manakishoven.com",
-      "hours": "Sun–Thu 8am–9pm; Fri–Sat 8am–9:30pm",
+      "hours": "Daily 8am–9pm",
       "dietary": [
           "Halal"
       ],
@@ -15199,15 +15202,14 @@ export const LOCAL_SEED: LocalSeed[] = [
               "links": [
                   {
                       "label": "Current menu at Manakish",
-                      "href": "https://manakishoven.com/menu"
+                      "href": "https://manakishoven.com/menu/walnut-creek"
                   }
               ]
           },
           {
-              "head": "Other location",
-              "body": [
-                  "The business also lists a San Jose restaurant at 670 Stockton Ave. This page is for the Walnut Creek location."
-              ]
+              "head": "San Jose location",
+              "body": ["670 Stockton Ave, San Jose"],
+              "links": [{"label": "Open the San Jose listing", "href": "/?b=b_manakishovensanjose"}]
           }
       ],
       "clip": {
@@ -99318,7 +99320,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     "cuisine": "AI music videos and visual production",
     "tagline": "An independent studio making AI music videos, visualizers and commercials.",
     "color": "#1B130C",
-    "icon": "mintlab-visuals-v135",
+    icon: "mintlab-visuals-v137",
     "prep": 0,
     "category": "AI visuals",
     "items": [],
@@ -99593,5 +99595,368 @@ export const LOCAL_SEED: LocalSeed[] = [
         ]
       }
     ]
+  },
+  // Batch 137.
+  {
+    "slug": "manakish-oven-san-jose",
+    "name": "Manakish Oven & Grill — San Jose",
+    "label": "Manakish Oven & Grill — San Jose",
+    "cuisine": "Halal Mediterranean and Levantine flatbreads",
+    "tagline": "Manakish, shawarma, kebabs and Mediterranean dishes at the Stockton Avenue location.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Mediterranean",
+    "items": [],
+    "site": "https://manakishoven.com/",
+    "icon": "manakish-oven",
+    "address": "670 Stockton Ave, San Jose, CA 95126",
+    "phone": "(408) 409-2445",
+    "email": "connect@manakishoven.com",
+    "instagram": "manakishoven",
+    "hours": "Daily 9am–9pm",
+    "dietary": [
+      "Halal"
+    ],
+    "contactOnly": "See the San Jose menu for current prices and pickup or delivery.",
+    "siteCta": "Open San Jose menu",
+    "orderUrl": "https://manakishoven.com/menu/san-jose",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "body": [],
+        "links": [
+          {
+            "label": "San Jose menu and orders",
+            "href": "https://manakishoven.com/menu/san-jose"
+          }
+        ]
+      },
+      {
+        "head": "Walnut Creek location",
+        "body": [
+          "2905 N Main St, Walnut Creek"
+        ],
+        "links": [
+          {
+            "label": "Open the Walnut Creek listing",
+            "href": "/?b=b_manakishoven"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "home-eat",
+    "name": "Home Eat",
+    "label": "Home Eat",
+    "cuisine": "Chinese restaurant",
+    "tagline": "Wok-fired Sichuan, Hunan and Taiwanese dishes at seven Bay Area locations.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Chinese",
+    "items": [],
+    "site": "https://www.homeeat.com/",
+    "icon": "home-eat-v137",
+    "instagram": "homeeatus",
+    "email": "contact@homeeat.com",
+    "phone": "(408) 982-3988",
+    "contactOnly": "Choose your location for hours and ordering.",
+    "panels": [
+      {
+        "head": "Sunnyvale",
+        "body": [
+          "101 S Murphy Ave, Sunnyvale, CA 94086"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Sunnyvale",
+            "href": "https://www.homeeat.com/sunnyvale"
+          },
+          {
+            "label": "Call Sunnyvale",
+            "href": "tel:4087398866"
+          }
+        ]
+      },
+      {
+        "head": "Cupertino",
+        "body": [
+          "20588 Stevens Creek Blvd, Cupertino, CA 95014"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Cupertino",
+            "href": "https://www.homeeat.com/cupertino"
+          },
+          {
+            "label": "Call Cupertino",
+            "href": "tel:4089823988"
+          }
+        ]
+      },
+      {
+        "head": "Fremont",
+        "body": [
+          "46573 Mission Blvd, Fremont, CA 94539"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Fremont",
+            "href": "https://www.homeeat.com/fremont"
+          },
+          {
+            "label": "Call Fremont",
+            "href": "tel:5106518989"
+          }
+        ]
+      },
+      {
+        "head": "San Jose",
+        "body": [
+          "88 S 4th St, Suite 150, San Jose, CA 95112"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · San Jose",
+            "href": "https://www.homeeat.com/san-jose"
+          },
+          {
+            "label": "Call San Jose",
+            "href": "tel:4088998627"
+          }
+        ]
+      },
+      {
+        "head": "Santa Clara",
+        "body": [
+          "638 El Camino Real, Santa Clara, CA 95050"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Santa Clara",
+            "href": "https://www.homeeat.com/santa-clara"
+          },
+          {
+            "label": "Call Santa Clara",
+            "href": "tel:4089840414"
+          }
+        ]
+      },
+      {
+        "head": "Milpitas",
+        "body": [
+          "605 Great Mall Dr, Milpitas, CA 95035"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Milpitas",
+            "href": "https://www.homeeat.com/milpitas"
+          },
+          {
+            "label": "Call Milpitas",
+            "href": "tel:6693262879"
+          }
+        ]
+      },
+      {
+        "head": "Union City",
+        "body": [
+          "33348 Alvarado-Niles Rd, Union City, CA 94587"
+        ],
+        "links": [
+          {
+            "label": "Hours and orders · Union City",
+            "href": "https://www.homeeat.com/unioncity"
+          },
+          {
+            "label": "Call Union City",
+            "href": "tel:5109529062"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "la-parrilla-loca-oakland",
+    "name": "La Parrilla Loca",
+    "label": "La Parrilla Loca",
+    "cuisine": "Tijuana-style Mexican tacos",
+    "tagline": "Tacos al carbón, burritos and handmade tortillas on San Leandro Street.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Mexican",
+    "items": [],
+    "site": "https://linktr.ee/Laparrillaloca510",
+    "icon": "la-parrilla-loca-oakland-v137",
+    "address": "9829 San Leandro St, Oakland, CA 94603",
+    "phone": "(510) 410-8270",
+    "email": "laparrillaloca510@gmail.com",
+    "instagram": "la_parrilla_loca_",
+    "contactOnly": "See La Parrilla Loca’s profiles for current hours and specials."
+  },
+  {
+    "slug": "allie-mcintosh",
+    "name": "Allie McIntosh",
+    "label": "Allie McIntosh",
+    "cuisine": "Singer-songwriter and musician",
+    "tagline": "Alternative and R&B vocals, cover performances and original music.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Artists",
+    "items": [],
+    "site": "https://www.youtube.com/@missalliemcintosh",
+    "icon": "allie-mcintosh-v137",
+    "instagram": "missalliemcintosh",
+    "email": "missalliemcintosh@gmail.com",
+    "siteCta": "Watch Allie on YouTube",
+    "contactOnly": "Find Allie’s releases and vocal performances on her official channels.",
+    "clip": {
+      "src": "/clips/review-Df-5JZcvhgX.mp4",
+      "poster": "/clips/review-Df-5JZcvhgX-poster.webp",
+      "href": "https://www.instagram.com/reel/Df-5JZcvhgX/",
+      "credit": "Performed and posted by @missalliemcintosh. Cover of “All I Want for Christmas Is You.”",
+      "platform": "Instagram"
+    },
+    "clips": [
+      {
+        "src": "/clips/review-DeSo5JCv0EN.mp4",
+        "poster": "/clips/review-DeSo5JCv0EN-poster.webp",
+        "href": "https://www.instagram.com/reel/DeSo5JCv0EN/",
+        "credit": "Performed and posted by @missalliemcintosh. Cover of “Where Have You Been.”",
+        "platform": "Instagram"
+      }
+    ]
+  },
+  {
+    "slug": "chef-green-510",
+    "name": "Chef Green",
+    "label": "Chef Green",
+    "cuisine": "Oakland chef and pop-up cook",
+    "tagline": "Chef Green’s Oakland cookout serves fried fish, quesabirria and tacos.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Chefs",
+    "items": [],
+    "site": "https://www.instagram.com/chefgreen510/",
+    "icon": "chef-green-510-v137",
+    "instagram": "chefgreen510",
+    "siteCta": "See Chef Green’s updates",
+    "address": "Oakland, CA",
+    "contactOnly": "Check Chef Green’s profile for the current pop-up location and hours.",
+    "clip": {
+      "src": "/clips/review-Dgd4-XZz_NM.mp4",
+      "poster": "/clips/review-Dgd4-XZz_NM-poster.webp",
+      "href": "https://www.instagram.com/reel/Dgd4-XZz_NM/",
+      "credit": "Posted by @e40, visiting @chefgreen510 in Oakland.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "barbin-ili",
+    "name": "Barbin.ili",
+    "label": "Barbin.ili",
+    "cuisine": "Dancer and choreographer",
+    "tagline": "Dance performances, videos and appearances from Barbin.ili.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Dancers",
+    "items": [],
+    "site": "https://linktr.ee/barbin.ili",
+    "icon": "barbin-ili-v137",
+    "instagram": "barbin.ili",
+    "siteCta": "See Barbin.ili’s official channels",
+    "contactOnly": "Explore the dancer’s official performances and profiles.",
+    "clip": {
+      "src": "/clips/review-De9DDBhvi3d.mp4",
+      "poster": "/clips/review-De9DDBhvi3d-poster.webp",
+      "href": "https://www.instagram.com/reel/De9DDBhvi3d/",
+      "credit": "Performed and posted by @barbin.ili.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "teazentea-brentwood",
+    "name": "TeaZenTea — Brentwood",
+    "label": "TeaZenTea — Brentwood",
+    "cuisine": "Boba, matcha and sweets",
+    "tagline": "Boba, matcha and pandan waffles on Second Street in Brentwood.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Boba",
+    "items": [],
+    "site": "https://www.teazentea.com/",
+    "icon": "teazentea-brentwood-v137",
+    "address": "1135 Second St, Brentwood, CA 94513",
+    "phone": "(925) 626-5747",
+    "instagram": "teazentea",
+    "contactOnly": "Visit TeaZenTea for menu and ordering options."
+  },
+  {
+    "slug": "gusto-mio-focacceria",
+    "name": "Gusto Mio Focacceria",
+    "label": "Gusto Mio Focacceria",
+    "cuisine": "Italian pizza and focaccia",
+    "tagline": "Pizza al taglio, focaccia sandwiches and house-made specialties in downtown Walnut Creek.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Pizza",
+    "items": [],
+    "site": "https://www.gustomiofocacceria.com/",
+    "icon": "gusto-mio-focacceria-v137",
+    "address": "1441 Locust St, Walnut Creek, CA 94596",
+    "instagram": "gustomiofocacceria",
+    "orderUrl": "https://order.toasttab.com/online/gusto-mio-1441-locust-street9",
+    "contactOnly": "See the official menu for current items and prices.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "body": [],
+        "links": [
+          {
+            "label": "View the menu",
+            "href": "https://www.gustomiofocacceria.com/menu"
+          },
+          {
+            "label": "Order pickup",
+            "href": "https://order.toasttab.com/online/gusto-mio-1441-locust-street9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sushi-obsession",
+    "name": "Sushi Obsession",
+    "label": "Sushi Obsession",
+    "cuisine": "Sushi pop-ups and catering",
+    "tagline": "Japanese fusion sushi at pop-ups and private events across the Bay Area and Sacramento.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Pop-up/Catering",
+    "items": [],
+    "site": "https://sushiobsession.com/pop-ups",
+    "icon": "sushi-obsession-v137",
+    "instagram": "sushiobsessionvallejo",
+    "email": "contact@sushiobsession.com",
+    "contactOnly": "Check the pop-up calendar for the next location, or email for a catering inquiry.",
+    "siteCta": "See upcoming pop-ups"
+  },
+  {
+    "slug": "tobang-korean-bbq",
+    "name": "ToBang Korean BBQ",
+    "label": "ToBang Korean BBQ",
+    "cuisine": "Korean barbecue",
+    "tagline": "Korean barbecue and home-style side dishes on Kiely Boulevard.",
+    "color": "#15131a",
+    "prep": 0,
+    "category": "Korean BBQ",
+    "items": [],
+    "site": "https://www.tobangsc.com/",
+    "icon": "tobang-korean-bbq-v137",
+    "address": "1052 Kiely Blvd, Santa Clara, CA 95051",
+    "phone": "(408) 615-7540",
+    "instagram": "tobang_kbbq",
+    "siteCta": "See reservations and waitlist",
+    "contactOnly": "Visit ToBang’s site for reservations and current hours."
   },
 ]
