@@ -18509,7 +18509,7 @@ export const ROSTER_RESEARCH: Record<string, Partial<LocalSeed>> = {
         ["Sweet Roti w/ Egg","",995,"red-chili-sweet-roti-w-egg"],
       ] },
     ],
-    siteNote: "Prices and photos are from their own site.",
+    siteNote: "See the current San Jose menu",
   },
 
   /*

@@ -100278,4 +100278,143 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  // Batch 143.
+  {
+    "slug": "siam-station-cupertino",
+    "name": "Siam Station — Cupertino",
+    "label": "Siam Cupertino",
+    "cuisine": "Thai street food",
+    "tagline": "Thai noodles, curries and fried rice in Cupertino.",
+    "color": "#a67828",
+    "prep": 0,
+    "category": "Thai",
+    "icon": "siam-station-v143",
+    "items": [],
+    "address": "20956 Homestead Rd A2, Cupertino, CA 95014",
+    "phone": "(408) 495-9959",
+    "instagram": "siamstation.norcal",
+    "site": "https://www.siam-station.com/cupertino",
+    "siteNote": "See Cupertino hours and details",
+    "orderUrl": "https://order.toasttab.com/online/siamstation",
+    "panels": [
+      {
+        "head": "Menu and pickup",
+        "links": [
+          {
+            "label": "View the street food menu",
+            "href": "https://www.siam-station.com/menu"
+          },
+          {
+            "label": "Order Cupertino pickup",
+            "href": "https://order.toasttab.com/online/siamstation"
+          }
+        ]
+      },
+      {
+        "head": "Other Siam Station locations",
+        "links": [
+          {
+            "label": "Siam Station — Milpitas",
+            "href": "https://beastypages.com/?b=b_siamstationmilpitas"
+          },
+          {
+            "label": "Siam Station — Fremont",
+            "href": "https://beastypages.com/?b=b_siamstationfremont"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "siam-station-milpitas",
+    "name": "Siam Station — Milpitas",
+    "label": "Siam Milpitas",
+    "cuisine": "Thai street food",
+    "tagline": "Thai noodles, curries and fried rice in Milpitas.",
+    "color": "#a67828",
+    "prep": 0,
+    "category": "Thai",
+    "icon": "siam-station-v143",
+    "items": [],
+    "address": "210 Barber Ct, Milpitas, CA 95035",
+    "phone": "(669) 308-7060",
+    "instagram": "siamstation.norcal",
+    "site": "https://www.siam-station.com/milpitas",
+    "siteNote": "See Milpitas hours and details",
+    "orderUrl": "https://www.toasttab.com/local/order/siamstation-milpitas/r-0e19990a-6c10-4af6-9cec-b63dc7058e08?diningOption=takeout",
+    "panels": [
+      {
+        "head": "Menu and pickup",
+        "links": [
+          {
+            "label": "View the street food menu",
+            "href": "https://www.siam-station.com/menu"
+          },
+          {
+            "label": "Order Milpitas pickup",
+            "href": "https://www.toasttab.com/local/order/siamstation-milpitas/r-0e19990a-6c10-4af6-9cec-b63dc7058e08?diningOption=takeout"
+          }
+        ]
+      },
+      {
+        "head": "Other Siam Station locations",
+        "links": [
+          {
+            "label": "Siam Station — Cupertino",
+            "href": "https://beastypages.com/?b=b_siamstationcupertino"
+          },
+          {
+            "label": "Siam Station — Fremont",
+            "href": "https://beastypages.com/?b=b_siamstationfremont"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "siam-station-fremont",
+    "name": "Siam Station — Fremont",
+    "label": "Siam Fremont",
+    "cuisine": "Thai street food",
+    "tagline": "Thai noodles, curries and fried rice in Fremont.",
+    "color": "#a67828",
+    "prep": 0,
+    "category": "Thai",
+    "icon": "siam-station-v143",
+    "items": [],
+    "address": "34137 Fremont Blvd, Fremont, CA 94555",
+    "phone": "(510) 894-0052",
+    "instagram": "siamstation.norcal",
+    "site": "https://www.siam-station.com/fremont",
+    "siteNote": "See Fremont hours and details",
+    "orderUrl": "https://order.toasttab.com/online/siam-station-fremont",
+    "panels": [
+      {
+        "head": "Menu and pickup",
+        "links": [
+          {
+            "label": "View the street food menu",
+            "href": "https://www.siam-station.com/menu"
+          },
+          {
+            "label": "Order Fremont pickup",
+            "href": "https://order.toasttab.com/online/siam-station-fremont"
+          }
+        ]
+      },
+      {
+        "head": "Other Siam Station locations",
+        "links": [
+          {
+            "label": "Siam Station — Cupertino",
+            "href": "https://beastypages.com/?b=b_siamstationcupertino"
+          },
+          {
+            "label": "Siam Station — Milpitas",
+            "href": "https://beastypages.com/?b=b_siamstationmilpitas"
+          }
+        ]
+      }
+    ]
+  },
 ]

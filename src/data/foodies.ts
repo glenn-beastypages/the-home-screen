@@ -2210,6 +2210,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   // Batch 142.
   { handle: 'workingatacafe', name: 'Christine · Working at a Cafe', label: 'Working at a Cafe', instagram: 'workingatacafe', icon: 'foodie-workingatacafe-v142' },
   { handle: 'the.ate8', name: 'Jan · The Ate8', label: 'The Ate8', instagram: 'the.ate8', icon: 'foodie-the-ate8-v142' },
+  // Batch 143.
+  { handle: 'connieeatscali', name: 'Connie Eats Cali', label: 'Connie Eats Cali', instagram: 'connieeatscali', icon: 'foodie-connie-eats-cali-v143' },
+  { handle: 'foodnboba', name: 'Lynne · Food n Boba', label: 'Food n Boba', instagram: 'foodnboba', icon: 'foodie-foodnboba-v143' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3380,6 +3383,25 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'foodieberrie', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('Dc9FOfZxcXa'), credit: 'Review by @foodieberrie at Matcha Mori in Mountain View.', clip: true },
   { by: 'the.ate8', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgebmjvhrNT'), credit: 'Review by @the.ate8 at Matcha Mori in Mountain View.', clip: true },
   { by: 'smhitzrhea', place: 'Alma Dessert', city: 'Sunnyvale', brand: 'b_almadessert', reel: reel('DgRZOpku9mr'), credit: 'Review by @smhitzrhea at Alma Dessert in Sunnyvale.', clip: true },
+  // Batch 143.
+  { by: 'thesnacksensei', place: 'Pho Daily', city: 'San Jose', brand: 'b_phodaily', reel: reel('Dgikz_rTsgn'), credit: 'Beef rib pho review by @thesnacksensei at Pho Daily in San Jose.', clip: true },
+  { by: 'chaudownfood', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DghBK91R8-6'), credit: 'San Jose storefront and dishes, posted by @chaudownfood.', clip: true },
+  { by: 'sfbayfood', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DdSzbfeirHI'), credit: 'Family-style meal at the San Jose location, reviewed by @sfbayfood.', clip: true },
+  { by: 'dodo__eats', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DamNWrWPCPE'), credit: 'Tamarind fish and Thai favorites in San Jose, reviewed by @dodo__eats.', clip: true },
+  { by: 'hallojessa', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DUcC47rj7At'), credit: 'Crab fried rice, satay and wings in San Jose, reviewed by @hallojessa.', clip: true },
+  { by: 'travelwtiff', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DT4Ny46Ae0O'), credit: 'Vietnamese short ribs and garlic noodles in San Jose, reviewed by @travelwtiff.', clip: true },
+  { by: 'acoupleofcooks', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DRvB44vE8yC'), credit: 'Tamarind fried fish and wings in San Jose, reviewed by @acoupleofcooks.', clip: true },
+  { by: 'kelmeleats', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DQ776MLkbXm'), credit: 'Pad Kee Mao, curry and crispy garlic shrimp in San Jose, reviewed by @kelmeleats.', clip: true },
+  { by: 'foodie.envy', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DQXUGIGksGY'), credit: 'Larb wings and tamarind fish at the Berryessa location, reviewed by @foodie.envy.', clip: true },
+  { by: 'connieeatscali', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DQF7unWj1kd'), credit: 'Tamarind fish and Red Chili wings in San Jose, reviewed by @connieeatscali.', clip: true },
+  { by: 'wafflebam', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DQDEr4pklRG'), credit: 'Roti and the short-rib combo from San Jose, reviewed by @wafflebam.', clip: true },
+  { by: 'kimoni.eatss', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DP6xr-5jjXf'), credit: 'Tamarind fish fillet and wings in San Jose, reviewed by @kimoni.eatss.', clip: true },
+  { by: 'martiwantsmore', place: 'Red Chili', city: 'San Jose', brand: 'b_redchili', reel: reel('DPc3m2rkfA3'), credit: 'Larb wings and tamarind fish in San Jose, reviewed by @martiwantsmore.', clip: true },
+  { by: 'munchingwmunches', place: 'Simplycake Bakery', city: 'San Mateo', brand: 'b_simplycakebakery', reel: reel('DgibT4nzeZU'), credit: 'Pastries at Simplycake Bakery in San Mateo, reviewed by @munchingwmunches.', clip: true },
+  { by: 'foodnboba', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgYtL0bCv7R'), credit: 'Matcha and mousse cakes at Matcha Mori, reviewed by @foodnboba during an invited visit.', clip: true },
+  { by: 'karaxhuynh', place: 'Siam Station — Fremont', city: 'Fremont', brand: 'b_siamstationfremont', reel: reel('Dgg6C1yhiyU'), credit: 'Fremont opening visit by @karaxhuynh. Check Siam Station for current offers.', clip: true },
+  { by: 'gillynova', place: 'Siam Station — Milpitas', city: 'Milpitas', brand: 'b_siamstationmilpitas', reel: reel('DggA_-bpMZ_'), credit: 'Siam Station in Milpitas, reviewed by @gillynova.', clip: true },
+  { by: 'thesnobbiefoodie', place: 'Siam Station — Fremont', city: 'Fremont', brand: 'b_siamstationfremont', reel: reel('Dgd3kUYJe_o'), credit: 'Fremont opening visit by @thesnobbiefoodie. Check Siam Station for current offers.', clip: true },
 ]
 
 /*

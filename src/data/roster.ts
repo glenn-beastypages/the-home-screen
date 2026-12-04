@@ -1062,9 +1062,20 @@ export const ROSTER_SEED: LocalSeed[] = [
     site: 'https://willybillysmokedmeat.com/',
   }),
   seed('red-chili', 'Red Chili', 'Red Chili', 'Restaurant', '#A31E1E', {
-    icon: 'red-chili',
+    icon: 'red-chili-san-jose-v143',
     logoTemplate: 'monogram', logoInitials: 'RC', logoFace: 'slab',
-    site: 'https://redchilirestaurants.com/',
+    site: 'https://redchilirestaurants.com/san-jose-ca/',
+    orderUrl: 'https://red-chili-restaurants.square.site/?fulfillment=PICKUP&location_id=LSFHFMDC71W3D',
+    email: 'redchiliberryessa@gmail.com',
+    tagline: 'Thai and Vietnamese comfort food in San Jose’s Berryessa neighborhood.',
+    panels: [{
+      head: 'San Jose pickup and catering',
+      body: ['The Hayward dining room is temporarily closed for repairs.'],
+      links: [
+        { label: 'Order San Jose pickup', href: 'https://red-chili-restaurants.square.site/?fulfillment=PICKUP&location_id=LSFHFMDC71W3D' },
+        { label: 'View catering options', href: 'https://redchilirestaurants.com/catering/' },
+      ],
+    }],
   }),
   seed('banh-mi-oven', 'Banh Mi Oven', 'Banh Mi Oven', 'Vietnamese sandwiches', '#286B3A', {
     logoTemplate: 'monogram', logoInitials: 'BO', logoFace: 'condensed',

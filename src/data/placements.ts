@@ -3043,4 +3043,14 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-pets2-3': 'b_paradisepetresortssantarosa',
   'beasty-foodies2-423': 'b_foodieworkingatacafe',
   'beasty-foodies2-424': 'b_foodietheate8',
+  // Batch 143.
+  'san-jose-goods2-40': 'b_redchili',
+  'beasty-foodies2-425': 'b_foodieconnieeatscali',
+  'beasty-foodies2-426': 'b_foodiefoodnboba',
+  'cupertino-goods2-3': 'b_siamstationcupertino',
+  'milpitas-goods2-10': 'b_siamstationmilpitas',
+  'fremont-goods2-11': 'b_siamstationfremont',
+  'beasty-thai2-2': 'b_siamstationcupertino',
+  'beasty-thai2-3': 'b_siamstationmilpitas',
+  'beasty-thai2-4': 'b_siamstationfremont',
 }

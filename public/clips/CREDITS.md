@@ -1593,3 +1593,26 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DgebmjvhrNT.mp4` | [Original](https://www.instagram.com/reel/DgebmjvhrNT/) | Review by @the.ate8 at Matcha Mori in Mountain View. 1s-16s |
 | `review-DgRZOpku9mr.mp4` | [Original](https://www.instagram.com/reel/DgRZOpku9mr/) | Review by @smhitzrhea at Alma Dessert in Sunnyvale. 5s-20s |
 | `review-DGWYqEPgmta.mp4` | [Original](https://www.instagram.com/p/DGWYqEPgmta/) | Posted by @paradise.pet.resorts. Daycare and pool play at the Rohnert Park resort. 3s-18s |
+
+### Batch 143
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-Dgikz_rTsgn.mp4` | [Original](https://www.instagram.com/reel/Dgikz_rTsgn/) | Beef rib pho review by @thesnacksensei at Pho Daily in San Jose. 18s-33s |
+| `review-DghBK91R8-6.mp4` | [Original](https://www.instagram.com/reel/DghBK91R8-6/) | San Jose storefront and dishes, posted by @chaudownfood. 0s-7s |
+| `review-DdSzbfeirHI.mp4` | [Original](https://www.instagram.com/reel/DdSzbfeirHI/) | Family-style meal at the San Jose location, reviewed by @sfbayfood. 3s-18s |
+| `review-DamNWrWPCPE.mp4` | [Original](https://www.instagram.com/reel/DamNWrWPCPE/) | Tamarind fish and Thai favorites in San Jose, reviewed by @dodo__eats. 0s-9s |
+| `review-DUcC47rj7At.mp4` | [Original](https://www.instagram.com/reel/DUcC47rj7At/) | Crab fried rice, satay and wings in San Jose, reviewed by @hallojessa. 4s-19s |
+| `review-DT4Ny46Ae0O.mp4` | [Original](https://www.instagram.com/reel/DT4Ny46Ae0O/) | Vietnamese short ribs and garlic noodles in San Jose, reviewed by @travelwtiff. 3s-18s |
+| `review-DRvB44vE8yC.mp4` | [Original](https://www.instagram.com/reel/DRvB44vE8yC/) | Tamarind fried fish and wings in San Jose, reviewed by @acoupleofcooks. 4s-19s |
+| `review-DQ776MLkbXm.mp4` | [Original](https://www.instagram.com/reel/DQ776MLkbXm/) | Pad Kee Mao, curry and crispy garlic shrimp in San Jose, reviewed by @kelmeleats. 6s-21s |
+| `review-DQXUGIGksGY.mp4` | [Original](https://www.instagram.com/reel/DQXUGIGksGY/) | Larb wings and tamarind fish at the Berryessa location, reviewed by @foodie.envy. 30s-45s |
+| `review-DQF7unWj1kd.mp4` | [Original](https://www.instagram.com/reel/DQF7unWj1kd/) | Tamarind fish and Red Chili wings in San Jose, reviewed by @connieeatscali. 6s-21s |
+| `review-DQDEr4pklRG.mp4` | [Original](https://www.instagram.com/reel/DQDEr4pklRG/) | Roti and the short-rib combo from San Jose, reviewed by @wafflebam. 4s-19s |
+| `review-DP6xr-5jjXf.mp4` | [Original](https://www.instagram.com/reel/DP6xr-5jjXf/) | Tamarind fish fillet and wings in San Jose, reviewed by @kimoni.eatss. 0s-15s |
+| `review-DPc3m2rkfA3.mp4` | [Original](https://www.instagram.com/reel/DPc3m2rkfA3/) | Larb wings and tamarind fish in San Jose, reviewed by @martiwantsmore. 0s-15s |
+| `review-DgibT4nzeZU.mp4` | [Original](https://www.instagram.com/reel/DgibT4nzeZU/) | Pastries at Simplycake Bakery in San Mateo, reviewed by @munchingwmunches. 6s-21s |
+| `review-DgYtL0bCv7R.mp4` | [Original](https://www.instagram.com/reel/DgYtL0bCv7R/) | Matcha and mousse cakes at Matcha Mori, reviewed by @foodnboba during an invited visit. 0s-15s |
+| `review-Dgg6C1yhiyU.mp4` | [Original](https://www.instagram.com/reel/Dgg6C1yhiyU/) | Fremont opening visit by @karaxhuynh. Check Siam Station for current offers. 0s-15s |
+| `review-DggA_-bpMZ_.mp4` | [Original](https://www.instagram.com/reel/DggA_-bpMZ_/) | Siam Station in Milpitas, reviewed by @gillynova. 2s-17s |
+| `review-Dgd3kUYJe_o.mp4` | [Original](https://www.instagram.com/reel/Dgd3kUYJe_o/) | Fremont opening visit by @thesnobbiefoodie. Check Siam Station for current offers. 0s-11s |
