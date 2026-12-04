@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-04T22:13:24.404Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-D6UE4Ohd.js": "e04e52f6c87de1375979a61615b75789430ed2d21dd3831fe78055db8bf3c2b2",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "65ba1686a9a71b6a26121e9e7c48f3e3d6cb67cd",
+  "renderDeploy": "dep-dc9jf1vb9u1s739nj4jg",
+  "lastGlennRow": 255603,
+  "verifiedAt": "2026-12-04T22:15:28.650775+00:00",
+  "Chrome": {
+    "clipsPlayed": 18,
+    "restaurantAndCreatorRoundTrips": 18,
+    "panelLinksVerified": 14,
+    "categoryTilesOpened": 4,
+    "cityTilesOpened": 4,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 6
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 18,
+    "restaurantAndCreatorRoundTrips": 18,
+    "panelLinksVerified": 14,
+    "categoryTilesOpened": 4,
+    "cityTilesOpened": 4,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 6
+  },
+  "externalDestinations": [
+    {
+      "url": "https://redchilirestaurants.com/san-jose-ca/",
+      "final": "https://redchilirestaurants.com/san-jose-ca/",
+      "status": 403,
+      "title": "Checking your browser before accessing. Just a moment..."
+    },
+    {
+      "url": "https://red-chili-restaurants.square.site/?fulfillment=PICKUP&location_id=LSFHFMDC71W3D",
+      "final": "https://red-chili-restaurants.square.site/?fulfillment=PICKUP&location_id=LSFHFMDC71W3D",
+      "status": 200,
+      "title": "Red Chili"
+    },
+    {
+      "url": "https://redchilirestaurants.com/catering/",
+      "final": "https://redchilirestaurants.com/catering/",
+      "status": 403,
+      "title": "Checking your browser before accessing. Just a moment..."
+    },
+    {
+      "url": "https://www.siam-station.com/cupertino",
+      "final": "https://www.siam-station.com/cupertino",
+      "status": 200,
+      "title": "Siam Station Thai Restaurant – Cupertino | Best Thai Food (No Reservations)"
+    },
+    {
+      "url": "https://order.toasttab.com/online/siamstation",
+      "final": "https://order.toasttab.com/online/siamstation",
+      "status": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.siam-station.com/milpitas",
+      "final": "https://www.siam-station.com/milpitas",
+      "status": 200,
+      "title": "Siam Station Thai Restaurant – Cupertino | Best Thai Food (No Reservations)"
+    },
+    {
+      "url": "https://www.toasttab.com/local/order/siamstation-milpitas/r-0e19990a-6c10-4af6-9cec-b63dc7058e08?diningOption=takeout",
+      "final": "https://www.toasttab.com/local/order/siamstation-milpitas/r-0e19990a-6c10-4af6-9cec-b63dc7058e08?diningOption=takeout",
+      "status": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.siam-station.com/fremont",
+      "final": "https://www.siam-station.com/fremont",
+      "status": 200,
+      "title": "Siam Station Thai Restaurant – Cupertino | Best Thai Food (No Reservations)"
+    },
+    {
+      "url": "https://order.toasttab.com/online/siam-station-fremont",
+      "final": "https://order.toasttab.com/online/siam-station-fremont",
+      "status": 403,
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.siam-station.com/menu",
+      "final": "https://www.siam-station.com/menu",
+      "status": 200,
+      "title": "Siam Station Thai Restaurant – Cupertino | Best Thai Food (No Reservations)"
+    }
+  ],
+  "existingDirectorySeatsPreserved": 2604,
+  "addedDirectorySeats": 9,
+  "mediaAndArtworkHashesMatched": 40
+}

@@ -6,3 +6,11 @@
 - Eighteen credited excerpts cover Red Chili (12), Pho Daily (1), Simplycake Bakery (1), Matcha Mori (1) and Siam Station (3). Each excerpt links to its original post. Lynne’s Matcha Mori review retains its invited-visit disclosure.
 
 [Source and artwork ledger](../research/roster/batch143.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+Desktop Chrome and iPhone WebKit played all 18 excerpts on the live creator and restaurant pages and checked their original-source links. Both browsers opened the city and Thai tiles, all three Siam Station branches and a BSTY Goods listing. The downloaded clip, poster and icon files matched the release.
+
+The three Siam Station branch pages and their shared menu opened successfully. The official Siam Station pages link to the same Toast pickup URLs. Toast and Red Chili’s website showed browser-verification screens in automated Chrome. The Red Chili Square pickup page opened and confirmed the San Jose address.
+
+[Live verification record](../research/roster/b143-live-verification.json)
