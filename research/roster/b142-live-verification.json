@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-12-04T21:07:09.235Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-DeO-g5yb.js": "cac95661cd403c8e141bce61003ddb8faee431ad38af7734c03531cd4072633d",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "745bb4deb391fd394dc10d4458388b5c240f83ad",
+  "renderDeploy": "dep-dc9ifb68bjmc73cqv6eg",
+  "lastGlennRow": 255554,
+  "verifiedAt": "2026-12-04T21:08:48.593665+00:00",
+  "Chrome": {
+    "clipsPlayed": 11,
+    "originalCreditsChecked": 11,
+    "restaurantAndCreatorRoundTrips": 10,
+    "panelLinksVerified": 3,
+    "categoryTilesOpened": 5,
+    "cityTilesOpened": 3,
+    "iconViewsOpened": 6,
+    "foodiesTilePositions": 4,
+    "splitProfilesChecked": true,
+    "goodsListingOpened": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 11,
+    "originalCreditsChecked": 11,
+    "restaurantAndCreatorRoundTrips": 10,
+    "panelLinksVerified": 3,
+    "categoryTilesOpened": 5,
+    "cityTilesOpened": 3,
+    "iconViewsOpened": 6,
+    "foodiesTilePositions": 4,
+    "splitProfilesChecked": true,
+    "goodsListingOpened": true
+  },
+  "mediaAndArtworkHashesMatched": 28,
+  "existingDirectorySeatsPreserved": 2576,
+  "requestedSeatMoves": {
+    "beasty-foodies-7": "b_foodiethetastebud",
+    "beasty-foodies-11": "b_foodiedaeatzwitbri",
+    "beasty-foodies-13": "b_foodiebayareafooddreamz",
+    "beasty-foodies-14": "b_foodiethesnacksensei"
+  },
+  "externalDestinations": {
+    "officialMatchaWebsite": {
+      "status": 200,
+      "url": "https://www.matcha-mori.com/"
+    },
+    "matchaPickup": {
+      "status": 200,
+      "url": "https://pos.chowbus.com/online-ordering/store/matcha-mori/24111"
+    },
+    "paradiseReservations": {
+      "status": 200,
+      "url": "https://paradisepetresorts.com/reservations/"
+    }
+  },
+  "pendingPortraitRows": [
+    255522
+  ]
+}

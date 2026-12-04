@@ -9,3 +9,9 @@
 The Fasho/Newbie portrait in IMG_1988 has no verified matching account or reel.
 
 [Source and artwork ledger](../research/roster/batch142.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+Desktop Chrome and iPhone WebKit played all eleven clips with their credits, checked the four moved Foodies tiles and the distinct Grand-O and Snack Sensei profiles, opened all three city tiles and five category tiles, and loaded a BSTY Goods listing. Both cafe links and the Paradise Pet Resorts reservation page opened in Chrome.
+
+[Live verification record](../research/roster/b142-live-verification.json)
