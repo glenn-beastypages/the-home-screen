@@ -6,3 +6,9 @@
 - **Alyssa Ybarra** joins Foodies as a Newbie with the supplied portrait and her Insomnibar review in San Jose.
 
 [Source and artwork ledger](../research/roster/batch140.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+Desktop Chrome and iPhone WebKit found SIA Collective from Streetwear, verified its shop and Instagram links, and played all seven clips with their credits. All six reviews played on both the creator and branch pages with links in both directions. Both browsers checked the three profile icons and opened a Goods listing.
+
+[Live verification record](../research/roster/b140-live-verification.json)
