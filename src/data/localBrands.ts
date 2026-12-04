@@ -100417,4 +100417,40 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  // Batch 144.
+  {
+    "slug": "muu-ka-ta-6395",
+    "name": "Muu Ka Ta 6395",
+    "label": "Muu Ka Ta 6395",
+    "cuisine": "Thai charcoal barbecue and hot pot",
+    "tagline": "Thai tabletop charcoal grills with broth for vegetables, seafood, and hot pot.",
+    "color": "#8e2926",
+    "icon": "muu-ka-ta-6395-v144",
+    "prep": 0,
+    "category": "Thai",
+    "items": [],
+    "address": "4217 Geary Blvd, San Francisco, CA 94118",
+    "phone": "(415) 429-4956",
+    "hours": "Daily 11am–3pm, 5pm–midnight",
+    "email": "muukata6395@gmail.com",
+    "instagram": "muukata6395",
+    "site": "https://www.muukata6395.com/",
+    "siteNote": "Visit Muu Ka Ta 6395",
+    "orderUrl": "https://order.muukata6395.com/",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "View the official menu",
+            "href": "https://www.muukata6395.com/menu"
+          },
+          {
+            "label": "Order pickup or delivery",
+            "href": "https://order.muukata6395.com/"
+          }
+        ]
+      }
+    ]
+  },
 ]

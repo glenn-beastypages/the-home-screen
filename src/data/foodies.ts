@@ -3402,6 +3402,8 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'karaxhuynh', place: 'Siam Station — Fremont', city: 'Fremont', brand: 'b_siamstationfremont', reel: reel('Dgg6C1yhiyU'), credit: 'Fremont opening visit by @karaxhuynh. Check Siam Station for current offers.', clip: true },
   { by: 'gillynova', place: 'Siam Station — Milpitas', city: 'Milpitas', brand: 'b_siamstationmilpitas', reel: reel('DggA_-bpMZ_'), credit: 'Siam Station in Milpitas, reviewed by @gillynova.', clip: true },
   { by: 'thesnobbiefoodie', place: 'Siam Station — Fremont', city: 'Fremont', brand: 'b_siamstationfremont', reel: reel('Dgd3kUYJe_o'), credit: 'Fremont opening visit by @thesnobbiefoodie. Check Siam Station for current offers.', clip: true },
+  // Batch 144.
+  { by: 'areweeatingyet', place: 'Ruay Mitr Chicken & Rice', city: 'San Francisco', brand: 'b_ruaymitr', reel: reel('Dgdr3O0PN1d'), credit: 'Thai chicken and rice at Ruay Mitr in San Francisco, reviewed by @areweeatingyet.', clip: true },
 ]
 
 /*

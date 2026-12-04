@@ -1,0 +1,88 @@
+{
+  "previousCutoffRow": 255603,
+  "lastGlennRow": 255626,
+  "cutoffRow": 255626,
+  "posts": [
+    {
+      "code": "Dgdr3O0PN1d",
+      "by": "areweeatingyet",
+      "postingAccount": "areweeatingyet",
+      "place": "Ruay Mitr Chicken & Rice",
+      "brand": "b_ruaymitr",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/Dgdr3O0PN1d/",
+      "asset": "/clips/review-Dgdr3O0PN1d.mp4",
+      "poster": "/clips/review-Dgdr3O0PN1d-poster.webp",
+      "messageRow": 255625,
+      "credit": "Thai chicken and rice at Ruay Mitr in San Francisco, reviewed by @areweeatingyet.",
+      "excerpt": "1s-16s of 17s -> 2103KB"
+    }
+  ],
+  "listings": {
+    "b_muukata6395": {
+      "name": "Muu Ka Ta 6395",
+      "city": "San Francisco",
+      "cityPage": "More goods",
+      "address": "4217 Geary Blvd, San Francisco, CA 94118",
+      "phone": "(415) 429-4956",
+      "hours": "Daily 11am–3pm, 5pm–midnight",
+      "site": "https://www.muukata6395.com/"
+    }
+  },
+  "placements": {
+    "san-francisco-goods2-110": "b_muukata6395",
+    "beasty-thai2-5": "b_muukata6395",
+    "beasty-hotpot-16": "b_muukata6395"
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_muukata6395",
+      "asset": "/icons/muu-ka-ta-6395-v144.webp",
+      "attachment": "IMG_2033",
+      "source": "https://www.instagram.com/muukata6395/",
+      "officialAsset": "https://order.muukata6395.com/assets/site/1/logo-4e264433-5569-430d-9332-21ae14a4468b.webp",
+      "disposition": "Matched Glenn’s supplied wordmark to the current Instagram and ordering logos. Preserved the original full artwork and removed the screenshot margins. Checked the full-size icon and 72px tile."
+    }
+  ],
+  "backgroundChecks": {},
+  "menus": {},
+  "linkedPanels": [
+    {
+      "brand": "b_muukata6395",
+      "heading": "Menu and ordering",
+      "href": "https://www.muukata6395.com/menu"
+    },
+    {
+      "brand": "b_muukata6395",
+      "heading": "Menu and ordering",
+      "href": "https://order.muukata6395.com/"
+    }
+  ],
+  "discoveryChecks": [
+    {
+      "group": "Categories",
+      "entry": "BEASTY • More Thai",
+      "page": "More Thai",
+      "id": "b_muukata6395"
+    },
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Hot Pot",
+      "page": "Hot Pot",
+      "id": "b_muukata6395"
+    }
+  ],
+  "ranks": {},
+  "attachmentLedger": {
+    "IMG_2032": "Checked the address, phone, email and hours against the official site.",
+    "IMG_2033": "Used the sharp Muu Ka Ta 6395 wordmark.",
+    "IMG_2034": "Confirmed the official restaurant Instagram account."
+  },
+  "sourceDecisions": [
+    "Added Muu Ka Ta 6395 once and linked it from San Francisco More goods and the More Thai category. Both primary category seats are occupied.",
+    "The separate reel is by Michelle of @areweeatingyet and shows Ruay Mitr, which already has a listing and its own film.",
+    "Used the restaurant’s current official menu and ordering service. The old Wix ordering page is no longer used.",
+    "The existing automatic category rule also seats the tabletop barbecue and hot pot restaurant on Hot Pot."
+  ],
+  "goodsDescriptionSize": "15px"
+}

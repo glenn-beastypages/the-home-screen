@@ -1433,4 +1433,6 @@ export const ADDED_ON: Record<string, string> = {
   b_siamstationcupertino: '2026-12-04',
   b_siamstationmilpitas: '2026-12-04',
   b_siamstationfremont: '2026-12-04',
+  // Batch 144.
+  b_muukata6395: '2026-12-04',
 }

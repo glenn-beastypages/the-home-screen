@@ -1574,4 +1574,6 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'vallejo': 0.3842,
   'walnut-creek': 0.09,
   'west-oakland': -0.1836,
+  // Batch 144.
+  'muu-ka-ta-6395-v144': 0.8025,
 }

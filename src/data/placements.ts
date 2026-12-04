@@ -3053,4 +3053,7 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-thai2-2': 'b_siamstationcupertino',
   'beasty-thai2-3': 'b_siamstationmilpitas',
   'beasty-thai2-4': 'b_siamstationfremont',
+  // Batch 144.
+  'san-francisco-goods2-110': 'b_muukata6395',
+  'beasty-thai2-5': 'b_muukata6395',
 }

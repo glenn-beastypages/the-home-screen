@@ -1616,3 +1616,9 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-Dgg6C1yhiyU.mp4` | [Original](https://www.instagram.com/reel/Dgg6C1yhiyU/) | Fremont opening visit by @karaxhuynh. Check Siam Station for current offers. 0s-15s |
 | `review-DggA_-bpMZ_.mp4` | [Original](https://www.instagram.com/reel/DggA_-bpMZ_/) | Siam Station in Milpitas, reviewed by @gillynova. 2s-17s |
 | `review-Dgd3kUYJe_o.mp4` | [Original](https://www.instagram.com/reel/Dgd3kUYJe_o/) | Fremont opening visit by @thesnobbiefoodie. Check Siam Station for current offers. 0s-11s |
+
+### Batch 144
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-Dgdr3O0PN1d.mp4` | [Original](https://www.instagram.com/reel/Dgdr3O0PN1d/) | Thai chicken and rice at Ruay Mitr in San Francisco, reviewed by @areweeatingyet. 1s-16s |
