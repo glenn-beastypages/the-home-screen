@@ -1577,3 +1577,19 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DZaVPD6vElr.mp4` | [Original](https://www.instagram.com/reel/DZaVPD6vElr/) | Review by @foodandsachi at Rice Junky Katsu in San Jose. The cocktail offer in the original post ended June 30. 12s-27s |
 | `review-DYc53yphH07.mp4` | [Original](https://www.instagram.com/reel/DYc53yphH07/) | Review by @yagun.eats at Rice Junky Katsu in San Jose. 2s-17s |
 | `review-DYU3VQuojxw.mp4` | [Original](https://www.instagram.com/reel/DYU3VQuojxw/) | Review by @xo.pinsta at Rice Junky Katsu in San Jose. The dessert offer in the original post ended May 31. 12s-27s |
+
+### Batch 142
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DgZDXMyhZqi.mp4` | [Original](https://www.instagram.com/reel/DgZDXMyhZqi/) | Review by @aly_eats_cali at Matcha Mori in Mountain View. 3s-18s |
+| `review-Dfz-oRCCc91.mp4` | [Original](https://www.instagram.com/reel/Dfz-oRCCc91/) | Review by @munchingwmunches at Matcha Mori in Mountain View. 6s-21s |
+| `review-Df_BOigPnJ6.mp4` | [Original](https://www.instagram.com/reel/Df_BOigPnJ6/) | Review by @mandy.munchies at Matcha Mori in Mountain View. 2s-17s |
+| `review-Df8UsLDtdjM.mp4` | [Original](https://www.instagram.com/reel/Df8UsLDtdjM/) | Review by @kimoni.eatss at Matcha Mori in Mountain View. 0s-13s |
+| `review-DgV7EXdhpph.mp4` | [Original](https://www.instagram.com/reel/DgV7EXdhpph/) | Review by @workingatacafe at Matcha Mori in Mountain View. 0s-8s |
+| `review-DgNgwF4Py5p.mp4` | [Original](https://www.instagram.com/reel/DgNgwF4Py5p/) | Review by @areweeatingyet at Matcha Mori in Mountain View. 0s-13s |
+| `review-DgQbuUyPnPg.mp4` | [Original](https://www.instagram.com/reel/DgQbuUyPnPg/) | Review by @k.traaaaan at Yume Mori in Berkeley. 43s-58s |
+| `review-Dc9FOfZxcXa.mp4` | [Original](https://www.instagram.com/reel/Dc9FOfZxcXa/) | Review by @foodieberrie at Matcha Mori in Mountain View. 6s-21s |
+| `review-DgebmjvhrNT.mp4` | [Original](https://www.instagram.com/reel/DgebmjvhrNT/) | Review by @the.ate8 at Matcha Mori in Mountain View. 1s-16s |
+| `review-DgRZOpku9mr.mp4` | [Original](https://www.instagram.com/reel/DgRZOpku9mr/) | Review by @smhitzrhea at Alma Dessert in Sunnyvale. 5s-20s |
+| `review-DGWYqEPgmta.mp4` | [Original](https://www.instagram.com/p/DGWYqEPgmta/) | Posted by @paradise.pet.resorts. Daycare and pool play at the Rohnert Park resort. 3s-18s |

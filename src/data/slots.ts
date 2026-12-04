@@ -489,8 +489,8 @@ export const CATEGORY_OVERFLOW: SlotPage[] = [{
   yellow: true,
   categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Sushi', label: 'Available' })),
 }, {
-  kind: 'teas2', parent: 'teas', heading: 'More teas', about: 'More tea, boba and matcha shops', yellow: true,
-  categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Teas/Boba/Matcha', label: 'Available' })),
+  kind: 'teas2', parent: 'teas', heading: 'More boba/teas', about: 'More tea, boba and matcha shops', yellow: true,
+  categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Boba/Teas', label: 'Available' })),
 }, {
   kind: 'bakery2', parent: 'bakery', heading: 'More bakeries', about: 'More bakeries and pastry shops', yellow: true,
   categories: OPEN_SPOTS,

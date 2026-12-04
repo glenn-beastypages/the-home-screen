@@ -1348,7 +1348,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'san-leandro-services-5': 'b_precisionautoservice',
   /* BEASTY • Cooks, from Glenn's "BEASTY • Cooks" reel of 2026-10-03 (localBrands.ts). */
   'beasty-cooks-7': 'b_tuetwaydabae',
-  /* BEASTY • Foodies: Grand-O (@thesnacksensei) is second by number of reviews; the rest seat themselves (foodies.ts). */
   /* "BEASTY • Online", 2026-10-05: Sandiwa Collection (localBrands.ts). */
   'beasty-online-10': 'b_sandiwa',
   /* Batch 43, 2026-10-06 (roster.ts). */
@@ -2267,14 +2266,14 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies-4': 'b_foodieblurgotti',
   'beasty-foodies-5': 'b_foodiesebascastroficial',
   'beasty-foodies-6': 'b_foodiefestusfeasts',
-  'beasty-foodies-7': 'b_grando',
+  'beasty-foodies-7': 'b_foodiethetastebud',
   'beasty-foodies-8': 'b_foodiefoodandsachi',
   'beasty-foodies-9': 'b_foodiegrubwitmike',
   'beasty-foodies-10': 'b_foodiehungry4munchies',
-  'beasty-foodies-11': 'b_foodiebayareafooddreamz',
+  'beasty-foodies-11': 'b_foodiedaeatzwitbri',
   'beasty-foodies-12': 'b_foodieeatwithsie',
-  'beasty-foodies-13': 'b_foodiedaeatzwitbri',
-  'beasty-foodies-14': 'b_foodiethetastebud',
+  'beasty-foodies-13': 'b_foodiebayareafooddreamz',
+  'beasty-foodies-14': 'b_foodiethesnacksensei',
   'beasty-foodies-15': 'b_foodieazteced',
   'beasty-foodies-16': 'b_foodieimadoniseats',
   'beasty-foodies-17': 'b_foodiejacksdiningroom',
@@ -3033,4 +3032,15 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-420': 'b_foodieatozmarketingus',
   'beasty-foodies2-421': 'b_foodiesmhitzrhea',
   'beasty-foodies2-422': 'b_foodienatyeats',
+  // Batch 142.
+  'mountain-view-sweets-16': 'b_matchamorimountainview',
+  'beasty-matcha-0': 'b_matchamorimountainview',
+  'beasty-icecream-11': 'b_matchamorimountainview',
+  'beasty-teas2-1': 'b_matchamorimountainview',
+  'rohnert-park-services-14': 'b_paradisepetresortsrohnertpark',
+  'santa-rosa-services-14': 'b_paradisepetresortssantarosa',
+  'beasty-pets2-2': 'b_paradisepetresortsrohnertpark',
+  'beasty-pets2-3': 'b_paradisepetresortssantarosa',
+  'beasty-foodies2-423': 'b_foodieworkingatacafe',
+  'beasty-foodies2-424': 'b_foodietheate8',
 }

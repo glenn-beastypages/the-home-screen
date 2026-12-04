@@ -18,8 +18,7 @@
 
   The first 24 FOODIE_PAGES reflect Glenn’s November 6 heavy-hitter requests. Other creators
   have pages on the yellow More foodies sheets, requested 30 October.
-  Names are what each account calls itself. Grand-O already has a page on
-  Individuals, so @thesnacksensei's reviews go on it instead of a second one.
+  Names are what each account calls itself.
 */
 
 import type { LocalSeed } from './localBrands'
@@ -104,10 +103,10 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "label": "Festus"
   },
   {
-    "handle": "thesnacksensei",
-    "name": "Grand-O",
-    "label": "Grand-O",
-    "brand": "b_grando"
+    "handle": "thetastebud",
+    "name": "@thetastebud",
+    "label": "thetastebud",
+    "icon": "foodie-thetastebud-v92"
   },
   {
     "handle": "foodandsachi",
@@ -128,10 +127,10 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "icon": "influencer-hungry4munchies-v122"
   },
   {
-    "handle": "bayarea_fooddreamz",
-    "name": "@bayarea_fooddreamz",
-    "label": "bayarea_fooddreamz",
-    "icon": "influencer-bayarea-fooddreamz-v122"
+    "handle": "daeatzwitbri",
+    "icon": "foodie-daeatzwitbri-v85",
+    "name": "@daeatzwitbri",
+    "label": "daeatzwitbri"
   },
   {
     "handle": "eatwithsie",
@@ -140,16 +139,17 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "icon": "influencer-eat-with-sie-v122"
   },
   {
-    "handle": "daeatzwitbri",
-    "icon": "foodie-daeatzwitbri-v85",
-    "name": "@daeatzwitbri",
-    "label": "daeatzwitbri"
+    "handle": "bayarea_fooddreamz",
+    "name": "@bayarea_fooddreamz",
+    "label": "bayarea_fooddreamz",
+    "icon": "influencer-bayarea-fooddreamz-v122"
   },
   {
-    "handle": "thetastebud",
-    "name": "@thetastebud",
-    "label": "thetastebud",
-    "icon": "foodie-thetastebud-v92"
+    "handle": "thesnacksensei",
+    "name": "The Snack Sensei",
+    "label": "Snack Sensei",
+    "instagram": "thesnacksensei",
+    "icon": "foodie-the-snack-sensei-v142"
   },
   {
     "handle": "aztec.ed",
@@ -620,7 +620,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "areweeatingyet",
     "name": "@areweeatingyet",
-    "label": "areweeatingyet"
+    "label": "areweeatingyet",
+    "icon": "foodie-areweeatingyet-v142"
   },
   {
     "handle": "siusvision",
@@ -2206,6 +2207,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   { handle: 'atoz.marketing.us', name: 'A2Z Marketing', label: 'A2Z Marketing', instagram: 'atoz.marketing.us', icon: 'foodie-a2z-marketing-v141' },
   { handle: 'smhitzrhea', name: 'Rhea Hines', label: 'Rhea Hines', instagram: 'smhitzrhea', icon: 'foodie-rhea-hines-v141' },
   { handle: 'nat_yeats', name: 'Natalie · Nat Yeats', label: 'Nat Yeats', instagram: 'nat_yeats', icon: 'foodie-nat-yeats-v141' },
+  // Batch 142.
+  { handle: 'workingatacafe', name: 'Christine · Working at a Cafe', label: 'Working at a Cafe', instagram: 'workingatacafe', icon: 'foodie-workingatacafe-v142' },
+  { handle: 'the.ate8', name: 'Jan · The Ate8', label: 'The Ate8', instagram: 'the.ate8', icon: 'foodie-the-ate8-v142' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3365,6 +3369,17 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'foodandsachi', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DZaVPD6vElr'), credit: 'Review by @foodandsachi at Rice Junky Katsu in San Jose. The cocktail offer in the original post ended June 30.', clip: true },
   { by: 'yagun.eats', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DYc53yphH07'), credit: 'Review by @yagun.eats at Rice Junky Katsu in San Jose.', clip: true },
   { by: 'xo.pinsta', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DYU3VQuojxw'), credit: 'Review by @xo.pinsta at Rice Junky Katsu in San Jose. The dessert offer in the original post ended May 31.', clip: true },
+  // Batch 142.
+  { by: 'aly_eats_cali', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgZDXMyhZqi'), credit: 'Review by @aly_eats_cali at Matcha Mori in Mountain View.', clip: true },
+  { by: 'munchingwmunches', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('Dfz-oRCCc91'), credit: 'Review by @munchingwmunches at Matcha Mori in Mountain View.', clip: true },
+  { by: 'mandy.munchies', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('Df_BOigPnJ6'), credit: 'Review by @mandy.munchies at Matcha Mori in Mountain View.', clip: true },
+  { by: 'kimoni.eatss', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('Df8UsLDtdjM'), credit: 'Review by @kimoni.eatss at Matcha Mori in Mountain View.', clip: true },
+  { by: 'workingatacafe', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgV7EXdhpph'), credit: 'Review by @workingatacafe at Matcha Mori in Mountain View.', clip: true },
+  { by: 'areweeatingyet', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgNgwF4Py5p'), credit: 'Review by @areweeatingyet at Matcha Mori in Mountain View.', clip: true },
+  { by: 'k.traaaaan', place: 'Yume Mori', city: 'Berkeley', brand: 'b_yumemori', reel: reel('DgQbuUyPnPg'), credit: 'Review by @k.traaaaan at Yume Mori in Berkeley.', clip: true },
+  { by: 'foodieberrie', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('Dc9FOfZxcXa'), credit: 'Review by @foodieberrie at Matcha Mori in Mountain View.', clip: true },
+  { by: 'the.ate8', place: 'Matcha Mori', city: 'Mountain View', brand: 'b_matchamorimountainview', reel: reel('DgebmjvhrNT'), credit: 'Review by @the.ate8 at Matcha Mori in Mountain View.', clip: true },
+  { by: 'smhitzrhea', place: 'Alma Dessert', city: 'Sunnyvale', brand: 'b_almadessert', reel: reel('DgRZOpku9mr'), credit: 'Review by @smhitzrhea at Alma Dessert in Sunnyvale.', clip: true },
 ]
 
 /*

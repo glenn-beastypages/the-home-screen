@@ -182,7 +182,8 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   /* Glenn, 29 Oct 6:55 pm, "BEASTY • Yakatori", with Toriman in Capitola. */
   { kind: 'yakitori', heading: 'Yakitori', about: 'Japanese grilled skewers and yakitori bars', wall: wall('yakitori'), test: /yakitori/i },
   /* Glenn, 30 Oct 8:44 am, with San San and CHICHA Berkeley. */
-  { kind: 'teas', heading: 'Teas/Boba/Matcha', about: 'Tea houses, boba, milk tea and matcha shops', wall: wall('teas'), test: /\bboba\b|bubble tea|milk tea|\bmatcha\b|\bteas?\b/i },
+  { kind: 'teas', heading: 'Boba/Teas', about: 'Tea houses, boba, milk tea and matcha shops', wall: wall('teas'), test: /\bboba\b|bubble tea|milk tea|\bmatcha\b|\bteas?\b/i },
+  { kind: 'matcha', heading: 'Matcha', about: 'Matcha cafés, drinks and desserts', wall: wall('teas'), test: /\bmatcha\b/i },
   /* Glenn, 30 Oct 10:59 am: "New Category / B i P / BEAST in PEACE".
      No entries supplied yet; manual placement only. */
   { kind: 'bip', heading: 'BIP', about: 'BEAST in PEACE', wall: wall('bip') },

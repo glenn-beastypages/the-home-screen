@@ -3392,27 +3392,23 @@ export const LOCAL_SEED: LocalSeed[] = [
       of Individuals' headshots: a page like E-40's, with that post as the
       icon, cut to the head, cap to braids, clear of the glass in front.
 
-      EVERY FACT IS FROM GRAND-O'S OWN PROFILES. @grando1k is titled GRAND-O and
-      says "I RAP & EAT SNACKS @thesnacksensei"; @thesnacksensei is titled
-      "GRAND-O THE SNACK SENSEI", the same person. The link in that bio is
-      "Grand-O & DJ Idea - Make It Happen (Official Music Video)" on YouTube,
-      which is the button. Nothing says where Grand-O is from, so the page
-      doesn't, and no pronoun is stated, so the copy uses the name.
-      No Instagram button: that is a paid feature Glenn approves page by page.
+      December 4: Glenn separated the music profile from the Foodies profile.
+      The artist page links to @grando1k and the official music video.
     */
     slug: 'grand-o',
     icon: 'grand-o',
     name: 'Grand-O',
     label: 'Grand-O',
     cuisine: 'Rapper',
-    tagline: 'Raps, and eats snacks as The Snack Sensei.',
+    tagline: 'Hip-hop artist and collaborator with DJ Idea.',
     color: '#141414|#D9A441',
     prep: 0,
     category: 'Artist',
+    instagram: 'grando1k',
     site: 'https://www.youtube.com/watch?v=1a7-K1ofA_I',
     siteCta: 'Watch Make It Happen',
     contactOnly:
-      'Grand-O raps, and eats snacks as The Snack Sensei. The video with DJ Idea, Make It Happen, is on YouTube. BEASTY has not spoken to Grand-O yet: this spot is held, not taken.',
+      'Watch Make It Happen, Grand-O’s music video with DJ Idea.',
     items: [],
   },
   {
@@ -100171,6 +100167,112 @@ export const LOCAL_SEED: LocalSeed[] = [
           {
             "label": "See the Fremont location and menu",
             "href": "https://beastypages.com/?b=b_ricejunkyfremont"
+          }
+        ]
+      }
+    ]
+  },
+  // Batch 142.
+  {
+    "slug": "matcha-mori-mountain-view",
+    "name": "Matcha Mori",
+    "label": "Matcha Mori",
+    "cuisine": "Matcha, gelato, and pastries",
+    "tagline": "Matcha drinks, gelato, mochi cheesecake, and fruit-shaped desserts.",
+    "color": "#456134",
+    "prep": 0,
+    "category": "Matcha",
+    "icon": "matcha-mori-v142",
+    "items": [],
+    "address": "636 San Antonio Rd, Mountain View, CA 94040",
+    "phone": "(669) 666-7132",
+    "email": "matchamori888@gmail.com",
+    "instagram": "matchamori.cafe",
+    "site": "https://www.matcha-mori.com/",
+    "siteCta": "See the menu and hours",
+    "contactOnly": "See the café’s menu for current flavors and availability.",
+    "panels": [
+      {
+        "head": "Order pickup",
+        "links": [
+          {
+            "label": "Order from Matcha Mori",
+            "href": "https://pos.chowbus.com/online-ordering/store/matcha-mori/24111"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "paradise-pet-resorts-rohnert-park",
+    "name": "Paradise Pet Resorts — Rohnert Park",
+    "label": "Paradise Pet Resort",
+    "cuisine": "Dog daycare, pet boarding, and grooming",
+    "tagline": "Pet daycare, overnight boarding, grooming, and pool play in Rohnert Park.",
+    "color": "#bb282d",
+    "prep": 0,
+    "category": "Pets",
+    "icon": "paradise-pet-resorts-v142",
+    "items": [],
+    "address": "5800 Commerce Blvd, Rohnert Park, CA 94928",
+    "phone": "(707) 206-9000",
+    "email": "paradise.pet.resorts@gmail.com",
+    "instagram": "paradise.pet.resorts",
+    "site": "https://paradisepetresorts.com/reservations/",
+    "siteCta": "Request a reservation",
+    "contactOnly": "Contact the Rohnert Park team about daycare, boarding, or grooming.",
+    "panels": [
+      {
+        "head": "Resort details",
+        "links": [
+          {
+            "label": "See the Rohnert Park resort",
+            "href": "https://paradisepetresorts.com/#rohnert"
+          },
+          {
+            "label": "See the Santa Rosa location on BEASTY",
+            "href": "https://beastypages.com/?b=b_paradisepetresortssantarosa"
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "src": "/clips/review-DGWYqEPgmta.mp4",
+      "poster": "/clips/review-DGWYqEPgmta-poster.webp",
+      "href": "https://www.instagram.com/p/DGWYqEPgmta/",
+      "credit": "Posted by @paradise.pet.resorts. Daycare and pool play at the Rohnert Park resort.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "paradise-pet-resorts-santa-rosa",
+    "name": "Paradise Pet Resorts — Santa Rosa",
+    "label": "Paradise Pet Resort",
+    "cuisine": "Dog daycare, pet boarding, and grooming",
+    "tagline": "Daycare, boarding, and grooming at the Santa Rosa resort.",
+    "color": "#bb282d",
+    "prep": 0,
+    "category": "Pets",
+    "icon": "paradise-pet-resorts-v142",
+    "items": [],
+    "address": "2120 Bluebell Dr, Santa Rosa, CA 95403",
+    "phone": "(707) 595-3834",
+    "email": "paradisepetresort1@gmail.com",
+    "instagram": "srparadisepetresort",
+    "site": "https://paradisepetresorts.com/reservations/",
+    "siteCta": "Request a reservation",
+    "contactOnly": "Contact the Santa Rosa team about daycare, boarding, or grooming.",
+    "panels": [
+      {
+        "head": "Resort details",
+        "links": [
+          {
+            "label": "See the Santa Rosa resort",
+            "href": "https://paradisepetresorts.com/#starosa"
+          },
+          {
+            "label": "See the Rohnert Park location on BEASTY",
+            "href": "https://beastypages.com/?b=b_paradisepetresortsrohnertpark"
           }
         ]
       }
