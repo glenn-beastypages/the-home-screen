@@ -1,0 +1,143 @@
+{
+  "previousCutoffRow": 255448,
+  "lastGlennRow": 255461,
+  "cutoffRow": 255461,
+  "posts": [
+    {
+      "code": "DggQnbgBgio",
+      "by": "albitaincalifornia",
+      "postingAccount": "albitaincalifornia",
+      "place": "Devil & Angel Desserts",
+      "city": "Concord",
+      "brand": "b_devilandangeldesserts",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DggQnbgBgio/",
+      "asset": "/clips/review-DggQnbgBgio.mp4",
+      "poster": "/clips/review-DggQnbgBgio-poster.webp",
+      "credit": "Review by @albitaincalifornia at the Concord shop at The Veranda.",
+      "messageRow": 255452,
+      "excerpt": "15s-30s of 104s -> 1938KB"
+    },
+    {
+      "code": "Dgf2FUWpmcb",
+      "by": "cheycheyfromthebay",
+      "postingAccount": "cheycheyfromthebay",
+      "place": "EPIC Steak",
+      "city": "San Francisco",
+      "brand": "b_epicsteak",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/Dgf2FUWpmcb/",
+      "asset": "/clips/review-Dgf2FUWpmcb.mp4",
+      "poster": "/clips/review-Dgf2FUWpmcb-poster.webp",
+      "credit": "Review by @cheycheyfromthebay of the UPSIDE Chicken sandwich at EPIC Steak’s happy hour.",
+      "messageRow": 255454,
+      "excerpt": "17s-32s of 54s -> 2143KB"
+    },
+    {
+      "code": "Cz4wYSbuv76",
+      "by": "thaibreaker",
+      "postingAccount": "thaibreaker",
+      "place": "Thái Breaker",
+      "city": "",
+      "brand": "b_thaibreaker",
+      "clip": "primary",
+      "reel": "https://www.instagram.com/reel/Cz4wYSbuv76/",
+      "asset": "/clips/review-Cz4wYSbuv76.mp4",
+      "poster": "/clips/review-Cz4wYSbuv76-poster.webp",
+      "credit": "Posted by @thaibreaker. 49ers Salute to Service performance with @hellahellapink.",
+      "messageRow": 255460,
+      "excerpt": "3s-18s of 26s -> 4227KB"
+    }
+  ],
+  "placements": {
+    "brentwood-goods2-6": "b_biryanipotbrentwood",
+    "beasty-indian-0": "b_biryanipotbrentwood",
+    "beasty-dancers-8": "b_thaibreaker",
+    "beasty-foodies2-418": "b_foodiealbitaincalifornia"
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_biryanipotbrentwood",
+      "asset": "/icons/biryani-pot-brentwood-v139.webp",
+      "attachment": "IMG_1944",
+      "source": "https://www.instagram.com/biryanipot.brentwood/",
+      "disposition": "Glenn’s larger original matches the official wordmark. Squared with matching burgundy padding and checked the full lettering at phone size."
+    },
+    {
+      "profilePage": "b_foodiealbitaincalifornia",
+      "asset": "/icons/foodie-albita-in-california-v139.webp",
+      "attachment": "IMG_1946",
+      "source": "https://www.instagram.com/albitaincalifornia/",
+      "disposition": "Confirmed the sunset portrait against the official avatar. Used the sharper supplied image, removed controls, and checked the phone crop."
+    },
+    {
+      "profilePage": "b_thaibreaker",
+      "asset": "/icons/thai-breaker-v139.webp",
+      "attachment": "IMG_1947",
+      "source": "https://www.instagram.com/thaibreaker/",
+      "disposition": "Confirmed the portrait against the official avatar. Used the sharper supplied image, removed controls, and checked the phone crop."
+    }
+  ],
+  "backgroundChecks": {},
+  "listings": {
+    "b_biryanipotbrentwood": {
+      "name": "Biryani Pot",
+      "city": "Brentwood",
+      "cityPage": "More goods"
+    },
+    "b_thaibreaker": {
+      "name": "Thái Breaker"
+    },
+    "b_foodiealbitaincalifornia": {
+      "name": "Albita in California"
+    }
+  },
+  "menus": {
+    "b_biryanipotbrentwood": {
+      "pricedItems": 0,
+      "source": "https://biryinipot.squarespace.com/"
+    }
+  },
+  "linkedPanels": [
+    {
+      "brand": "b_biryanipotbrentwood",
+      "heading": "Menu and ordering",
+      "href": "https://direct.chownow.com/order/41750/locations/63195?add_cn_ordering_class=true"
+    },
+    {
+      "brand": "b_biryanipotbrentwood",
+      "heading": "Menu and ordering",
+      "href": "https://direct.chownow.com/order/41750/locations/63195?deliversToMe=1"
+    }
+  ],
+  "discoveryChecks": [
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Indian Food",
+      "page": "Indian Food",
+      "id": "b_biryanipotbrentwood"
+    },
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Dancers",
+      "page": "Dancers",
+      "id": "b_thaibreaker"
+    }
+  ],
+  "ranks": {
+    "albitaincalifornia": "Heavy Hitter"
+  },
+  "attachmentLedger": {
+    "IMG_1942": "Confirmed the Brentwood account and location.",
+    "IMG_1943": "Verified the same profile mark.",
+    "IMG_1944": "Used the square-ready artwork Glenn supplied.",
+    "IMG_1946": "Matched Albita’s official sunset portrait.",
+    "IMG_1947": "Matched Thái Breaker’s official portrait."
+  },
+  "sourceDecisions": [
+    "The verified Biryani Pot branch owns the ChowNow pickup and delivery links. Its Brentwood More goods seat preserves Chutneys in Brentwood Eats.",
+    "Both dining reviews play on the existing branch and the original creator’s page.",
+    "EPIC Steak’s clip describes the creator’s visit. Current menu availability is not asserted."
+  ],
+  "goodsDescriptionSize": "15px"
+}

@@ -1543,3 +1543,11 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DfVyhWnonjg.mp4` | [Original](https://www.instagram.com/reel/DfVyhWnonjg/) | Posted by @leonthalion. Turf dance celebrating the Golden State Valkyries. 0s-13s |
 | `review-DabFKffyuT6.mp4` | [Original](https://www.instagram.com/reel/DabFKffyuT6/) | Posted by @musubi_libre. Musubi and catering preparation. 7s-22s |
 | `review-DKVbiZMT-T3.mp4` | [Original](https://www.instagram.com/reel/DKVbiZMT-T3/) | Posted by @musubi_libre. Behind the scenes at its Livermore production kitchen. Pleasanton is the pickup address. 1s-16s |
+
+### Batch 139
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DggQnbgBgio.mp4` | [Original](https://www.instagram.com/reel/DggQnbgBgio/) | Review by @albitaincalifornia at the Concord shop at The Veranda. 15s-30s |
+| `review-Dgf2FUWpmcb.mp4` | [Original](https://www.instagram.com/reel/Dgf2FUWpmcb/) | Review by @cheycheyfromthebay of the UPSIDE Chicken sandwich at EPIC Steak’s happy hour. 17s-32s |
+| `review-Cz4wYSbuv76.mp4` | [Original](https://www.instagram.com/reel/Cz4wYSbuv76/) | Posted by @thaibreaker. 49ers Salute to Service performance with @hellahellapink. 3s-18s |

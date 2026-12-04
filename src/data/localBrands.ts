@@ -100050,4 +100050,62 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  // Batch 139.
+  {
+    "slug": "biryani-pot-brentwood",
+    "name": "Biryani Pot",
+    "label": "Biryani Pot",
+    "cuisine": "Indian restaurant",
+    "tagline": "Biryani, curries, and vegetarian dishes in Brentwood.",
+    "color": "#591323",
+    "prep": 0,
+    "category": "Indian Food",
+    "icon": "biryani-pot-brentwood-v139",
+    "items": [],
+    "address": "3130 Balfour Rd, Suite E, Brentwood, CA 94513",
+    "phone": "(925) 392-8272",
+    "email": "biryanipot.brentwood@gmail.com",
+    "instagram": "biryanipot.brentwood",
+    "site": "https://biryinipot.squarespace.com/",
+    "siteCta": "See restaurant hours",
+    "contactOnly": "See the restaurant’s menu for current items and prices.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "View menu and order pickup",
+            "href": "https://direct.chownow.com/order/41750/locations/63195?add_cn_ordering_class=true"
+          },
+          {
+            "label": "Order delivery",
+            "href": "https://direct.chownow.com/order/41750/locations/63195?deliversToMe=1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "thai-breaker",
+    "name": "Thái Breaker",
+    "label": "Thái Breaker",
+    "cuisine": "Bay Area breaker and dancer",
+    "tagline": "Breaking, Bay Area dance, and 49ers Hype Team performances.",
+    "color": "#282d29",
+    "prep": 0,
+    "category": "Dancers",
+    "icon": "thai-breaker-v139",
+    "items": [],
+    "instagram": "thaibreaker",
+    "site": "https://www.instagram.com/thaibreaker/",
+    "siteCta": "See Thái Breaker’s profile",
+    "contactOnly": "Find more performances on his Instagram.",
+    "clip": {
+      "src": "/clips/review-Cz4wYSbuv76.mp4",
+      "poster": "/clips/review-Cz4wYSbuv76-poster.webp",
+      "href": "https://www.instagram.com/reel/Cz4wYSbuv76/",
+      "credit": "Posted by @thaibreaker. 49ers Salute to Service performance with @hellahellapink.",
+      "platform": "Instagram"
+    }
+  },
 ]

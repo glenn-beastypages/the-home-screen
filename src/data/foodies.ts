@@ -2198,6 +2198,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "bay_foodies", "name": "@bay_foodies", "label": "bay_foodies", "icon": "foodie-bay-foodies-v137"},
   {"handle": "lindseyvanglv", "name": "@lindseyvanglv", "label": "lindseyvanglv"},
   {"handle": "sushiobsessedjoanne", "name": "@sushiobsessedjoanne", "label": "sushiobsessedjoanne", "icon": "foodie-sushiobsessedjoanne-v137"},
+  // Batch 139.
+  { handle: 'albitaincalifornia', name: 'Albita in California', label: 'Albita in California', instagram: 'albitaincalifornia', icon: 'foodie-albita-in-california-v139' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3337,6 +3339,9 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "irenedony", "place": "Legend Hotpot & Grill", "city": "Newark", "reel": "https://www.instagram.com/reel/DgXrfSWNkLW/", "credit": "Review by @irenedony at Legend Hotpot & Grill, Newark.", "clip": true, "brand": "b_legendhotpotgrill"},
   {"by": "kimoni.eatss", "place": "ToBang Korean BBQ", "city": "Santa Clara", "reel": "https://www.instagram.com/reel/DgWIGAFhj_g/", "credit": "Review by @kimoni.eatss at ToBang Korean BBQ, Santa Clara.", "clip": true, "brand": "b_tobangkoreanbbq"},
   {"by": "hungere.for.diy", "place": "Wagyu Factory — Oakland", "city": "Oakland", "reel": "https://www.instagram.com/reel/Dgffd30Jqez/", "credit": "Review by @hungere.for.diy at Wagyu Factory — Oakland, Oakland.", "clip": true, "brand": "b_wagyufactoryoakland"},
+  // Batch 139.
+  { by: 'albitaincalifornia', place: 'Devil & Angel Desserts', city: 'Concord', brand: 'b_devilandangeldesserts', reel: reel('DggQnbgBgio'), credit: 'Review by @albitaincalifornia at the Concord shop at The Veranda.', clip: true },
+  { by: 'cheycheyfromthebay', place: 'EPIC Steak', city: 'San Francisco', brand: 'b_epicsteak', reel: reel('Dgf2FUWpmcb'), credit: 'Review by @cheycheyfromthebay of the UPSIDE Chicken sandwich at EPIC Steak’s happy hour.', clip: true },
 ]
 
 /*
