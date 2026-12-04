@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-04T00:24:18.830Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-ComDGsLm.js": "c817a75abb3841816954512c6721ebb32961dc639cc4df46a3044acfa59fc73b",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "e6b5352f3fe15cf03fdf824d6e2440dc7db0c616",
+  "renderDeploy": "dep-dc909nk9v7es73bbaphg",
+  "lastGlennRow": 255461,
+  "verifiedAt": "2026-12-04T00:25:00.698255+00:00",
+  "Chrome": {
+    "clipsPlayed": 3,
+    "originalCreditsChecked": 3,
+    "restaurantAndCreatorRoundTrips": 2,
+    "panelLinksVerified": 2,
+    "cityTilesOpened": 1,
+    "categoryTilesOpened": 2,
+    "iconViewsOpened": 3,
+    "goodsListingOpened": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 3,
+    "originalCreditsChecked": 3,
+    "restaurantAndCreatorRoundTrips": 2,
+    "panelLinksVerified": 2,
+    "cityTilesOpened": 1,
+    "categoryTilesOpened": 2,
+    "iconViewsOpened": 3,
+    "goodsListingOpened": true
+  },
+  "mediaAndArtworkHashesMatched": 9,
+  "existingDirectorySeatsPreserved": 2561,
+  "ChowNowNavigation": {
+    "pickup": {
+      "status": 200,
+      "verifiedAddress": "3130 Balfour Rd"
+    },
+    "delivery": {
+      "status": 200,
+      "deliveryPrompt": false,
+      "restaurantName": true
+    }
+  }
+}
