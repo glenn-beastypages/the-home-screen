@@ -1563,3 +1563,17 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DQvMeG3EYcN.mp4` | [Original](https://www.instagram.com/reel/DQvMeG3EYcN/) | Review by @lindseyvanglv at Nobibi in Hayward. 1s-16s |
 | `review-DOHnDi0krmI.mp4` | [Original](https://www.instagram.com/reel/DOHnDi0krmI/) | Review by @lindseyvanglv at Dope Pho in Fremont. 3s-18s |
 | `review-Dgbn4o1RDq7.mp4` | [Original](https://www.instagram.com/reel/Dgbn4o1RDq7/) | Review by @alyssaybarra at Insomnibar in San Jose. 4s-19s |
+
+### Batch 141
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-Db1AZP0gvrY.mp4` | [Original](https://www.instagram.com/reel/Db1AZP0gvrY/) | Posted by @atoz.marketing.us. A guide to Rice Junky’s locations with footage from Santa Clara. 4s-19s |
+| `review-DaUPXzoT5d0.mp4` | [Original](https://www.instagram.com/reel/DaUPXzoT5d0/) | Review by @smhitzrhea at Rice Junky Katsu in San Jose. 8s-23s |
+| `review-DaUEJVUxtyW.mp4` | [Original](https://www.instagram.com/reel/DaUEJVUxtyW/) | Review by @foodieberrie at Rice Junky Katsu in San Jose. 0s-15s |
+| `review-DaTbTE1Sgul.mp4` | [Original](https://www.instagram.com/reel/DaTbTE1Sgul/) | Review by @nat_yeats at Rice Junky Katsu in San Jose. 2s-17s |
+| `review-DZbY9wRu25R.mp4` | [Original](https://www.instagram.com/reel/DZbY9wRu25R/) | Review by @girl_being_crazy at Rice Junky Katsu in San Jose. 4s-19s |
+| `review-DZaXx73RkkB.mp4` | [Original](https://www.instagram.com/reel/DZaXx73RkkB/) | Archived promotion by @davefoodeats at Rice Junky Katsu in San Jose. Check the restaurant for current offers. 0s-15s |
+| `review-DZaVPD6vElr.mp4` | [Original](https://www.instagram.com/reel/DZaVPD6vElr/) | Review by @foodandsachi at Rice Junky Katsu in San Jose. The cocktail offer in the original post ended June 30. 12s-27s |
+| `review-DYc53yphH07.mp4` | [Original](https://www.instagram.com/reel/DYc53yphH07/) | Review by @yagun.eats at Rice Junky Katsu in San Jose. 2s-17s |
+| `review-DYU3VQuojxw.mp4` | [Original](https://www.instagram.com/reel/DYU3VQuojxw/) | Review by @xo.pinsta at Rice Junky Katsu in San Jose. The dessert offer in the original post ended May 31. 12s-27s |

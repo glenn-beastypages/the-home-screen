@@ -3026,4 +3026,11 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   // Batch 140.
   'beasty-streetwear-4': 'b_siacollective',
   'beasty-foodies2-419': 'b_foodiealyssaybarra',
+  // Batch 141.
+  'fremont-goods2-10': 'b_ricejunkyfremont',
+  'beasty-korean2-1': 'b_ricejunkyfremont',
+  'san-jose-goods2-39': 'b_ricejunkykatsusanjose',
+  'beasty-foodies2-420': 'b_foodieatozmarketingus',
+  'beasty-foodies2-421': 'b_foodiesmhitzrhea',
+  'beasty-foodies2-422': 'b_foodienatyeats',
 }

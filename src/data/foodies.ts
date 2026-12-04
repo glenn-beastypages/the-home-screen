@@ -2202,6 +2202,10 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   { handle: 'albitaincalifornia', name: 'Albita in California', label: 'Albita in California', instagram: 'albitaincalifornia', icon: 'foodie-albita-in-california-v139' },
   // Batch 140.
   { handle: 'alyssaybarra', name: 'Alyssa Ybarra', label: 'Alyssa Ybarra', instagram: 'alyssaybarra', icon: 'foodie-alyssa-ybarra-v140' },
+  // Batch 141.
+  { handle: 'atoz.marketing.us', name: 'A2Z Marketing', label: 'A2Z Marketing', instagram: 'atoz.marketing.us', icon: 'foodie-a2z-marketing-v141' },
+  { handle: 'smhitzrhea', name: 'Rhea Hines', label: 'Rhea Hines', instagram: 'smhitzrhea', icon: 'foodie-rhea-hines-v141' },
+  { handle: 'nat_yeats', name: 'Natalie · Nat Yeats', label: 'Nat Yeats', instagram: 'nat_yeats', icon: 'foodie-nat-yeats-v141' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3351,6 +3355,16 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'lindseyvanglv', place: 'Nobibi — Hayward', city: 'Hayward', brand: 'b_nobibihayward', reel: reel('DQvMeG3EYcN'), credit: 'Review by @lindseyvanglv at Nobibi in Hayward.', clip: true },
   { by: 'lindseyvanglv', place: 'Dope Pho', city: 'Fremont', brand: 'b_dopepho', reel: reel('DOHnDi0krmI'), credit: 'Review by @lindseyvanglv at Dope Pho in Fremont.', clip: true },
   { by: 'alyssaybarra', place: 'Insomnibar', city: 'San Jose', brand: 'b_insomnibar', reel: reel('Dgbn4o1RDq7'), credit: 'Review by @alyssaybarra at Insomnibar in San Jose.', clip: true },
+  // Batch 141.
+  { by: 'atoz.marketing.us', place: 'Rice Junky — Bay Area locations', brand: 'b_ricejunkyfremont', reel: reel('Db1AZP0gvrY'), credit: 'Posted by @atoz.marketing.us. A guide to Rice Junky’s locations with footage from Santa Clara.', clip: true },
+  { by: 'smhitzrhea', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DaUPXzoT5d0'), credit: 'Review by @smhitzrhea at Rice Junky Katsu in San Jose.', clip: true },
+  { by: 'foodieberrie', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DaUEJVUxtyW'), credit: 'Review by @foodieberrie at Rice Junky Katsu in San Jose.', clip: true },
+  { by: 'nat_yeats', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DaTbTE1Sgul'), credit: 'Review by @nat_yeats at Rice Junky Katsu in San Jose.', clip: true },
+  { by: 'girl_being_crazy', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DZbY9wRu25R'), credit: 'Review by @girl_being_crazy at Rice Junky Katsu in San Jose.', clip: true },
+  { by: 'davefoodeats', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DZaXx73RkkB'), credit: 'Archived promotion by @davefoodeats at Rice Junky Katsu in San Jose. Check the restaurant for current offers.', clip: true },
+  { by: 'foodandsachi', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DZaVPD6vElr'), credit: 'Review by @foodandsachi at Rice Junky Katsu in San Jose. The cocktail offer in the original post ended June 30.', clip: true },
+  { by: 'yagun.eats', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DYc53yphH07'), credit: 'Review by @yagun.eats at Rice Junky Katsu in San Jose.', clip: true },
+  { by: 'xo.pinsta', place: 'Rice Junky Katsu — San Jose', city: 'San Jose', brand: 'b_ricejunkykatsusanjose', reel: reel('DYU3VQuojxw'), credit: 'Review by @xo.pinsta at Rice Junky Katsu in San Jose. The dessert offer in the original post ended May 31.', clip: true },
 ]
 
 /*

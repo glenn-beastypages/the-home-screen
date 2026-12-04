@@ -100115,4 +100115,65 @@ export const LOCAL_SEED: LocalSeed[] = [
       "platform": "Instagram"
     }
   },
+  // Batch 141.
+  {
+    "slug": "rice-junky-fremont",
+    "name": "Rice Junky — Fremont",
+    "label": "Rice Junky",
+    "cuisine": "Korean takeout",
+    "tagline": "Kimbap, Korean-style toast, and rice bowls in Fremont.",
+    "color": "#762528",
+    "prep": 0,
+    "category": "Korean",
+    "icon": "rice-junky-v141",
+    "items": [],
+    "address": "38487 Fremont Blvd, Suite 247, Fremont, CA 94536",
+    "phone": "(669) 900-3231",
+    "email": "ricejunkyfremont@gmail.com",
+    "instagram": "ricejunky.usa",
+    "site": "https://ricejunky.menu11.com/fremont/order",
+    "siteCta": "See the Fremont menu",
+    "needsSite": true,
+    "contactOnly": "Call the Fremont shop for current hours and pickup availability.",
+    "panels": [
+      {
+        "head": "San Jose katsu location",
+        "links": [
+          {
+            "label": "See the San Jose location and clips",
+            "href": "https://beastypages.com/?b=b_ricejunkykatsusanjose"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rice-junky-katsu-san-jose",
+    "name": "Rice Junky Katsu — San Jose",
+    "label": "Rice Junky Katsu",
+    "cuisine": "Korean katsu and rice bowls",
+    "tagline": "Katsu, hot stone rice bowls, and Korean side dishes on North First Street.",
+    "color": "#762528",
+    "prep": 0,
+    "category": "Korean",
+    "icon": "rice-junky-v141",
+    "items": [],
+    "address": "1098 N First St, San Jose, CA 95112",
+    "phone": "(669) 360-7547",
+    "instagram": "ricejunky.usa",
+    "site": "https://coverage-17406c7145d43922ce0e4f3f3876b0e8.web.ordersave.com/",
+    "siteCta": "See Rice Junky’s locations",
+    "contactOnly": "Call the San Jose location to confirm current hours and menu.",
+    "panels": [
+      {
+        "head": "Fremont location",
+        "links": [
+          {
+            "label": "See the Fremont location and menu",
+            "href": "https://beastypages.com/?b=b_ricejunkyfremont"
+          }
+        ]
+      }
+    ]
+  },
 ]
