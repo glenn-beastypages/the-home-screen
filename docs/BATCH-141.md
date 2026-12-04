@@ -7,3 +7,9 @@
 The portrait in IMG_1960 remains unassigned. The accompanying reel is credited to its confirmed posting account, @yagun.eats, and appears once.
 
 [Source and artwork ledger](../research/roster/batch141.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+Desktop Chrome and iPhone WebKit found Rice Junky through Fremont and More Korean, checked both branch phone numbers and links, and played all nine clips with the original posting credits on both the creator and branch pages. Both browsers checked the four icons and opened a Goods listing. Chrome also opened the Fremont ordering menu and verified the branch address.
+
+[Live verification record](../research/roster/b141-live-verification.json)
