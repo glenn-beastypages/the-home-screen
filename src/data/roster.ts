@@ -1798,9 +1798,8 @@ export const ROSTER_SEED: LocalSeed[] = [
     icon: 'sia-collective',
     logoTemplate: 'monogram', logoInitials: 'SIA', logoFace: 'condensed',
     site: 'https://siacollective.com/',
-    contactOnly:
-      'An online-only label — there is no shop to visit. Drops and sizing are on their own ' +
-      'site and their Instagram.',
+    instagram: 'sia_collective',
+    contactOnly: 'Shop footwear and apparel online for current drops, sizes, and availability.',
   }),
   seed('house-of-silog', 'House of Silog', 'House of Silog', 'Filipino fusion', '#000000', {
     icon: 'house-of-silog',

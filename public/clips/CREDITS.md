@@ -1551,3 +1551,15 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DggQnbgBgio.mp4` | [Original](https://www.instagram.com/reel/DggQnbgBgio/) | Review by @albitaincalifornia at the Concord shop at The Veranda. 15s-30s |
 | `review-Dgf2FUWpmcb.mp4` | [Original](https://www.instagram.com/reel/Dgf2FUWpmcb/) | Review by @cheycheyfromthebay of the UPSIDE Chicken sandwich at EPIC Steak’s happy hour. 17s-32s |
 | `review-Cz4wYSbuv76.mp4` | [Original](https://www.instagram.com/reel/Cz4wYSbuv76/) | Posted by @thaibreaker. 49ers Salute to Service performance with @hellahellapink. 3s-18s |
+
+### Batch 140
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DggZcslxgwh.mp4` | [Original](https://www.instagram.com/reel/DggZcslxgwh/) | Review by @oliviiacai at Cinnaholic Berkeley. 0s-15s |
+| `review-DggAVcKv1rw.mp4` | [Original](https://www.instagram.com/reel/DggAVcKv1rw/) | Posted by @cinnaholicberkeley. A behind-the-counter look at the seasonal Gingerbread House Roll. 0s-12s |
+| `review-DYukFlxNPKO.mp4` | [Original](https://www.instagram.com/reel/DYukFlxNPKO/) | Review by @lindseyvanglv at Ace King BBQ in Newark. 1s-16s |
+| `review-DW0G05sjd8J.mp4` | [Original](https://www.instagram.com/reel/DW0G05sjd8J/) | Review by @lindseyvanglv at Wagyu Grill in Milpitas. 1s-16s |
+| `review-DQvMeG3EYcN.mp4` | [Original](https://www.instagram.com/reel/DQvMeG3EYcN/) | Review by @lindseyvanglv at Nobibi in Hayward. 1s-16s |
+| `review-DOHnDi0krmI.mp4` | [Original](https://www.instagram.com/reel/DOHnDi0krmI/) | Review by @lindseyvanglv at Dope Pho in Fremont. 3s-18s |
+| `review-Dgbn4o1RDq7.mp4` | [Original](https://www.instagram.com/reel/Dgbn4o1RDq7/) | Review by @alyssaybarra at Insomnibar in San Jose. 4s-19s |

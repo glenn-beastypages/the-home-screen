@@ -90106,6 +90106,13 @@ export const LOCAL_SEED: LocalSeed[] = [
     }
   ],
   "quoteOnly": "Use the bakery’s ordering page for current prices, seasonal items and availability.",
+  "clip": {
+    "src": "/clips/review-DggAVcKv1rw.mp4",
+    "poster": "/clips/review-DggAVcKv1rw-poster.webp",
+    "href": "https://www.instagram.com/reel/DggAVcKv1rw/",
+    "credit": "Posted by @cinnaholicberkeley. A behind-the-counter look at the seasonal Gingerbread House Roll.",
+    "platform": "Instagram"
+  },
   "panels": [
     {
       "head": "Order in Berkeley",

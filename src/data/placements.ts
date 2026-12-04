@@ -3023,4 +3023,7 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-indian-0': 'b_biryanipotbrentwood',
   'beasty-dancers-8': 'b_thaibreaker',
   'beasty-foodies2-418': 'b_foodiealbitaincalifornia',
+  // Batch 140.
+  'beasty-streetwear-4': 'b_siacollective',
+  'beasty-foodies2-419': 'b_foodiealyssaybarra',
 }

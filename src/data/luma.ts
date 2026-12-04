@@ -120,6 +120,8 @@ export const ICON_LUMA: Record<string, number> = {
   'biryani-pot-brentwood-v139': 0.1019,
   'foodie-albita-in-california-v139': 0.2849,
   'thai-breaker-v139': 0.194,
+  'foodie-lindseyvanglv-v140': 0.2817,
+  'foodie-alyssa-ybarra-v140': 0.1707,
   '1850-properties': 0.0671,
   '1up-retro': 0.565,
   '6th-street-burger': 0.6803,

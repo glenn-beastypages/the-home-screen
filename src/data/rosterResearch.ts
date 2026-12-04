@@ -20068,7 +20068,7 @@ export const ROSTER_RESEARCH: Record<string, Partial<LocalSeed>> = {
       ["Y2K Hoodie (SIAPPLE)","Distressed relaxed hoodie",3999],
       ["SIA-NARRA 510 Shirt (Touch Grass)","",3999],
     ],
-    siteNote: "191 priced products in their Shopify catalogue; sub-$2 listings are Route shipping-protection add-ons and $999.99 items are made-to-order reservations, neither listed here.",
+    siteNote: "Shop SIA Collective",
   },
 
   /*

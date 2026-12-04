@@ -2196,10 +2196,12 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "soyalelucatero", "name": "@soyalelucatero", "label": "soyalelucatero", "icon": "foodie-soyalelucatero-v137"},
   {"handle": "heyshaynamae", "name": "@heyshaynamae", "label": "heyshaynamae", "icon": "foodie-heyshaynamae-v137"},
   {"handle": "bay_foodies", "name": "@bay_foodies", "label": "bay_foodies", "icon": "foodie-bay-foodies-v137"},
-  {"handle": "lindseyvanglv", "name": "@lindseyvanglv", "label": "lindseyvanglv"},
+  {"handle": "lindseyvanglv", "name": "@lindseyvanglv", "label": "lindseyvanglv", "icon": "foodie-lindseyvanglv-v140"},
   {"handle": "sushiobsessedjoanne", "name": "@sushiobsessedjoanne", "label": "sushiobsessedjoanne", "icon": "foodie-sushiobsessedjoanne-v137"},
   // Batch 139.
   { handle: 'albitaincalifornia', name: 'Albita in California', label: 'Albita in California', instagram: 'albitaincalifornia', icon: 'foodie-albita-in-california-v139' },
+  // Batch 140.
+  { handle: 'alyssaybarra', name: 'Alyssa Ybarra', label: 'Alyssa Ybarra', instagram: 'alyssaybarra', icon: 'foodie-alyssa-ybarra-v140' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3342,6 +3344,13 @@ export const OTHER_REVIEWS: OtherReview[] = [
   // Batch 139.
   { by: 'albitaincalifornia', place: 'Devil & Angel Desserts', city: 'Concord', brand: 'b_devilandangeldesserts', reel: reel('DggQnbgBgio'), credit: 'Review by @albitaincalifornia at the Concord shop at The Veranda.', clip: true },
   { by: 'cheycheyfromthebay', place: 'EPIC Steak', city: 'San Francisco', brand: 'b_epicsteak', reel: reel('Dgf2FUWpmcb'), credit: 'Review by @cheycheyfromthebay of the UPSIDE Chicken sandwich at EPIC Steak’s happy hour.', clip: true },
+  // Batch 140.
+  { by: 'oliviiacai', place: 'Cinnaholic Berkeley', city: 'Berkeley', brand: 'b_cinnaholicberkeley', reel: reel('DggZcslxgwh'), credit: 'Review by @oliviiacai at Cinnaholic Berkeley.', clip: true },
+  { by: 'lindseyvanglv', place: 'Ace King BBQ', city: 'Newark', brand: 'b_acekingbbq', reel: reel('DYukFlxNPKO'), credit: 'Review by @lindseyvanglv at Ace King BBQ in Newark.', clip: true },
+  { by: 'lindseyvanglv', place: 'Wagyu Grill', city: 'Milpitas', brand: 'b_wagyugrillmilpitas', reel: reel('DW0G05sjd8J'), credit: 'Review by @lindseyvanglv at Wagyu Grill in Milpitas.', clip: true },
+  { by: 'lindseyvanglv', place: 'Nobibi — Hayward', city: 'Hayward', brand: 'b_nobibihayward', reel: reel('DQvMeG3EYcN'), credit: 'Review by @lindseyvanglv at Nobibi in Hayward.', clip: true },
+  { by: 'lindseyvanglv', place: 'Dope Pho', city: 'Fremont', brand: 'b_dopepho', reel: reel('DOHnDi0krmI'), credit: 'Review by @lindseyvanglv at Dope Pho in Fremont.', clip: true },
+  { by: 'alyssaybarra', place: 'Insomnibar', city: 'San Jose', brand: 'b_insomnibar', reel: reel('Dgbn4o1RDq7'), credit: 'Review by @alyssaybarra at Insomnibar in San Jose.', clip: true },
 ]
 
 /*
