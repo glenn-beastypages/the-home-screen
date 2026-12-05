@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-05T05:50:19.246Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-5x_wkx9K.js": "e5373882f84a89590b5cb7228833873815a20d61e72abc40494501e7612bf6b3",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "007793b9577d2da21e454ab4bd6781c4fecae5c4",
+  "renderDeploy": "dep-dc9q5tgae00c73d9jpfg",
+  "lastGlennRow": 255724,
+  "verifiedAt": "2026-12-05T05:50:57.593434+00:00",
+  "Chrome": {
+    "clipsPlayed": 1,
+    "shopFilmAutoplay": 1,
+    "panelLinksVerified": 2,
+    "categoryTilesOpened": 3,
+    "cityTilesOpened": 2,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 2
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 1,
+    "shopFilmAutoplay": 1,
+    "panelLinksVerified": 2,
+    "categoryTilesOpened": 3,
+    "cityTilesOpened": 2,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 2
+  },
+  "externalDestinations": [
+    {
+      "url": "https://www.gustoberekeley.com/",
+      "final": "https://www.gustoberekeley.com/",
+      "status": 200,
+      "title": "Gusto Bar à Couscous | Algerian Food in Berkeley"
+    },
+    {
+      "url": "https://www.gustoberekeley.com/menu",
+      "final": "https://www.gustoberekeley.com/menu",
+      "status": 200,
+      "title": "Menu — Couscous, Shawarma & Kebabs | Gusto Berkeley"
+    },
+    {
+      "url": "https://www.gustoberekeley.com/order/berkeley",
+      "final": "https://www.gustoberekeley.com/order/berkeley",
+      "status": 200,
+      "title": "Order from Gusto Restaurant — Berkeley"
+    },
+    {
+      "url": "https://www.gustoberekeley.com/order",
+      "final": "https://www.gustoberekeley.com/order/berkeley",
+      "status": 200,
+      "title": "Order from Gusto Restaurant — Berkeley"
+    }
+  ],
+  "existingDirectorySeatsPreserved": 2617,
+  "addedDirectorySeats": 5,
+  "mediaAndArtworkHashesMatched": 4
+}
