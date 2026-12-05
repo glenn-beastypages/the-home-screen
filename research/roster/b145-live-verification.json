@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-05T01:31:44.494Z",
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-CmJHAmil.js": "5ee71de7e62a8eb2878d57fb0faee2ff5942a7787e149b0901fbf18d9cb58a85",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "goodsSource": "279e34359c1a47b95350fb8a9f17861074b11fe3",
+  "releaseCommit": "dee6432640487824f69c21c9d856df31d3693d41",
+  "renderDeploy": "dep-dc9mcbkipgvc739hh490",
+  "lastGlennRow": 255668,
+  "verifiedAt": "2026-12-05T01:32:12.832414+00:00",
+  "Chrome": {
+    "clipsPlayed": 4,
+    "restaurantAndCreatorRoundTrips": 4,
+    "panelLinksVerified": 0,
+    "categoryTilesOpened": 0,
+    "directoryTilesOpened": 1,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 1
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 4,
+    "restaurantAndCreatorRoundTrips": 4,
+    "panelLinksVerified": 0,
+    "categoryTilesOpened": 0,
+    "directoryTilesOpened": 1,
+    "goodsListingOpened": true,
+    "iconViewsOpened": 1
+  },
+  "existingDirectorySeatsPreserved": 2616,
+  "addedDirectorySeats": 1,
+  "mediaAndArtworkHashesMatched": 9
+}
