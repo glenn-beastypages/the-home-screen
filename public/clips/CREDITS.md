@@ -1637,3 +1637,10 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | Local file | Original post | Credit and excerpt |
 | --- | --- | --- |
 | `review-DXXeeNZklJZ.mp4` | [Original](https://www.instagram.com/reel/DXXeeNZklJZ/) | Posted by @gusto_berkeley. Grill, couscous and shawarma at Gusto Bar à Couscous in Berkeley. 3s-18s |
+
+### Batch 147
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DgjfgJgIpw-.mp4` | [Original](https://www.instagram.com/reel/DgjfgJgIpw-/) | Wagyu barbecue and hot pot at the Oakland location, reviewed by @cestalmoco. 8s-23s |
+| `review-DgifzIjyiu7.mp4` | [Original](https://www.instagram.com/reel/DgifzIjyiu7/) | Blueberry buttermilk at Stan’s Donut Shop in Santa Clara, reviewed by @hotpa. Check the shop for its daily flavor. 0s-15s |

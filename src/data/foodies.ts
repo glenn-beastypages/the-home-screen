@@ -3411,6 +3411,9 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'siliconvalley.foodies', place: 'Blue Pagoda', city: 'San Jose', brand: 'b_bluepagoda', reel: reel('DgL9NwNIkcX'), credit: 'Blue Pagoda’s November crab kaiseki in San Jose, covered by @siliconvalley.foodies.', clip: true },
   { by: 'feel.her.vibe', place: 'Blue Pagoda', city: 'San Jose', brand: 'b_bluepagoda', reel: reel('DgEA16Ppy00'), credit: 'Jasmine’s review of Blue Pagoda’s autumn crab kaiseki in San Jose, posted by @feel.her.vibe.', clip: true },
   { by: 'charweeezy', place: 'Ox & Tiger', city: 'San Francisco', brand: 'b_oxandtiger', reel: reel('DgbVZQqgl46'), credit: 'A seasonal Filipino-Japanese tasting menu at Ox & Tiger, reviewed by @charweeezy.', clip: true },
+  // Batch 147.
+  { by: 'cestalmoco', place: 'Wagyu Factory — Oakland', city: 'Oakland', brand: 'b_wagyufactoryoakland', reel: reel('DgjfgJgIpw-'), credit: 'Wagyu barbecue and hot pot at the Oakland location, reviewed by @cestalmoco.', clip: true },
+  { by: 'hotpa', place: 'Stan’s Donut Shop', city: 'Santa Clara', brand: 'b_stansdonutshop', reel: reel('DgifzIjyiu7'), credit: 'Blueberry buttermilk at Stan’s Donut Shop in Santa Clara, reviewed by @hotpa. Check the shop for its daily flavor.', clip: true },
 ]
 
 /*

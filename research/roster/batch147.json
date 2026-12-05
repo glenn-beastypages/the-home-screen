@@ -1,0 +1,54 @@
+{
+  "previousCutoffRow": 255724,
+  "lastGlennRow": 255748,
+  "cutoffRow": 255748,
+  "posts": [
+    {
+      "code": "DgjfgJgIpw-",
+      "by": "cestalmoco",
+      "postingAccount": "cestalmoco",
+      "place": "Wagyu Factory — Oakland",
+      "brand": "b_wagyufactoryoakland",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DgjfgJgIpw-/",
+      "asset": "/clips/review-DgjfgJgIpw-.mp4",
+      "poster": "/clips/review-DgjfgJgIpw--poster.webp",
+      "messageRow": 255744,
+      "postedDate": "20261205",
+      "credit": "Wagyu barbecue and hot pot at the Oakland location, reviewed by @cestalmoco.",
+      "excerpt": "8s-23s of 38s -> 2472KB"
+    },
+    {
+      "code": "DgifzIjyiu7",
+      "by": "hotpa",
+      "postingAccount": "hotpa",
+      "place": "Stan’s Donut Shop",
+      "brand": "b_stansdonutshop",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DgifzIjyiu7/",
+      "asset": "/clips/review-DgifzIjyiu7.mp4",
+      "poster": "/clips/review-DgifzIjyiu7-poster.webp",
+      "messageRow": 255747,
+      "postedDate": "20261204",
+      "credit": "Blueberry buttermilk at Stan’s Donut Shop in Santa Clara, reviewed by @hotpa. Check the shop for its daily flavor.",
+      "excerpt": "0s-15s of 33s -> 2258KB"
+    }
+  ],
+  "placements": {},
+  "listings": {},
+  "artworkDispositions": [],
+  "backgroundChecks": {
+    "b_wagyufactoryoakland": "/clips/review-DgEfcA7nO2a.mp4",
+    "b_stansdonutshop": "/clips/stans-donut-shop.mp4"
+  },
+  "menus": {},
+  "linkedPanels": [],
+  "discoveryChecks": [],
+  "ranks": {},
+  "attachmentLedger": {},
+  "sourceDecisions": [
+    "Glenn sent both reels after Batch 146 had been pushed. The two clips use existing business and creator pages.",
+    "The Oakland restaurant is the Wagyu Factory at 528 34th Street. Stan’s offers blueberry buttermilk on a rotating schedule, so the clip credits the actual flavor shown without promising availability."
+  ],
+  "goodsDescriptionSize": "15px"
+}
