@@ -1435,4 +1435,6 @@ export const ADDED_ON: Record<string, string> = {
   b_siamstationfremont: '2026-12-04',
   // Batch 144.
   b_muukata6395: '2026-12-04',
+  // Batch 145.
+  b_foodiefeelhervibe: '2026-12-04',
 }

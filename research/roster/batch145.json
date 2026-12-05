@@ -1,0 +1,104 @@
+{
+  "previousCutoffRow": 255626,
+  "lastGlennRow": 255668,
+  "cutoffRow": 255668,
+  "posts": [
+    {
+      "code": "DggmoNPBhIq",
+      "by": "travelwtiff",
+      "postingAccount": "travelwtiff",
+      "brand": "b_bluepagoda",
+      "place": "Blue Pagoda",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DggmoNPBhIq/",
+      "asset": "/clips/review-DggmoNPBhIq.mp4",
+      "poster": "/clips/review-DggmoNPBhIq-poster.webp",
+      "messageRow": 255660,
+      "credit": "Blue Pagoda’s November crab kaiseki dinner in San Jose, filmed by @travelwtiff.",
+      "postedDate": "20261204",
+      "excerpt": "3s-18s of 20s -> 2438KB"
+    },
+    {
+      "code": "DgL9NwNIkcX",
+      "by": "siliconvalley.foodies",
+      "postingAccount": "siliconvalley.foodies",
+      "brand": "b_bluepagoda",
+      "place": "Blue Pagoda",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DgL9NwNIkcX/",
+      "asset": "/clips/review-DgL9NwNIkcX.mp4",
+      "poster": "/clips/review-DgL9NwNIkcX-poster.webp",
+      "messageRow": 255662,
+      "credit": "Blue Pagoda’s November crab kaiseki in San Jose, covered by @siliconvalley.foodies.",
+      "postedDate": "20261126",
+      "excerpt": "0s-15s of 15s -> 2560KB"
+    },
+    {
+      "code": "DgEA16Ppy00",
+      "by": "feel.her.vibe",
+      "postingAccount": "feel.her.vibe",
+      "brand": "b_bluepagoda",
+      "place": "Blue Pagoda",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DgEA16Ppy00/",
+      "asset": "/clips/review-DgEA16Ppy00.mp4",
+      "poster": "/clips/review-DgEA16Ppy00-poster.webp",
+      "messageRow": 255665,
+      "credit": "Jasmine’s review of Blue Pagoda’s autumn crab kaiseki in San Jose, posted by @feel.her.vibe.",
+      "postedDate": "20261122",
+      "excerpt": "8s-23s of 52s -> 1542KB"
+    },
+    {
+      "code": "DgbVZQqgl46",
+      "by": "charweeezy",
+      "postingAccount": "charweeezy",
+      "brand": "b_oxandtiger",
+      "place": "Ox & Tiger",
+      "clip": "creator",
+      "reel": "https://www.instagram.com/reel/DgbVZQqgl46/",
+      "asset": "/clips/review-DgbVZQqgl46.mp4",
+      "poster": "/clips/review-DgbVZQqgl46-poster.webp",
+      "messageRow": 255667,
+      "credit": "A seasonal Filipino-Japanese tasting menu at Ox & Tiger, reviewed by @charweeezy.",
+      "postedDate": "20261202",
+      "excerpt": "20s-35s of 85s -> 1784KB"
+    }
+  ],
+  "placements": {
+    "beasty-foodies2-427": "b_foodiefeelhervibe"
+  },
+  "listings": {
+    "b_foodiefeelhervibe": {
+      "name": "Jasmine · Feel Her Vibe",
+      "city": "BEASTY",
+      "cityPage": "More influencers"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_foodiefeelhervibe",
+      "asset": "/icons/foodie-feel-her-vibe-v145.webp",
+      "attachment": "IMG_2046",
+      "source": "https://www.instagram.com/feel.her.vibe/",
+      "disposition": "Matched the supplied portrait with the official profile image. Preserved the sharper image inside the circle and the matching original image in the corners. Inspected at full and 72px tile sizes."
+    }
+  ],
+  "backgroundChecks": {
+    "b_bluepagoda": "/clips/blue-pagoda.mp4"
+  },
+  "menus": {},
+  "linkedPanels": [],
+  "discoveryChecks": [],
+  "ranks": {
+    "feel.her.vibe": "Heavy Hitter"
+  },
+  "attachmentLedger": {
+    "IMG_2046": "Matched the supplied portrait to Jasmine of @feel.her.vibe."
+  },
+  "sourceDecisions": [
+    "All four excerpts link between the original posting-account profile and the existing restaurant page, with one copy in the Watch feed.",
+    "The Blue Pagoda clips cover its November crab kaiseki. References to other events remain part of the original posts and are not added as menu items or offers.",
+    "Added Jasmine in More influencers and recorded Glenn’s Heavy Hitter tag in the intake ledger. All existing placements, including the first Foodies page, are preserved."
+  ],
+  "goodsDescriptionSize": "15px"
+}

@@ -1576,4 +1576,6 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'west-oakland': -0.1836,
   // Batch 144.
   'muu-ka-ta-6395-v144': 0.8025,
+  // Batch 145.
+  'foodie-feel-her-vibe-v145': 0.0754,
 }

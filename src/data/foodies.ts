@@ -2213,6 +2213,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   // Batch 143.
   { handle: 'connieeatscali', name: 'Connie Eats Cali', label: 'Connie Eats Cali', instagram: 'connieeatscali', icon: 'foodie-connie-eats-cali-v143' },
   { handle: 'foodnboba', name: 'Lynne · Food n Boba', label: 'Food n Boba', instagram: 'foodnboba', icon: 'foodie-foodnboba-v143' },
+  // Batch 145.
+  { handle: 'feel.her.vibe', name: 'Jasmine · Feel Her Vibe', label: 'Feel Her Vibe', instagram: 'feel.her.vibe', icon: 'foodie-feel-her-vibe-v145' },
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3404,6 +3406,11 @@ export const OTHER_REVIEWS: OtherReview[] = [
   { by: 'thesnobbiefoodie', place: 'Siam Station — Fremont', city: 'Fremont', brand: 'b_siamstationfremont', reel: reel('Dgd3kUYJe_o'), credit: 'Fremont opening visit by @thesnobbiefoodie. Check Siam Station for current offers.', clip: true },
   // Batch 144.
   { by: 'areweeatingyet', place: 'Ruay Mitr Chicken & Rice', city: 'San Francisco', brand: 'b_ruaymitr', reel: reel('Dgdr3O0PN1d'), credit: 'Thai chicken and rice at Ruay Mitr in San Francisco, reviewed by @areweeatingyet.', clip: true },
+  // Batch 145.
+  { by: 'travelwtiff', place: 'Blue Pagoda', city: 'San Jose', brand: 'b_bluepagoda', reel: reel('DggmoNPBhIq'), credit: 'Blue Pagoda’s November crab kaiseki dinner in San Jose, filmed by @travelwtiff.', clip: true },
+  { by: 'siliconvalley.foodies', place: 'Blue Pagoda', city: 'San Jose', brand: 'b_bluepagoda', reel: reel('DgL9NwNIkcX'), credit: 'Blue Pagoda’s November crab kaiseki in San Jose, covered by @siliconvalley.foodies.', clip: true },
+  { by: 'feel.her.vibe', place: 'Blue Pagoda', city: 'San Jose', brand: 'b_bluepagoda', reel: reel('DgEA16Ppy00'), credit: 'Jasmine’s review of Blue Pagoda’s autumn crab kaiseki in San Jose, posted by @feel.her.vibe.', clip: true },
+  { by: 'charweeezy', place: 'Ox & Tiger', city: 'San Francisco', brand: 'b_oxandtiger', reel: reel('DgbVZQqgl46'), credit: 'A seasonal Filipino-Japanese tasting menu at Ox & Tiger, reviewed by @charweeezy.', clip: true },
 ]
 
 /*

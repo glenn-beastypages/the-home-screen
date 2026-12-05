@@ -3056,4 +3056,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   // Batch 144.
   'san-francisco-goods2-110': 'b_muukata6395',
   'beasty-thai2-5': 'b_muukata6395',
+  // Batch 145.
+  'beasty-foodies2-427': 'b_foodiefeelhervibe',
 }

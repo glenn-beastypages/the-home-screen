@@ -1622,3 +1622,12 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | Local file | Original post | Credit and excerpt |
 | --- | --- | --- |
 | `review-Dgdr3O0PN1d.mp4` | [Original](https://www.instagram.com/reel/Dgdr3O0PN1d/) | Thai chicken and rice at Ruay Mitr in San Francisco, reviewed by @areweeatingyet. 1s-16s |
+
+### Batch 145
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DggmoNPBhIq.mp4` | [Original](https://www.instagram.com/reel/DggmoNPBhIq/) | Blue Pagoda’s November crab kaiseki dinner in San Jose, filmed by @travelwtiff. 3s-18s |
+| `review-DgL9NwNIkcX.mp4` | [Original](https://www.instagram.com/reel/DgL9NwNIkcX/) | Blue Pagoda’s November crab kaiseki in San Jose, covered by @siliconvalley.foodies. 0s-15s |
+| `review-DgEA16Ppy00.mp4` | [Original](https://www.instagram.com/reel/DgEA16Ppy00/) | Jasmine’s review of Blue Pagoda’s autumn crab kaiseki in San Jose, posted by @feel.her.vibe. 8s-23s |
+| `review-DgbVZQqgl46.mp4` | [Original](https://www.instagram.com/reel/DgbVZQqgl46/) | A seasonal Filipino-Japanese tasting menu at Ox & Tiger, reviewed by @charweeezy. 20s-35s |
