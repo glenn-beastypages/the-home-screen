@@ -3058,4 +3058,10 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-thai2-5': 'b_muukata6395',
   // Batch 145.
   'beasty-foodies2-427': 'b_foodiefeelhervibe',
+  // Batch 146.
+  'san-francisco-sweets-19': 'b_diaryofmatcha',
+  'beasty-matcha-15': 'b_diaryofmatcha',
+  'beasty-coffee2-6': 'b_diaryofmatcha',
+  'berkeley-goods2-27': 'b_gustobaracouscous',
+  'beasty-mediterranean-1': 'b_gustobaracouscous',
 }

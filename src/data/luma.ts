@@ -1578,4 +1578,7 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'muu-ka-ta-6395-v144': 0.8025,
   // Batch 145.
   'foodie-feel-her-vibe-v145': 0.0754,
+  // Batch 146.
+  'diary-of-matcha-v146': 0.0839,
+  'gusto-bar-a-couscous-v146': 0.1845,
 }

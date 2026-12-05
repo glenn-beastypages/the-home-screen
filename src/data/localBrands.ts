@@ -100453,4 +100453,65 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  // Batch 146.
+  {
+    "slug": "diary-of-matcha",
+    "name": "Diary of Matcha",
+    "label": "Diary of Matcha",
+    "cuisine": "Matcha and Vietnamese coffee",
+    "tagline": "Hand-whisked Japanese matcha and Vietnamese coffee near Union Square.",
+    "color": "#193923",
+    "icon": "diary-of-matcha-v146",
+    "prep": 0,
+    "category": "Matcha",
+    "items": [],
+    "address": "214 Sutter St, San Francisco, CA 94108",
+    "phone": "(650) 273-2678",
+    "email": "diaryofmatchaca@gmail.com",
+    "instagram": "diaryofmatcha.sf",
+    "needsSite": true,
+    "contactOnly": "Check Instagram for the current drink lineup."
+  },
+  {
+    "slug": "gusto-bar-a-couscous",
+    "name": "Gusto Bar à Couscous",
+    "label": "Gusto",
+    "cuisine": "Algerian and Mediterranean food",
+    "tagline": "Algerian couscous, shawarma and charcoal-grilled kebabs on Shattuck Avenue.",
+    "color": "#1c1510",
+    "icon": "gusto-bar-a-couscous-v146",
+    "prep": 0,
+    "category": "Mediterranean",
+    "items": [],
+    "address": "1986 Shattuck Ave, Berkeley, CA 94704",
+    "phone": "(510) 977-2477",
+    "hours": "Mon 11am–8pm, Tue–Thu 11am–9pm, Fri 11am–10pm, Sat–Sun 11am–9pm",
+    "email": "gustofood26@gmail.com",
+    "instagram": "gusto_berkeley",
+    "site": "https://www.gustoberekeley.com/",
+    "siteNote": "Visit Gusto Bar à Couscous",
+    "orderUrl": "https://www.gustoberekeley.com/order/berkeley",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "See the official menu",
+            "href": "https://www.gustoberekeley.com/menu"
+          },
+          {
+            "label": "Order pickup or delivery",
+            "href": "https://www.gustoberekeley.com/order/berkeley"
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "src": "/clips/review-DXXeeNZklJZ.mp4",
+      "poster": "/clips/review-DXXeeNZklJZ-poster.webp",
+      "href": "https://www.instagram.com/reel/DXXeeNZklJZ/",
+      "credit": "Posted by @gusto_berkeley. Grill, couscous and shawarma at Gusto Bar à Couscous in Berkeley.",
+      "platform": "Instagram"
+    }
+  },
 ]

@@ -1,0 +1,121 @@
+{
+  "previousCutoffRow": 255668,
+  "lastGlennRow": 255724,
+  "cutoffRow": 255724,
+  "posts": [
+    {
+      "code": "DXXeeNZklJZ",
+      "by": "gusto_berkeley",
+      "postingAccount": "gusto_berkeley",
+      "brand": "b_gustobaracouscous",
+      "place": "Gusto Bar à Couscous",
+      "clip": "primary",
+      "reel": "https://www.instagram.com/reel/DXXeeNZklJZ/",
+      "asset": "/clips/review-DXXeeNZklJZ.mp4",
+      "poster": "/clips/review-DXXeeNZklJZ-poster.webp",
+      "messageRow": 255723,
+      "postedDate": "20260420",
+      "credit": "Posted by @gusto_berkeley. Grill, couscous and shawarma at Gusto Bar à Couscous in Berkeley.",
+      "excerpt": "3s-18s of 31s -> 2286KB"
+    }
+  ],
+  "listings": {
+    "b_diaryofmatcha": {
+      "name": "Diary of Matcha",
+      "city": "San Francisco",
+      "cityPage": "Sweets",
+      "tileLabel": "Diary of Matcha, no website",
+      "address": "214 Sutter St, San Francisco, CA 94108",
+      "phone": "(650) 273-2678",
+      "email": "diaryofmatchaca@gmail.com",
+      "needsSite": true,
+      "instagram": "diaryofmatcha.sf"
+    },
+    "b_gustobaracouscous": {
+      "name": "Gusto Bar à Couscous",
+      "city": "Berkeley",
+      "cityPage": "More goods",
+      "address": "1986 Shattuck Ave, Berkeley, CA 94704",
+      "phone": "(510) 977-2477",
+      "hours": "Mon 11am–8pm, Tue–Thu 11am–9pm, Fri 11am–10pm, Sat–Sun 11am–9pm",
+      "site": "https://www.gustoberekeley.com/"
+    }
+  },
+  "placements": {
+    "san-francisco-sweets-19": "b_diaryofmatcha",
+    "beasty-matcha-15": "b_diaryofmatcha",
+    "beasty-coffee2-6": "b_diaryofmatcha",
+    "berkeley-goods2-27": "b_gustobaracouscous",
+    "beasty-mediterranean-1": "b_gustobaracouscous"
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_diaryofmatcha",
+      "asset": "/icons/diary-of-matcha-v146.webp",
+      "attachment": "IMG_2050",
+      "source": "https://www.instagram.com/diaryofmatcha.sf/",
+      "disposition": "Used the sharp supplied green wordmark. Matched it to the official avatar, trimmed the black letterbox and kept the lettering and illustration inside the phone tile."
+    },
+    {
+      "profilePage": "b_gustobaracouscous",
+      "asset": "/icons/gusto-bar-a-couscous-v146.webp",
+      "attachment": "IMG_2056",
+      "source": "https://www.gustoberekeley.com/",
+      "officialAsset": "https://static.trybytes.ai/assistant-assets/brand/69fbd40407f660648dfffeec/edit-2744744163e7-0.png",
+      "disposition": "Used the sharper official transparent crest, which matches Glenn’s image. Preserved the dark background and full Gusto Bar à Couscous mark without Photos interface elements."
+    }
+  ],
+  "backgroundChecks": {
+    "b_gustobaracouscous": "/clips/review-DXXeeNZklJZ.mp4"
+  },
+  "menus": {},
+  "linkedPanels": [
+    {
+      "brand": "b_gustobaracouscous",
+      "heading": "Menu and ordering",
+      "href": "https://www.gustoberekeley.com/menu"
+    },
+    {
+      "brand": "b_gustobaracouscous",
+      "heading": "Menu and ordering",
+      "href": "https://www.gustoberekeley.com/order/berkeley"
+    }
+  ],
+  "discoveryChecks": [
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Matcha",
+      "page": "Matcha",
+      "id": "b_diaryofmatcha"
+    },
+    {
+      "group": "Categories",
+      "entry": "BEASTY • More cafes",
+      "page": "More cafes",
+      "id": "b_diaryofmatcha"
+    },
+    {
+      "group": "Categories",
+      "entry": "BEASTY • Mediterranean",
+      "page": "Mediterranean",
+      "id": "b_gustobaracouscous"
+    }
+  ],
+  "ranks": {},
+  "attachmentLedger": {
+    "IMG_2047": "Confirmed the Diary of Matcha handle and Sutter Street address.",
+    "IMG_2048": "Confirmed the café phone and email.",
+    "IMG_2050": "Used the full Diary of Matcha logo.",
+    "IMG_2052": "Confirmed the current Gusto account, street address and working website.",
+    "IMG_2053": "Confirmed Gusto’s current phone and public business email.",
+    "IMG_2056": "Matched the Gusto crest to the official high-resolution artwork."
+  },
+  "sourceDecisions": [
+    "Glenn requested San Francisco Sweets, Matcha, and Cafe. The café is in San Francisco Sweets and Matcha, and takes the first free More cafes seat because Coffee/teas is full.",
+    "The café is a website prospect. The customer page links to its working official Instagram and shows its public contacts.",
+    "Gusto’s Mediterranean city seat is occupied, so it was placed on Berkeley More goods. It also appears in the Mediterranean category.",
+    "Gusto uses its linked current website, where the address and phone agree with its Instagram. Menu and pickup or delivery links open the direct provider pages.",
+    "The video was posted by the restaurant. Its excerpt is the original credited feature on Gusto and appears once in Watch."
+  ],
+  "goodsDescriptionSize": "15px"
+}

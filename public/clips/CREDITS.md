@@ -1631,3 +1631,9 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DgL9NwNIkcX.mp4` | [Original](https://www.instagram.com/reel/DgL9NwNIkcX/) | Blue Pagoda’s November crab kaiseki in San Jose, covered by @siliconvalley.foodies. 0s-15s |
 | `review-DgEA16Ppy00.mp4` | [Original](https://www.instagram.com/reel/DgEA16Ppy00/) | Jasmine’s review of Blue Pagoda’s autumn crab kaiseki in San Jose, posted by @feel.her.vibe. 8s-23s |
 | `review-DgbVZQqgl46.mp4` | [Original](https://www.instagram.com/reel/DgbVZQqgl46/) | A seasonal Filipino-Japanese tasting menu at Ox & Tiger, reviewed by @charweeezy. 20s-35s |
+
+### Batch 146
+
+| Local file | Original post | Credit and excerpt |
+| --- | --- | --- |
+| `review-DXXeeNZklJZ.mp4` | [Original](https://www.instagram.com/reel/DXXeeNZklJZ/) | Posted by @gusto_berkeley. Grill, couscous and shawarma at Gusto Bar à Couscous in Berkeley. 3s-18s |
