@@ -7,3 +7,11 @@ Glenn’s messages after row 255748 through row 256088 supplied 14 business entr
 - The Crab Bay clips retain the original filmmakers and the posting accounts. Johana’s clip shows the Supreme Crab storefront in San Jose. The CaliKid and Bibim Grill clips are associated with their creators without assigning a specific storefront.
 - The Hangar has a Livermore tile and the first place on More bars and pubs. The original Bar/Lounge/Pub page stays full.
 - The IMG_2180 portrait has no confirmed account or review. The Brew & Banh Mi posts carry their confirmed posting-account credit. Batch intake records the attachments that could not be paired.
+
+## Release verification
+
+The exact Render revision passed both public health checks. Live Chrome played all 82 included videos, and iPhone WebKit played a representative selection. Both browsers opened all 14 business pages and enlarged their logos, followed the Glen Cove and Mimi tiles, verified creator credits and original links, and opened a BSTY Goods listing. All 208 published media and artwork files matched the release. A local signed-in Chrome session played the credited Kiin D Thai review in Watch.
+
+The catalog audit reports the same 18 film-count errors as the preceding main revision.
+
+[Live verification record](../research/roster/b148-live-verification.json)

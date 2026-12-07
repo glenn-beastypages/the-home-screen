@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-12-07T22:01:28.939157+00:00",
+  "releaseCommit": "278d6bd7f84cd0ddf1c16fa50e1fcbe6dc10b32d",
+  "renderDeploy": "dep-dcbice8jo6nc73c1h1o0",
+  "lastGlennRow": 256088,
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-B-lm0eix.js": "d2ebcc1df12558742c1b077340777fa74f674a9d00ca22eaa2adfbfeae23c412",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "Chrome": {
+    "clipsPlayed": 82,
+    "businessBackgroundsPlayed": 4,
+    "listingsAndLogosOpened": 14,
+    "creatorToBusinessLinks": 3,
+    "creatorOnlyReviewOriginalLink": true,
+    "glenCoveCityTileOpened": true,
+    "mimiFrontPageTileOpened": true,
+    "hangarCategoryTileOpened": true,
+    "goodsListingOpened": true,
+    "signedOutWatchPrompt": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 58,
+    "businessBackgroundsPlayed": 4,
+    "listingsAndLogosOpened": 14,
+    "creatorToBusinessLinks": 3,
+    "creatorOnlyReviewOriginalLink": true,
+    "glenCoveCityTileOpened": true,
+    "mimiFrontPageTileOpened": true,
+    "hangarCategoryTileOpened": true,
+    "goodsListingOpened": true,
+    "signedOutWatchPrompt": false
+  },
+  "existingDirectorySeatsPreserved": 2619,
+  "addedDirectorySeats": 58,
+  "requestedSeatReplacements": 3,
+  "mediaAndArtworkHashesMatched": 208,
+  "localChromeWatchClipsPlayed": [
+    "/clips/review-DgIbUr_uRF1.mp4"
+  ],
+  "dataAudit": "Same 18 existing film count errors as the pre-release main branch."
+}
