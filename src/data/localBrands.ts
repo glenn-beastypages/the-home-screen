@@ -97103,16 +97103,18 @@ export const LOCAL_SEED: LocalSeed[] = [
     "cuisine": "Louisiana-style seafood boil and crab",
     "category": "Seafood boil",
     "color": "#C93625",
-    "icon": "oh-crab-oakland-v123",
+    "icon": "oh-crab-oakland-v148",
     "prep": 0,
+    "clip": {"src": "/clips/review-Df-NEvAhSGE.mp4", "poster": "/clips/review-Df-NEvAhSGE-poster.webp", "href": "https://www.instagram.com/reel/Df-NEvAhSGE/", "credit": "November opening promotion by @ohcrab_seafoodboil. The offer has ended.", "platform": "Instagram"},
     "items": [],
     "address": "4869 Telegraph Ave, Oakland, CA 94609",
     "phone": "(510) 654-2000",
-    "hours": "Sun–Thu 4–10pm, Fri–Sat 4–11pm",
+    "email": "donghyuk@omchospitality.com",
+    "hours": "Mon–Fri 4–10pm, Sat–Sun noon–10pm",
     "tagline": "Seafood by the pound, with a choice of sauce and heat, on Telegraph Avenue in Temescal.",
     "site": "https://oh-crab.com/",
     "siteCta": "See the seafood menu",
-    "instagram": "https://www.instagram.com/ohcrab_seafoodboil/",
+    "instagram": "ohcrab_seafoodboil",
     "contactOnly": "Seafood follows market pricing. Ask the restaurant for current prices and availability.",
     "panels": [
       {
@@ -100513,5 +100515,297 @@ export const LOCAL_SEED: LocalSeed[] = [
       "credit": "Posted by @gusto_berkeley. Grill, couscous and shawarma at Gusto Bar à Couscous in Berkeley.",
       "platform": "Instagram"
     }
+  },
+  // Batch 148.
+  {
+    "slug": "the-hangar-sfo",
+    "name": "The Hangar SFO",
+    "label": "The Hangar",
+    "instagram": "thehangarsfo",
+    "address": "4581 Livermore Outlets Dr, Livermore, CA 94551",
+    "cuisine": "Bar and pub",
+    "category": "Bar/Lounge/Pub",
+    "tagline": "Beer, wine and pub food at the Livermore outlets.",
+    "color": "#000000",
+    "icon": "the-hangar-sfo-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://thehangarsfo.com/",
+    "phone": "(925) 579-2443",
+    "email": "DNHpour@gmail.com",
+    "siteCta": "Visit The Hangar",
+    "contactOnly": "Check the Hangar’s website for the current menu and events."
+  },
+  {
+    "slug": "kasama-ca-phe",
+    "name": "Kasama Cà Phê",
+    "label": "Kasama Cà Phê",
+    "instagram": "kasamacaphe",
+    "address": "130 Stockton Ave, San Jose, CA 95126",
+    "cuisine": "Vietnamese cafe",
+    "category": "Café",
+    "tagline": "Vietnamese coffee and pastries on Stockton Avenue.",
+    "color": "#1b1b19",
+    "icon": "kasama-ca-phe-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://www.kasamacaphe.com/",
+    "email": "hello@kasamacaphe.com",
+    "hours": "Mon–Fri 8am–4pm, Sat–Sun 8am–5pm",
+    "siteCta": "Visit Kasama Cà Phê",
+    "contactOnly": "See Kasama’s website for the current drink and pastry menu."
+  },
+  {
+    "slug": "grace-n-grub",
+    "name": "Grace N’ Grub",
+    "label": "Grace N’ Grub",
+    "instagram": "gracengrub_",
+    "address": "2515 Somersville Rd, Antioch, CA 94509",
+    "cuisine": "Smash burgers and wings",
+    "category": "Burgers",
+    "tagline": "A smash burger pop-up with wings and loaded fries in Antioch.",
+    "color": "#000000",
+    "icon": "grace-n-grub-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://www.gracengrub.com/",
+    "siteCta": "See upcoming pop-ups",
+    "contactOnly": "Check the website for the next service time and location."
+  },
+  {
+    "slug": "robu-coffee",
+    "name": "ROBU Coffee",
+    "label": "ROBU Coffee",
+    "instagram": "robu.coffee",
+    "address": "1980 W El Camino Real, Mountain View, CA 94040",
+    "cuisine": "Coffee and Japanese sandos",
+    "category": "Café",
+    "tagline": "Vietnamese coffee, matcha and Japanese fruit sandos.",
+    "color": "#faf1e8",
+    "icon": "robu-coffee-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://robucoffee.com/",
+    "siteCta": "See the official menu",
+    "phone": "(650) 254-3744",
+    "email": "info@robucoffee.com",
+    "hours": "Mon–Fri 7:30am–4pm, Sat–Sun 8:30am–5pm",
+    "orderUrl": "https://order.online/store/-31825479/?pickup=true",
+    "contactOnly": "Check ROBU’s menu for current drinks and sandos.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "View the official menu",
+            "href": "https://robucoffee.com/menu"
+          },
+          {
+            "label": "Order pickup",
+            "href": "https://order.online/store/-31825479/?pickup=true"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shabu-shabu-kiwami",
+    "name": "Shabu Shabu Kiwami",
+    "label": "Shabu Kiwami",
+    "instagram": "shabukiwami",
+    "address": "79 S Abbott Ave, Milpitas, CA 95035",
+    "cuisine": "All-you-can-eat Japanese hot pot",
+    "category": "AYCE",
+    "tagline": "Japanese shabu-shabu with your choice of broth and meat.",
+    "color": "#181818",
+    "icon": "shabu-shabu-kiwami-v148",
+    "prep": 0,
+    "items": [],
+    "needsSite": true,
+    "phone": "(669) 284-6168",
+    "contactOnly": "Call for current hours and hot pot options."
+  },
+  {
+    "slug": "melt-me-creamery",
+    "name": "Melt Me Creamery",
+    "label": "Melt Me",
+    "instagram": "meltme.creamery",
+    "address": "1918 Martin Luther King Jr Way, Berkeley, CA 94704",
+    "cuisine": "Ice cream and desserts",
+    "category": "Ice Cream",
+    "tagline": "Small-batch ice cream with rotating flavors in Berkeley.",
+    "color": "#f2dce2",
+    "icon": "melt-me-creamery-v148",
+    "prep": 0,
+    "items": [],
+    "needsSite": true,
+    "phone": "(510) 936-6456",
+    "email": "meltme.creamery@gmail.com",
+    "contactOnly": "See Instagram for current flavors and hours."
+  },
+  {
+    "slug": "kiin-d-thai",
+    "name": "Kiin D Thai",
+    "label": "Kiin D Thai",
+    "instagram": "kiindthai",
+    "address": "1989 Peabody Rd, Unit 9, Vacaville, CA 95687",
+    "cuisine": "Thai restaurant",
+    "category": "Thai",
+    "tagline": "Thai curries, noodles and rice dishes on Peabody Road.",
+    "color": "#104536",
+    "icon": "kiin-d-thai-v148",
+    "prep": 0,
+    "items": [],
+    "needsSite": true,
+    "phone": "(707) 956-2469",
+    "email": "kiindvacaville@gmail.com",
+    "contactOnly": "Call for today’s menu or order delivery.",
+    "orderUrl": "https://www.ubereats.com/store/kiindthai/xOaGQ-zoT_aQDEHSPS0waw"
+  },
+  {
+    "slug": "poke-hana-brentwood",
+    "name": "Poké Hana",
+    "label": "Poké Hana",
+    "instagram": "pokehanabrentwood",
+    "address": "2440 Sand Creek Rd, Suite E10, Brentwood, CA 94513",
+    "cuisine": "Poke bowls",
+    "category": "Poke",
+    "tagline": "Build a poke bowl at the Streets of Brentwood.",
+    "color": "#083b2a",
+    "icon": "poke-hana-brentwood-v148",
+    "prep": 0,
+    "items": [],
+    "needsSite": true,
+    "phone": "(925) 420-3994",
+    "hours": "Daily 11am–9pm",
+    "contactOnly": "Call for pickup or see Instagram for updates."
+  },
+  {
+    "slug": "town-biscuits",
+    "name": "Town Biscuits",
+    "label": "Town Biscuits",
+    "instagram": "townbiscuits",
+    "address": "434 25th St, Oakland, CA 94612",
+    "cuisine": "Breakfast biscuits",
+    "category": "Breakfast/Diner",
+    "tagline": "Buttermilk biscuits, breakfast sandwiches and sausage gravy in Oakland.",
+    "color": "#f9de7d",
+    "icon": "town-biscuits-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://townbiscuits.com/",
+    "siteCta": "Visit Town Biscuits",
+    "orderUrl": "https://townbiscuits.square.site/",
+    "contactOnly": "See the current menu and pickup options.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "Menu and pickup",
+            "href": "https://townbiscuits.square.site/"
+          }
+        ]
+      }
+    ],
+    "clip": {
+      "src": "/clips/review-DfKZDIIxBzU.mp4",
+      "poster": "/clips/review-DfKZDIIxBzU-poster.webp",
+      "href": "https://www.instagram.com/reel/DfKZDIIxBzU/",
+      "credit": "Halloween breakfast clip posted by @townbiscuits in Oakland.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "daikon-korean-bbq-vallejo",
+    "name": "Daikon Korean BBQ",
+    "label": "Daikon BBQ",
+    "instagram": "daikonvallejo",
+    "address": "124 Plaza Dr, Vallejo, CA 94591",
+    "cuisine": "All-you-can-eat Korean BBQ",
+    "category": "Korean",
+    "tagline": "Tabletop Korean barbecue with an all-you-can-eat menu.",
+    "color": "#000000",
+    "icon": "daikon-korean-bbq-vallejo-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://www.daikonvallejo.com/",
+    "siteCta": "See the official menu",
+    "phone": "(707) 266-7799",
+    "hours": "Sun–Thu 11:30am–10pm, Fri–Sat 11:30am–11pm",
+    "contactOnly": "See Daikon’s website for current menus and prices."
+  },
+  {
+    "slug": "babs-delta-diner-glen-cove",
+    "name": "Babs Delta Diner — Glen Cove",
+    "label": "Babs Glen Cove",
+    "instagram": "babsglencove",
+    "address": "134 Robles Way, Vallejo, CA 94591",
+    "cuisine": "Homestyle breakfast and brunch",
+    "category": "Breakfast/Diner",
+    "tagline": "Waffles, loco moco and diner breakfasts in Glen Cove.",
+    "color": "#ffffff",
+    "icon": "babs-delta-diner-glen-cove-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://babsdinerglencove.menu11.com/",
+    "siteCta": "See the Glen Cove menu",
+    "phone": "(707) 980-6353",
+    "orderUrl": "https://babsdinerglencove.menu11.com/",
+    "contactOnly": "For current hours and pickup, use the Glen Cove menu or call this location."
+  },
+  {
+    "slug": "toyitos-mini-bites",
+    "name": "Toyitos Mini Bites",
+    "label": "Toyitos",
+    "instagram": "toyitosminibites",
+    "address": "250 San Leandro Blvd, San Leandro, CA 94577",
+    "cuisine": "Mini pancakes and frozen treats",
+    "category": "Sweets",
+    "tagline": "Mini pancakes, chocobananos and other sweets for pickup.",
+    "color": "#f3f3f3",
+    "icon": "toyitos-mini-bites-v148",
+    "prep": 0,
+    "items": [],
+    "needsSite": true,
+    "contactOnly": "Check Instagram for pickup instructions and the current menu.",
+    "clip": {
+      "src": "/clips/review-Dgnx6vitTLs.mp4",
+      "poster": "/clips/review-Dgnx6vitTLs-poster.webp",
+      "href": "https://www.instagram.com/reel/Dgnx6vitTLs/",
+      "credit": "Holiday sweets in a post by @toyitosminibites at the San Leandro pickup location.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "the-crab-bay-san-jose",
+    "name": "The Crab Bay",
+    "label": "The Crab Bay",
+    "instagram": "thecrabbaysj",
+    "address": "3210 S White Rd, San Jose, CA 95148",
+    "cuisine": "Cajun seafood boil",
+    "category": "Crab/Seafood",
+    "tagline": "Cajun seafood boils, fried baskets and garlic noodles in San Jose.",
+    "color": "#134288",
+    "icon": "the-crab-bay-san-jose-v148",
+    "prep": 0,
+    "items": [],
+    "site": "https://link.eliteone.io/thecrabbaysj",
+    "siteCta": "Visit The Crab Bay",
+    "phone": "(408) 982-9999",
+    "hours": "Sun–Thu 11am–9pm, Fri–Sat 11am–10pm",
+    "orderUrl": "https://order.toasttab.com/online/thecrabbaysj",
+    "contactOnly": "See the Toast menu for current seafood prices and pickup options.",
+    "panels": [
+      {
+        "head": "Menu and ordering",
+        "links": [
+          {
+            "label": "Menu and pickup",
+            "href": "https://order.toasttab.com/online/thecrabbaysj"
+          }
+        ]
+      }
+    ]
   },
 ]

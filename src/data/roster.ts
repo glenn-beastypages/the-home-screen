@@ -1530,14 +1530,6 @@ export const ROSTER_SEED: LocalSeed[] = [
       loyalty: 'Their happy hour, every day 2-4pm: buy two, get one free on milk tea and fresh tea.',
     },
   }),
-  seed('babs-delta-diner', 'Babs Delta Diner', 'Babs Diner', 'Homestyle diner', '#8C2018', {
-    site: 'https://www.babsdeltadiner.com/',
-    logoTemplate: 'monogram', logoInitials: 'BD', logoFace: 'script',
-    address: '134 Robles Way, Vallejo',
-    contactOnly:
-      'Sent 2026-08-14 with his note that they need a website. Their own Instagram: a diner in ' +
-      'Glen Cove, rooted in Suisun, serving homestyle favourites. Nothing else is listed.',
-  }),
   seed('simply-soups', 'Simply Soups', 'Simply Soups', 'Soups and deli', '#5C1A1A', {
     site: 'https://simplysoupsandmore.com/',
     logoTemplate: 'monogram', logoInitials: 'SS', logoFace: 'slab',
@@ -2830,6 +2822,8 @@ export const ROSTER_SEED: LocalSeed[] = [
     logoTemplate: 'wordmark', logoLines: ['BREW &', 'BANH MI'], logoFace: 'slab',
     site: 'https://www.brewbanhmicafe.com/en',
     siteCta: 'See their menu',
+    clip: {"src": "/clips/review-Dggo59IyZ9W.mp4", "poster": "/clips/review-Dggo59IyZ9W-poster.webp", "href": "https://www.instagram.com/reel/Dggo59IyZ9W/", "credit": "Café overview posted by @brewbanhmicafe in Milpitas.", "platform": "Instagram"},
+    clips: [{"src": "/clips/review-Df7TH97hdrA.mp4", "poster": "/clips/review-Df7TH97hdrA-poster.webp", "href": "https://www.instagram.com/reel/Df7TH97hdrA/", "credit": "Mango, matcha and savory sticky rice in a café post by @brewbanhmicafe.", "platform": "Instagram"}, {"src": "/clips/review-DfKqZ2IOkPK.mp4", "poster": "/clips/review-DfKqZ2IOkPK-poster.webp", "href": "https://www.instagram.com/reel/DfKqZ2IOkPK/", "credit": "Bánh mì preparation in a café post by @brewbanhmicafe.", "platform": "Instagram"}],
   }),
   /* Delage, "Oakland • Goods" — sushi and omakase on 9th Street, reopening on
      16 September under Kyle Itani, on Oakland's open Sushi seat. Their menus

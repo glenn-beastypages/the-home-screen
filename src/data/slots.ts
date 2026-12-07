@@ -510,6 +510,9 @@ export const CATEGORY_OVERFLOW: SlotPage[] = [{
   /* Glenn, Nov 19: Little Lucca on BEASTY • Sandwiches, whose 24 are full; every seat there stays. */
   kind: 'sandwiches2', parent: 'sandwiches', heading: 'More sandwiches', about: 'More sandwich shops and delis', yellow: true,
   categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Sandwiches', label: 'Available' })),
+}, {
+  kind: 'bars2', parent: 'bars', heading: 'More bars and pubs', about: 'More bars, pubs and lounges', yellow: true,
+  categories: OPEN_SPOTS,
 }]
 
 /*

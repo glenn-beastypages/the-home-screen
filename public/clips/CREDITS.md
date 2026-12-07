@@ -1644,3 +1644,89 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | --- | --- | --- |
 | `review-DgjfgJgIpw-.mp4` | [Original](https://www.instagram.com/reel/DgjfgJgIpw-/) | Wagyu barbecue and hot pot at the Oakland location, reviewed by @cestalmoco. 8s-23s |
 | `review-DgifzIjyiu7.mp4` | [Original](https://www.instagram.com/reel/DgifzIjyiu7/) | Blueberry buttermilk at Stan’s Donut Shop in Santa Clara, reviewed by @hotpa. Check the shop for its daily flavor. 0s-15s |
+
+## Batch 148 · December 7, 2026
+
+| Asset | Original | Credits | Excerpt |
+|---|---|---|---|
+| `review-Dgig2jEBeuu.mp4` | [Instagram](https://www.instagram.com/reel/Dgig2jEBeuu/) | Truffle burgers reviewed by @thismajourney. The original names both East Bay locations and describes a limited-time menu. | 2s-17s of 60s -> 2127KB |
+| `review-Dggo59IyZ9W.mp4` | [Instagram](https://www.instagram.com/reel/Dggo59IyZ9W/) | Café overview posted by @brewbanhmicafe in Milpitas. | 3s-18s of 52s -> 2107KB |
+| `review-Df7TH97hdrA.mp4` | [Instagram](https://www.instagram.com/reel/Df7TH97hdrA/) | Mango, matcha and savory sticky rice in a café post by @brewbanhmicafe. | 2s-17s of 20s -> 2174KB |
+| `review-Df1graFpQLS.mp4` | [Instagram](https://www.instagram.com/reel/Df1graFpQLS/) | Review by @aymibabyeats at Brew & Banh Mi Cafe in Milpitas. | 7s-22s of 25s -> 2602KB |
+| `review-DfLgoehI0H2.mp4` | [Instagram](https://www.instagram.com/reel/DfLgoehI0H2/) | Review by @teachingwithmsyi at Brew & Banh Mi Cafe in Milpitas. | 3s-18s of 21s -> 1990KB |
+| `review-DfKqZ2IOkPK.mp4` | [Instagram](https://www.instagram.com/reel/DfKqZ2IOkPK/) | Bánh mì preparation in a café post by @brewbanhmicafe. | 3s-18s of 23s -> 2177KB |
+| `review-De9vgEPS04f.mp4` | [Instagram](https://www.instagram.com/reel/De9vgEPS04f/) | Review by @monaeatsnearby at Brew & Banh Mi Cafe in Milpitas. | 12s-27s of 100s -> 1908KB |
+| `review-DexuRJwpNWX.mp4` | [Instagram](https://www.instagram.com/reel/DexuRJwpNWX/) | Review by @singlecatm0m at Brew & Banh Mi Cafe in Milpitas. | 3s-18s of 88s -> 2201KB |
+| `review-DecQBL1pazs.mp4` | [Instagram](https://www.instagram.com/reel/DecQBL1pazs/) | Review by @hotpa at Brew & Banh Mi Cafe in Milpitas. | 6s-21s of 70s -> 1643KB |
+| `review-DeH4nOTParI.mp4` | [Instagram](https://www.instagram.com/reel/DeH4nOTParI/) | Review by @lub.to.eat at Brew & Banh Mi Cafe in Milpitas. | 0s-6s of 6s -> 1131KB |
+| `review-Dd1tuFWsRET.mp4` | [Instagram](https://www.instagram.com/reel/Dd1tuFWsRET/) | Review by @bayarea.maganda.eats at Brew & Banh Mi Cafe in Milpitas. | 0s-15s of 117s -> 1534KB |
+| `review-DdVPE0npyj0.mp4` | [Instagram](https://www.instagram.com/reel/DdVPE0npyj0/) | Review by @bayarea.foodie.adventures at Brew & Banh Mi Cafe in Milpitas. | 0s-9s of 9s -> 1371KB |
+| `review-DdFsfDTtzBy.mp4` | [Instagram](https://www.instagram.com/reel/DdFsfDTtzBy/) | Review by @kam.hayeat at Brew & Banh Mi Cafe in Milpitas. | 2s-17s of 21s -> 1568KB |
+| `review-DckYcNTCNz2.mp4` | [Instagram](https://www.instagram.com/reel/DckYcNTCNz2/) | Review by @hallojessa at Brew & Banh Mi Cafe in Milpitas. | 2s-17s of 27s -> 2319KB |
+| `review-DglZgDnCwWH.mp4` | [Instagram](https://www.instagram.com/reel/DglZgDnCwWH/) | Invited visit by @sulli_eats at Devil & Angel Desserts in Serramonte Center. | 0s-15s of 16s -> 2101KB |
+| `review-DgdmzjtKlLL.mp4` | [Instagram](https://www.instagram.com/reel/DgdmzjtKlLL/) | Filmed by @thesnacksensei and posted by @thebayarea.lifestyle for The Crab Bay in San Jose. | 43s-58s of 119s -> 2586KB |
+| `review-DX-SfXQynzU.mp4` | [Instagram](https://www.instagram.com/reel/DX-SfXQynzU/) | Grace N’ Grub’s smash burgers at Antioch’s Daily Bread Market, filmed by @jantrinanicole. | 31s-46s of 81s -> 2454KB |
+| `review-Dfc0crDBsUR.mp4` | [Instagram](https://www.instagram.com/reel/Dfc0crDBsUR/) | Wings at an earlier Grace N’ Grub pop-up, filmed by @theleia_edit. Hours and pricing shown are from the original post. | 12s-27s of 47s -> 1381KB |
+| `review-DSqvgKfkWE3.mp4` | [Instagram](https://www.instagram.com/reel/DSqvgKfkWE3/) | Review by @grubwitmike at Grace N’ Grub in Antioch. | 14s-29s of 80s -> 1896KB |
+| `review-DfPuBEigQTj.mp4` | [Instagram](https://www.instagram.com/reel/DfPuBEigQTj/) | Wings at Grace N’ Grub’s former Buchanan Road pop-up, filmed by @__tiiipppseats. Check the business for current offers. | 9s-24s of 71s -> 1018KB |
+| `review-DH4ft7NSsC3.mp4` | [Instagram](https://www.instagram.com/reel/DH4ft7NSsC3/) | Review by @chelchomps at ROBU Coffee in Mountain View. | 0s-14s of 14s -> 2119KB |
+| `review-Dbbye9UPk6g.mp4` | [Instagram](https://www.instagram.com/reel/Dbbye9UPk6g/) | A seasonal ROBU Coffee menu reviewed by @xstina.eats in Mountain View. | 0s-10s of 10s -> 1552KB |
+| `review-DgVb4K-Jt_e.mp4` | [Instagram](https://www.instagram.com/reel/DgVb4K-Jt_e/) | Review by @bennyeats.bayarea at ROBU Coffee in Mountain View. | 3s-18s of 21s -> 2218KB |
+| `review-DgjTppWSVd2.mp4` | [Instagram](https://www.instagram.com/reel/DgjTppWSVd2/) | ROBU’s seasonal drinks and sandos in Mountain View, reviewed by @summer.ishungry. | 0s-15s of 22s -> 2698KB |
+| `review-Deu4DYKhxnb.mp4` | [Instagram](https://www.instagram.com/reel/Deu4DYKhxnb/) | Review by @davefoodeats at ROBU Coffee in Mountain View. | 16s-31s of 71s -> 1871KB |
+| `review-DeH9Mx8SlkC.mp4` | [Instagram](https://www.instagram.com/reel/DeH9Mx8SlkC/) | A past fall menu at ROBU Coffee in Mountain View, reviewed by @kimjsseats. | 0s-15s of 15s -> 2822KB |
+| `review-Df3ho-mJbCB.mp4` | [Instagram](https://www.instagram.com/reel/Df3ho-mJbCB/) | Review by @nomsbykat at ROBU Coffee in Mountain View. | 0s-15s of 15s -> 1839KB |
+| `review-DLqj3fpy9jS.mp4` | [Instagram](https://www.instagram.com/reel/DLqj3fpy9jS/) | Review by @siliconvalley.foodies at ROBU Coffee in Mountain View. | 1s-13s of 13s -> 1710KB |
+| `review-DbJ74U4tW6F.mp4` | [Instagram](https://www.instagram.com/reel/DbJ74U4tW6F/) | Review by @phoebe8food at ROBU Coffee in Mountain View. | 2s-9s of 9s -> 666KB |
+| `review-DgArFlHhSae.mp4` | [Instagram](https://www.instagram.com/reel/DgArFlHhSae/) | Review by @munchingwkat at ROBU Coffee in Mountain View. | 1s-16s of 19s -> 1592KB |
+| `review-DPz61tID5qk.mp4` | [Instagram](https://www.instagram.com/reel/DPz61tID5qk/) | ROBU Coffee’s banana pudding drinks in Mountain View, reviewed by @edmunchthefoodie. | 2s-15s of 15s -> 1160KB |
+| `review-DIiGZ6Jxujy.mp4` | [Instagram](https://www.instagram.com/reel/DIiGZ6Jxujy/) | Review by @nomswithkels at ROBU Coffee in Mountain View. | 2s-8s of 8s -> 820KB |
+| `review-DPhrvVDEhCD.mp4` | [Instagram](https://www.instagram.com/reel/DPhrvVDEhCD/) | Review by @californiacalories at ROBU Coffee in Mountain View. | 0s-15s of 25s -> 1897KB |
+| `review-DSk6ZBnknON.mp4` | [Instagram](https://www.instagram.com/reel/DSk6ZBnknON/) | Holiday flavors at Melt Me Creamery in Berkeley, reviewed by @anaisfelt. Flavors rotate. | 36s-51s of 63s -> 2607KB |
+| `review-Df_tOXKMC62.mp4` | [Instagram](https://www.instagram.com/reel/Df_tOXKMC62/) | Invited visit by @there.is.will at Bonbon Matcha in Cupertino. The opening offer in the original post has ended. | 1s-16s of 32s -> 1290KB |
+| `review-DgQiRF2yP9J.mp4` | [Instagram](https://www.instagram.com/reel/DgQiRF2yP9J/) | Review by @munchingwkat at Shish Grill in San Ramon. | 5s-20s of 43s -> 1861KB |
+| `review-DgnzqKgBE6X.mp4` | [Instagram](https://www.instagram.com/reel/DgnzqKgBE6X/) | Review by @eatwithmichie at OH CRAB! in Oakland. | 1s-16s of 42s -> 2279KB |
+| `review-DgbP5hiherg.mp4` | [Instagram](https://www.instagram.com/reel/DgbP5hiherg/) | Seafood boil at OH CRAB! in Oakland, reviewed by @itsjackandannie. | 9s-24s of 60s -> 2199KB |
+| `review-Df-NEvAhSGE.mp4` | [Instagram](https://www.instagram.com/reel/Df-NEvAhSGE/) | November opening promotion by @ohcrab_seafoodboil. The offer has ended. | 0s-7s of 7s -> 734KB |
+| `review-DgfneNsvdWi.mp4` | [Instagram](https://www.instagram.com/reel/DgfneNsvdWi/) | Filmed by @ivkicks and posted by @thecrabbaysj at The Crab Bay in San Jose. | 34s-49s of 93s -> 1577KB |
+| `review-DgIbUr_uRF1.mp4` | [Instagram](https://www.instagram.com/reel/DgIbUr_uRF1/) | Review by @ivkicks at Kiin D Thai in Vacaville. | 14s-29s of 107s -> 1646KB |
+| `review-Df2au9NuwL9.mp4` | [Instagram](https://www.instagram.com/reel/Df2au9NuwL9/) | Review by @ivkicks at Chikin Drip in San Jose. | 9s-24s of 71s -> 1812KB |
+| `review-DgWCZRLSUtW.mp4` | [Instagram](https://www.instagram.com/reel/DgWCZRLSUtW/) | Review by @munchingwkat at Fork It Pasta To Go in San Mateo. | 2s-17s of 23s -> 1845KB |
+| `review-DfA5eQbS50W.mp4` | [Instagram](https://www.instagram.com/reel/DfA5eQbS50W/) | Review by @takeoutwithtuck at Town Biscuits in Oakland. | 1s-16s of 19s -> 1530KB |
+| `review-DVypcowCPbp.mp4` | [Instagram](https://www.instagram.com/reel/DVypcowCPbp/) | Review by @booziebrunch at Town Biscuits in Oakland. | 3s-18s of 46s -> 2882KB |
+| `review-DdNITuuveZ8.mp4` | [Instagram](https://www.instagram.com/reel/DdNITuuveZ8/) | Review by @livingvivalakillah at Town Biscuits in Oakland. | 8s-23s of 24s -> 2968KB |
+| `review-DdumXeav0jR.mp4` | [Instagram](https://www.instagram.com/reel/DdumXeav0jR/) | Review by @melsotel at Town Biscuits in Oakland. | 43s-58s of 132s -> 2004KB |
+| `review-DeSGn7GBpoM.mp4` | [Instagram](https://www.instagram.com/reel/DeSGn7GBpoM/) | Review by @bestinthegamme at Town Biscuits in Oakland. | 20s-35s of 116s -> 1548KB |
+| `review-DfNnaRmyuUG.mp4` | [Instagram](https://www.instagram.com/reel/DfNnaRmyuUG/) | Review by @daeatzwitbri at Town Biscuits in Oakland. | 12s-27s of 77s -> 1848KB |
+| `review-Dgnm7GBPGzV.mp4` | [Instagram](https://www.instagram.com/reel/Dgnm7GBPGzV/) | Review by @valibabi at Town Biscuits in Oakland. | 25s-40s of 73s -> 2131KB |
+| `review-DZh1R14BNTk.mp4` | [Instagram](https://www.instagram.com/reel/DZh1R14BNTk/) | Review by @bossybayreina at Town Biscuits in Oakland. | 4s-19s of 24s -> 2733KB |
+| `review-DgllNMuhKRt.mp4` | [Instagram](https://www.instagram.com/reel/DgllNMuhKRt/) | Review by @journeywith_amy at Town Biscuits in Oakland. | 50s-65s of 153s -> 2446KB |
+| `review-DfKZDIIxBzU.mp4` | [Instagram](https://www.instagram.com/reel/DfKZDIIxBzU/) | Halloween breakfast clip posted by @townbiscuits in Oakland. | 0s-6s of 6s -> 667KB |
+| `review-DEKh0IRJCZj.mp4` | [Instagram](https://www.instagram.com/reel/DEKh0IRJCZj/) | Review by @ladyg.adventures at Daikon Korean BBQ in Vallejo. | 4s-19s of 31s -> 2050KB |
+| `review-Cz-hGc7uWEq.mp4` | [Instagram](https://www.instagram.com/reel/Cz-hGc7uWEq/) | Review by @hungrydanz at Daikon Korean BBQ in Vallejo. | 5s-20s of 31s -> 1756KB |
+| `review-C4t73b6piC8.mp4` | [Instagram](https://www.instagram.com/reel/C4t73b6piC8/) | Review by @heybasha at Daikon Korean BBQ in Vallejo. | 7s-22s of 46s -> 1855KB |
+| `review-DgnaITKuYJZ.mp4` | [Instagram](https://www.instagram.com/reel/DgnaITKuYJZ/) | Review by @foodie_travel_happiness at Daikon Korean BBQ in Vallejo. | 2s-17s of 19s -> 2637KB |
+| `review-DbJ8tLDR24X.mp4` | [Instagram](https://www.instagram.com/reel/DbJ8tLDR24X/) | Review by @grubwitmike at Babs Delta Diner — Glen Cove in Vallejo. | 12s-27s of 90s -> 2150KB |
+| `review-Df1F_TKMk0W.mp4` | [Instagram](https://www.instagram.com/reel/Df1F_TKMk0W/) | Review by @sushiobsessedjoanne at Babs Delta Diner — Glen Cove in Vallejo. | 3s-18s of 22s -> 2297KB |
+| `review-DczeZszBzgE.mp4` | [Instagram](https://www.instagram.com/reel/DczeZszBzgE/) | Review by @eatwithsie at Babs Delta Diner — Glen Cove in Vallejo. | 4s-19s of 63s -> 1964KB |
+| `review-DcmLoUJS3h0.mp4` | [Instagram](https://www.instagram.com/reel/DcmLoUJS3h0/) | Review by @cooldad_coolermom at Babs Delta Diner — Glen Cove in Vallejo. | 28s-43s of 113s -> 2024KB |
+| `review-DcCJZ5wyOF-.mp4` | [Instagram](https://www.instagram.com/reel/DcCJZ5wyOF-/) | Filipino breakfast at the Glen Cove diner in Vallejo, reviewed by @realtorandreviewer. | 0s-15s of 72s -> 1420KB |
+| `review-DZ4I4C0oNZD.mp4` | [Instagram](https://www.instagram.com/reel/DZ4I4C0oNZD/) | Review by @_whatarethechances_ at Babs Delta Diner — Glen Cove in Vallejo. | 3s-18s of 25s -> 2634KB |
+| `review-DUjdd1CktDf.mp4` | [Instagram](https://www.instagram.com/reel/DUjdd1CktDf/) | Glen Cove breakfast reviewed by @jhawkeats, who also mentions visiting the Suisun location. | 1s-16s of 22s -> 1411KB |
+| `review-DUXNVHRkffY.mp4` | [Instagram](https://www.instagram.com/reel/DUXNVHRkffY/) | Review by @0palhaven at Babs Delta Diner — Glen Cove in Vallejo. | 5s-20s of 50s -> 2180KB |
+| `review-DUMdudgkm7l.mp4` | [Instagram](https://www.instagram.com/reel/DUMdudgkm7l/) | Review by @firstdibs.bayarea at Babs Delta Diner — Glen Cove in Vallejo. | 2s-17s of 41s -> 1707KB |
+| `review-DUJAgHrlIpj.mp4` | [Instagram](https://www.instagram.com/reel/DUJAgHrlIpj/) | Review by @foodiemompickyfam at Babs Delta Diner — Glen Cove in Vallejo. | 4s-19s of 36s -> 2574KB |
+| `review-DTUAqk-iXOv.mp4` | [Instagram](https://www.instagram.com/reel/DTUAqk-iXOv/) | Glen Cove breakfast by @cestalmoco at the location featured in the original. | 4s-19s of 45s -> 1885KB |
+| `review-DS53BZrktNt.mp4` | [Instagram](https://www.instagram.com/reel/DS53BZrktNt/) | Review by @sushiobsessedjoanne at Babs Delta Diner — Glen Cove in Vallejo. | 2s-17s of 22s -> 2155KB |
+| `review-DRgSQpGESyE.mp4` | [Instagram](https://www.instagram.com/reel/DRgSQpGESyE/) | Glen Cove brunch reviewed by @tastewith.rach. The original also mentions the Suisun City diner. | 8s-23s of 28s -> 1888KB |
+| `review-DQyEorFkbl5.mp4` | [Instagram](https://www.instagram.com/reel/DQyEorFkbl5/) | Filmed by @whatthejessi_ at Babs in Glen Cove, featuring @gruba_dubdub and @carmiiina_. | 4s-19s of 47s -> 2238KB |
+| `review-DQyANIHkYQM.mp4` | [Instagram](https://www.instagram.com/reel/DQyANIHkYQM/) | Filmed by @gruba_dubdub at the Glen Cove opening with @carmiiina_ and @heywhatthejessi, as credited in the original. | 11s-26s of 69s -> 1846KB |
+| `review-DQws1lPCUT3.mp4` | [Instagram](https://www.instagram.com/reel/DQws1lPCUT3/) | Invited visit by @dinewithclydeandjy at Babs Delta Diner in Glen Cove. | 2s-17s of 28s -> 1823KB |
+| `review-DQaLxYvDmiU.mp4` | [Instagram](https://www.instagram.com/reel/DQaLxYvDmiU/) | Review by @jaytoodamnsicc at Babs Delta Diner — Glen Cove in Vallejo. | 4s-19s of 45s -> 1602KB |
+| `review-Dglx9c2O87Y.mp4` | [Instagram](https://www.instagram.com/reel/Dglx9c2O87Y/) | Seafood and wagyu buffet at Supreme Crab in San Jose, reviewed by @eatwithjohana. | 3s-18s of 30s -> 2624KB |
+| `review-Dgnx6vitTLs.mp4` | [Instagram](https://www.instagram.com/reel/Dgnx6vitTLs/) | Holiday sweets in a post by @toyitosminibites at the San Leandro pickup location. | 4s-19s of 60s -> 1510KB |
+| `review-DB9UiY7y2Or.mp4` | [Instagram](https://www.instagram.com/reel/DB9UiY7y2Or/) | Toyitos’ frozen treats, reviewed by @aprilhannah. The original tagged Oakland. | 12s-27s of 59s -> 2016KB |
+| `review-DggKucfREpq.mp4` | [Instagram](https://www.instagram.com/reel/DggKucfREpq/) | Filmed by @love_me_some_mimi and posted by @thebayarea.lifestyle for The Crab Bay in San Jose. | 18s-33s of 86s -> 2280KB |
+| `review-DgjDzGTSiZ_.mp4` | [Instagram](https://www.instagram.com/reel/DgjDzGTSiZ_/) | Build-your-own Korean bowls at Bibim Grill, filmed by @munchingwkat during an invited visit. | 4s-19s of 31s -> 2594KB |
+| `review-DgooAI8ycgt.mp4` | [Instagram](https://www.instagram.com/reel/DgooAI8ycgt/) | Review by @sisicooksandeats at Little Plearn Thai Kitchen in Berkeley. | 18s-33s of 46s -> 1791KB |
+| `review-DgqDm7bPDUg.mp4` | [Instagram](https://www.instagram.com/reel/DgqDm7bPDUg/) | Bánh mì and Vietnamese coffee at Thiên Lý in South San Francisco, reviewed by @foodandsachi. The bundle was announced through Dec 20 in the original post. | 12s-27s of 29s -> 2221KB |

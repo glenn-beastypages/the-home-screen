@@ -200,7 +200,7 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "label": "drooling.bae",
     "icon": "foodie-drooling-bae-v98"
   },
-  {"handle": "ieat.bayarea", "name": "@ieat.bayarea", "label": "ieat.bayarea", "icon": "foodie-ieat-bayarea-v127"}
+  {"handle": "love_me_some_mimi", "name": "Love Me Some Mimi", "label": "Love Me Some Mimi", "icon": "foodie-love-me-some-mimi-v148"}
 ]
 
 /** Everyone else remains reachable on the yellow More foodies sheets. */
@@ -784,7 +784,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "ivkicks",
     "name": "@ivkicks",
-    "label": "ivkicks"
+    "label": "ivkicks",
+    "icon": "foodie-ivkicks-v148"
   },
   {
   "handle": "itsslydiia",
@@ -863,7 +864,8 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "firstdibs.bayarea",
     "name": "@firstdibs.bayarea",
-    "label": "firstdibs.bayarea"
+    "label": "firstdibs.bayarea",
+    "icon": "foodie-firstdibs-bayarea-v148"
   },
   {
     "handle": "margs.out",
@@ -2215,6 +2217,36 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   { handle: 'foodnboba', name: 'Lynne · Food n Boba', label: 'Food n Boba', instagram: 'foodnboba', icon: 'foodie-foodnboba-v143' },
   // Batch 145.
   { handle: 'feel.her.vibe', name: 'Jasmine · Feel Her Vibe', label: 'Feel Her Vibe', instagram: 'feel.her.vibe', icon: 'foodie-feel-her-vibe-v145' },
+  // Batch 148.
+  {"handle": "ieat.bayarea", "name": "@ieat.bayarea", "label": "ieat.bayarea", "icon": "foodie-ieat-bayarea-v127"},
+  {"handle": "0palhaven", "name": "Shayna Davis", "label": "Shayna Davis", "instagram": "0palhaven", "icon": "foodie-0palhaven-v148"},
+  {"handle": "__tiiipppseats", "name": "@__tiiipppseats", "label": "__tiiipppseats", "instagram": "__tiiipppseats", "icon": "foodie-tiiipppseats-v148"},
+  {"handle": "anaisfelt", "name": "Anaïs Felt McKoy", "label": "Anaïs Felt McKoy", "instagram": "anaisfelt", "icon": "foodie-anaisfelt-v148"},
+  {"handle": "aprilhannah", "name": "@aprilhannah", "label": "aprilhannah", "instagram": "aprilhannah", "icon": "foodie-aprilhannah-v148"},
+  {"handle": "bayareafeast", "name": "BayAreaFeast | Food is Life", "label": "BayAreaFeast | Food is Life", "instagram": "bayareafeast", "icon": "foodie-bayareafeast-v148"},
+  {"handle": "bossybayreina", "name": "ℝ𝕖𝕚𝕟𝕒 𝓛𝓮𝓪𝓷𝓪 👑", "label": "ℝ𝕖𝕚𝕟𝕒 𝓛𝓮𝓪𝓷𝓪 👑", "instagram": "bossybayreina", "icon": "foodie-bossybayreina-v148"},
+  {"handle": "californiacalories", "name": "Eric Htoy | Bay Area Foodie", "label": "Eric Htoy | Bay Area Foodie", "instagram": "californiacalories", "icon": "foodie-californiacalories-v148"},
+  {"handle": "carmiiina_", "name": "@carmiiina_", "label": "carmiiina_", "instagram": "carmiiina_"},
+  {"handle": "dinewithclydeandjy", "name": "@dinewithclydeandjy", "label": "dinewithclydeandjy", "instagram": "dinewithclydeandjy", "icon": "foodie-dinewithclydeandjy-v148"},
+  {"handle": "eatwithjohana", "name": "@eatwithjohana", "label": "eatwithjohana", "instagram": "eatwithjohana", "icon": "foodie-eatwithjohana-v148"},
+  {"handle": "eatwithmichie", "name": "michelle | BAY AREA FOODIE🥙", "label": "michelle | BAY AREA FOODIE🥙", "instagram": "eatwithmichie", "icon": "foodie-eatwithmichie-v148"},
+  {"handle": "gruba_dubdub", "name": "CJ 🇵🇭 Bay Area → The World", "label": "CJ 🇵🇭 Bay Area → The World", "instagram": "gruba_dubdub", "icon": "foodie-gruba-dubdub-v148"},
+  {"handle": "heybasha", "name": "Visha", "label": "Visha", "instagram": "heybasha", "icon": "foodie-heybasha-v148"},
+  {"handle": "itsjackandannie", "name": "@itsjackandannie", "label": "itsjackandannie", "instagram": "itsjackandannie", "icon": "foodie-itsjackandannie-v148"},
+  {"handle": "jaytoodamnsicc", "name": "Javier Acevedo", "label": "Javier Acevedo", "instagram": "jaytoodamnsicc", "icon": "foodie-jaytoodamnsicc-v148"},
+  {"handle": "jhawkeats", "name": "Jordan", "label": "Jordan", "instagram": "jhawkeats", "icon": "foodie-jhawkeats-v148"},
+  {"handle": "journeywith_amy", "name": "@journeywith_amy", "label": "journeywith_amy", "instagram": "journeywith_amy", "icon": "foodie-journeywith-amy-v148"},
+  {"handle": "kam.hayeat", "name": "Kamie | Bay Area Food Bae", "label": "Kamie | Bay Area Food Bae", "instagram": "kam.hayeat", "icon": "foodie-kam-hayeat-v148"},
+  {"handle": "ladyg.adventures", "name": "The hungry sassy lady😋", "label": "The hungry sassy lady😋", "instagram": "ladyg.adventures", "icon": "foodie-ladyg-adventures-v148"},
+  {"handle": "munchingwkat", "name": "kat \"૮₍ •⤙•˶₊˚ෆ", "label": "kat \"૮₍ •⤙•˶₊˚ෆ", "instagram": "munchingwkat", "icon": "foodie-munchingwkat-v148"},
+  {"handle": "nomsbykat", "name": "kat | bay area ꣑ৎ", "label": "kat | bay area ꣑ৎ", "instagram": "nomsbykat", "icon": "foodie-nomsbykat-v148"},
+  {"handle": "nomswithkels", "name": "Kelly | Bay Area Eats", "label": "Kelly | Bay Area Eats", "instagram": "nomswithkels", "icon": "foodie-nomswithkels-v148"},
+  {"handle": "teachingwithmsyi", "name": "Liz Chung", "label": "Liz Chung", "instagram": "teachingwithmsyi", "icon": "foodie-teachingwithmsyi-v148"},
+  {"handle": "thebayarea.lifestyle", "name": "@thebayarea.lifestyle", "label": "thebayarea.lifestyle", "instagram": "thebayarea.lifestyle", "icon": "foodie-thebayarea-lifestyle-v148"},
+  {"handle": "theleia_edit", "name": "@theleia_edit", "label": "theleia_edit", "instagram": "theleia_edit", "icon": "foodie-theleia-edit-v148"},
+  {"handle": "there.is.will", "name": "Will | Foodie on the Run", "label": "Will | Foodie on the Run", "instagram": "there.is.will", "icon": "foodie-there-is-will-v148"},
+  {"handle": "valibabi", "name": "Valerie Rodriguez", "label": "Valerie Rodriguez", "instagram": "valibabi", "icon": "foodie-valibabi-v148"},
+  {"handle": "xstina.eats", "name": "@xstina.eats", "label": "xstina.eats", "instagram": "xstina.eats", "icon": "foodie-xstina-eats-v148"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3414,6 +3446,82 @@ export const OTHER_REVIEWS: OtherReview[] = [
   // Batch 147.
   { by: 'cestalmoco', place: 'Wagyu Factory — Oakland', city: 'Oakland', brand: 'b_wagyufactoryoakland', reel: reel('DgjfgJgIpw-'), credit: 'Wagyu barbecue and hot pot at the Oakland location, reviewed by @cestalmoco.', clip: true },
   { by: 'hotpa', place: 'Stan’s Donut Shop', city: 'Santa Clara', brand: 'b_stansdonutshop', reel: reel('DgifzIjyiu7'), credit: 'Blueberry buttermilk at Stan’s Donut Shop in Santa Clara, reviewed by @hotpa. Check the shop for its daily flavor.', clip: true },
+  // Batch 148.
+  {"by": "thismajourney", "place": "CaliKid Burgers", "city": "East Bay", "reel": "https://www.instagram.com/reel/Dgig2jEBeuu/", "credit": "Truffle burgers reviewed by @thismajourney. The original names both East Bay locations and describes a limited-time menu.", "clip": "creator"},
+  {"by": "aymibabyeats", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/Df1graFpQLS/", "credit": "Review by @aymibabyeats at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "teachingwithmsyi", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DfLgoehI0H2/", "credit": "Review by @teachingwithmsyi at Brew & Banh Mi Cafe in Milpitas.", "clip": true},
+  {"by": "monaeatsnearby", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/De9vgEPS04f/", "credit": "Review by @monaeatsnearby at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "singlecatm0m", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DexuRJwpNWX/", "credit": "Review by @singlecatm0m at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "hotpa", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DecQBL1pazs/", "credit": "Review by @hotpa at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "lub.to.eat", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DeH4nOTParI/", "credit": "Review by @lub.to.eat at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "bayarea.maganda.eats", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/Dd1tuFWsRET/", "credit": "Review by @bayarea.maganda.eats at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "bayarea.foodie.adventures", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DdVPE0npyj0/", "credit": "Review by @bayarea.foodie.adventures at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "kam.hayeat", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DdFsfDTtzBy/", "credit": "Review by @kam.hayeat at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "hallojessa", "place": "Brew & Banh Mi Cafe", "city": "Milpitas", "brand": "b_brewandbanhmi", "reel": "https://www.instagram.com/reel/DckYcNTCNz2/", "credit": "Review by @hallojessa at Brew & Banh Mi Cafe in Milpitas.", "clip": "creator"},
+  {"by": "sulli_eats", "place": "Devil & Angel Desserts — Serramonte", "city": "Daly City", "brand": "b_devilandangeldalycity", "reel": "https://www.instagram.com/reel/DglZgDnCwWH/", "credit": "Invited visit by @sulli_eats at Devil & Angel Desserts in Serramonte Center.", "clip": true},
+  {"by": "thesnacksensei", "place": "The Crab Bay", "city": "San Jose", "brand": "b_thecrabbaysanjose", "reel": "https://www.instagram.com/reel/DgdmzjtKlLL/", "credit": "Filmed by @thesnacksensei and posted by @thebayarea.lifestyle for The Crab Bay in San Jose.", "clip": true},
+  {"by": "jantrinanicole", "place": "Grace N’ Grub", "city": "Antioch", "brand": "b_gracengrub", "reel": "https://www.instagram.com/reel/DX-SfXQynzU/", "credit": "Grace N’ Grub’s smash burgers at Antioch’s Daily Bread Market, filmed by @jantrinanicole.", "clip": true},
+  {"by": "theleia_edit", "place": "Grace N’ Grub", "city": "Antioch", "brand": "b_gracengrub", "reel": "https://www.instagram.com/reel/Dfc0crDBsUR/", "credit": "Wings at an earlier Grace N’ Grub pop-up, filmed by @theleia_edit. Hours and pricing shown are from the original post.", "clip": true},
+  {"by": "grubwitmike", "place": "Grace N’ Grub", "city": "Antioch", "brand": "b_gracengrub", "reel": "https://www.instagram.com/reel/DSqvgKfkWE3/", "credit": "Review by @grubwitmike at Grace N’ Grub in Antioch.", "clip": true},
+  {"by": "__tiiipppseats", "place": "Grace N’ Grub", "city": "Antioch", "brand": "b_gracengrub", "reel": "https://www.instagram.com/reel/DfPuBEigQTj/", "credit": "Wings at Grace N’ Grub’s former Buchanan Road pop-up, filmed by @__tiiipppseats. Check the business for current offers.", "clip": true},
+  {"by": "chelchomps", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DH4ft7NSsC3/", "credit": "Review by @chelchomps at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "xstina.eats", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/Dbbye9UPk6g/", "credit": "A seasonal ROBU Coffee menu reviewed by @xstina.eats in Mountain View.", "clip": true},
+  {"by": "bennyeats.bayarea", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DgVb4K-Jt_e/", "credit": "Review by @bennyeats.bayarea at ROBU Coffee in Mountain View.", "clip": true},
+  {"by": "summer.ishungry", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DgjTppWSVd2/", "credit": "ROBU’s seasonal drinks and sandos in Mountain View, reviewed by @summer.ishungry.", "clip": "creator"},
+  {"by": "davefoodeats", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/Deu4DYKhxnb/", "credit": "Review by @davefoodeats at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "kimjsseats", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DeH9Mx8SlkC/", "credit": "A past fall menu at ROBU Coffee in Mountain View, reviewed by @kimjsseats.", "clip": "creator"},
+  {"by": "nomsbykat", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/Df3ho-mJbCB/", "credit": "Review by @nomsbykat at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "siliconvalley.foodies", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DLqj3fpy9jS/", "credit": "Review by @siliconvalley.foodies at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "phoebe8food", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DbJ74U4tW6F/", "credit": "Review by @phoebe8food at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "munchingwkat", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DgArFlHhSae/", "credit": "Review by @munchingwkat at ROBU Coffee in Mountain View.", "clip": "creator"},
+  {"by": "edmunchthefoodie", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DPz61tID5qk/", "credit": "ROBU Coffee’s banana pudding drinks in Mountain View, reviewed by @edmunchthefoodie.", "clip": "creator"},
+  {"by": "nomswithkels", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DIiGZ6Jxujy/", "credit": "Review by @nomswithkels at ROBU Coffee in Mountain View.", "clip": true},
+  {"by": "californiacalories", "place": "ROBU Coffee", "city": "Mountain View", "brand": "b_robucoffee", "reel": "https://www.instagram.com/reel/DPhrvVDEhCD/", "credit": "Review by @californiacalories at ROBU Coffee in Mountain View.", "clip": true},
+  {"by": "anaisfelt", "place": "Melt Me Creamery", "city": "Berkeley", "brand": "b_meltmecreamery", "reel": "https://www.instagram.com/reel/DSk6ZBnknON/", "credit": "Holiday flavors at Melt Me Creamery in Berkeley, reviewed by @anaisfelt. Flavors rotate.", "clip": true},
+  {"by": "there.is.will", "place": "Bonbon Matcha", "city": "Cupertino", "brand": "b_bonbonmatchacupertino", "reel": "https://www.instagram.com/reel/Df_tOXKMC62/", "credit": "Invited visit by @there.is.will at Bonbon Matcha in Cupertino. The opening offer in the original post has ended.", "clip": "creator"},
+  {"by": "munchingwkat", "place": "Shish Grill", "city": "San Ramon", "brand": "b_theshishgrill", "reel": "https://www.instagram.com/reel/DgQiRF2yP9J/", "credit": "Review by @munchingwkat at Shish Grill in San Ramon.", "clip": "creator"},
+  {"by": "eatwithmichie", "place": "OH CRAB!", "city": "Oakland", "brand": "b_ohcraboakland", "reel": "https://www.instagram.com/reel/DgnzqKgBE6X/", "credit": "Review by @eatwithmichie at OH CRAB! in Oakland.", "clip": true},
+  {"by": "itsjackandannie", "place": "OH CRAB!", "city": "Oakland", "brand": "b_ohcraboakland", "reel": "https://www.instagram.com/reel/DgbP5hiherg/", "credit": "Seafood boil at OH CRAB! in Oakland, reviewed by @itsjackandannie.", "clip": true},
+  {"by": "ivkicks", "place": "The Crab Bay", "city": "San Jose", "brand": "b_thecrabbaysanjose", "reel": "https://www.instagram.com/reel/DgfneNsvdWi/", "credit": "Filmed by @ivkicks and posted by @thecrabbaysj at The Crab Bay in San Jose.", "clip": true},
+  {"by": "ivkicks", "place": "Kiin D Thai", "city": "Vacaville", "brand": "b_kiindthai", "reel": "https://www.instagram.com/reel/DgIbUr_uRF1/", "credit": "Review by @ivkicks at Kiin D Thai in Vacaville.", "clip": true},
+  {"by": "ivkicks", "place": "Chikin Drip", "city": "San Jose", "brand": "b_chikindripsanjose", "reel": "https://www.instagram.com/reel/Df2au9NuwL9/", "credit": "Review by @ivkicks at Chikin Drip in San Jose.", "clip": true},
+  {"by": "munchingwkat", "place": "Fork It Pasta To Go", "city": "San Mateo", "brand": "b_forkitpasta", "reel": "https://www.instagram.com/reel/DgWCZRLSUtW/", "credit": "Review by @munchingwkat at Fork It Pasta To Go in San Mateo.", "clip": "creator"},
+  {"by": "takeoutwithtuck", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DfA5eQbS50W/", "credit": "Review by @takeoutwithtuck at Town Biscuits in Oakland.", "clip": true},
+  {"by": "booziebrunch", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DVypcowCPbp/", "credit": "Review by @booziebrunch at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "livingvivalakillah", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DdNITuuveZ8/", "credit": "Review by @livingvivalakillah at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "melsotel", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DdumXeav0jR/", "credit": "Review by @melsotel at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "bestinthegamme", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DeSGn7GBpoM/", "credit": "Review by @bestinthegamme at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "daeatzwitbri", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DfNnaRmyuUG/", "credit": "Review by @daeatzwitbri at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "valibabi", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/Dgnm7GBPGzV/", "credit": "Review by @valibabi at Town Biscuits in Oakland.", "clip": "creator"},
+  {"by": "bossybayreina", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DZh1R14BNTk/", "credit": "Review by @bossybayreina at Town Biscuits in Oakland.", "clip": true},
+  {"by": "journeywith_amy", "place": "Town Biscuits", "city": "Oakland", "brand": "b_townbiscuits", "reel": "https://www.instagram.com/reel/DgllNMuhKRt/", "credit": "Review by @journeywith_amy at Town Biscuits in Oakland.", "clip": true},
+  {"by": "ladyg.adventures", "place": "Daikon Korean BBQ", "city": "Vallejo", "brand": "b_daikonkoreanbbqvallejo", "reel": "https://www.instagram.com/reel/DEKh0IRJCZj/", "credit": "Review by @ladyg.adventures at Daikon Korean BBQ in Vallejo.", "clip": true},
+  {"by": "hungrydanz", "place": "Daikon Korean BBQ", "city": "Vallejo", "brand": "b_daikonkoreanbbqvallejo", "reel": "https://www.instagram.com/reel/Cz-hGc7uWEq/", "credit": "Review by @hungrydanz at Daikon Korean BBQ in Vallejo.", "clip": true},
+  {"by": "heybasha", "place": "Daikon Korean BBQ", "city": "Vallejo", "brand": "b_daikonkoreanbbqvallejo", "reel": "https://www.instagram.com/reel/C4t73b6piC8/", "credit": "Review by @heybasha at Daikon Korean BBQ in Vallejo.", "clip": true},
+  {"by": "foodie_travel_happiness", "place": "Daikon Korean BBQ", "city": "Vallejo", "brand": "b_daikonkoreanbbqvallejo", "reel": "https://www.instagram.com/reel/DgnaITKuYJZ/", "credit": "Review by @foodie_travel_happiness at Daikon Korean BBQ in Vallejo.", "clip": true},
+  {"by": "grubwitmike", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DbJ8tLDR24X/", "credit": "Review by @grubwitmike at Babs Delta Diner — Glen Cove in Vallejo.", "clip": true},
+  {"by": "sushiobsessedjoanne", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/Df1F_TKMk0W/", "credit": "Review by @sushiobsessedjoanne at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "eatwithsie", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DczeZszBzgE/", "credit": "Review by @eatwithsie at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "cooldad_coolermom", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DcmLoUJS3h0/", "credit": "Review by @cooldad_coolermom at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "realtorandreviewer", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DcCJZ5wyOF-/", "credit": "Filipino breakfast at the Glen Cove diner in Vallejo, reviewed by @realtorandreviewer.", "clip": true},
+  {"by": "_whatarethechances_", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DZ4I4C0oNZD/", "credit": "Review by @_whatarethechances_ at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "jhawkeats", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DUjdd1CktDf/", "credit": "Glen Cove breakfast reviewed by @jhawkeats, who also mentions visiting the Suisun location.", "clip": "creator"},
+  {"by": "0palhaven", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DUXNVHRkffY/", "credit": "Review by @0palhaven at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "firstdibs.bayarea", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DUMdudgkm7l/", "credit": "Review by @firstdibs.bayarea at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "foodiemompickyfam", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DUJAgHrlIpj/", "credit": "Review by @foodiemompickyfam at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "cestalmoco", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DTUAqk-iXOv/", "credit": "Glen Cove breakfast by @cestalmoco at the location featured in the original.", "clip": "creator"},
+  {"by": "sushiobsessedjoanne", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DS53BZrktNt/", "credit": "Review by @sushiobsessedjoanne at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "tastewith.rach", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DRgSQpGESyE/", "credit": "Glen Cove brunch reviewed by @tastewith.rach. The original also mentions the Suisun City diner.", "clip": "creator"},
+  {"by": "whatthejessi_", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DQyEorFkbl5/", "credit": "Filmed by @whatthejessi_ at Babs in Glen Cove, featuring @gruba_dubdub and @carmiiina_.", "clip": "creator", "featuring": ["gruba_dubdub", "carmiiina_"]},
+  {"by": "gruba_dubdub", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DQyANIHkYQM/", "credit": "Filmed by @gruba_dubdub at the Glen Cove opening with @carmiiina_ and @heywhatthejessi, as credited in the original.", "clip": true, "featuring": ["carmiiina_"]},
+  {"by": "dinewithclydeandjy", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DQws1lPCUT3/", "credit": "Invited visit by @dinewithclydeandjy at Babs Delta Diner in Glen Cove.", "clip": true},
+  {"by": "jaytoodamnsicc", "place": "Babs Delta Diner — Glen Cove", "city": "Vallejo", "brand": "b_babsdeltadinerglencove", "reel": "https://www.instagram.com/reel/DQaLxYvDmiU/", "credit": "Review by @jaytoodamnsicc at Babs Delta Diner — Glen Cove in Vallejo.", "clip": "creator"},
+  {"by": "eatwithjohana", "place": "Supreme Crab AYCE", "city": "San Jose", "brand": "b_supremecrabayce", "reel": "https://www.instagram.com/reel/Dglx9c2O87Y/", "credit": "Seafood and wagyu buffet at Supreme Crab in San Jose, reviewed by @eatwithjohana.", "clip": true},
+  {"by": "aprilhannah", "place": "Toyitos Mini Bites", "city": "San Leandro", "brand": "b_toyitosminibites", "reel": "https://www.instagram.com/reel/DB9UiY7y2Or/", "credit": "Toyitos’ frozen treats, reviewed by @aprilhannah. The original tagged Oakland.", "clip": true},
+  {"by": "love_me_some_mimi", "place": "The Crab Bay", "city": "San Jose", "brand": "b_thecrabbaysanjose", "reel": "https://www.instagram.com/reel/DggKucfREpq/", "credit": "Filmed by @love_me_some_mimi and posted by @thebayarea.lifestyle for The Crab Bay in San Jose.", "clip": true},
+  {"by": "munchingwkat", "place": "Bibim Grill", "reel": "https://www.instagram.com/reel/DgjDzGTSiZ_/", "credit": "Build-your-own Korean bowls at Bibim Grill, filmed by @munchingwkat during an invited visit.", "clip": "creator"},
+  {"by": "sisicooksandeats", "place": "Little Plearn Thai Kitchen", "city": "Berkeley", "brand": "b_littleplearnthaikitchen", "reel": "https://www.instagram.com/reel/DgooAI8ycgt/", "credit": "Review by @sisicooksandeats at Little Plearn Thai Kitchen in Berkeley.", "clip": true},
+  {"by": "foodandsachi", "place": "Thiên Lý Vietnamese Kitchen", "city": "South San Francisco", "brand": "b_thienlyhouse", "reel": "https://www.instagram.com/reel/DgqDm7bPDUg/", "credit": "Bánh mì and Vietnamese coffee at Thiên Lý in South San Francisco, reviewed by @foodandsachi. The bundle was announced through Dec 20 in the original post.", "clip": true},
 ]
 
 /*

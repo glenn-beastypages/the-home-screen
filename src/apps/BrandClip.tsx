@@ -33,7 +33,7 @@ export interface Clip {
   src?: string
   /** Poster frame for `src`. Also our own file. */
   poster?: string
-  /** Their post, when that is all we have. Opens out. */
+  /** The original post, when available. Opens out. */
   href?: string
   /** Whose footage this is. Always shown. */
   credit: string
@@ -133,7 +133,7 @@ export function BrandClip({ clip, logo, brand }: { clip: Clip; logo: Logo; brand
   }, [reduced, clip.src])
 
   if (clip.src) {
-    const link = reviewerHref(clip)
+    const link = reviewerHref(clip) ?? clip.href
     return (
       <figure className="brand-clip">
         <div className="brand-clip-frame">
