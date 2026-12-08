@@ -20710,9 +20710,9 @@ export const ROSTER_RESEARCH: Record<string, Partial<LocalSeed>> = {
   /*
      Sol Taqueria — gathered 2026-09-21 from own-domain
      they are: Jalisco-style Mexican
-     logo: https://static.wixstatic.com/media/fab297_42e925a7e2a14b0c8cb14ff9b5e5d2e0~mv2.png (889x1123) — not cut into a tile yet
+     logo: official stacked mark, cropped to the supplied red sun tile in Batch 149
      flag: footer hours are typed 'MOn-Thur 10-9PM' with no AM marker on the ten
-     flag: the 'Follow Us!' section embeds an Instagram widget but no handle appears anywhere in the HTML
+     Instagram: @soltaqueriaberkeley, confirmed from the supplied profile screenshot
      flag: the drink flyer spells 'MARAGARITAS'
      flag: menu: 48 items read from https://www.soltaqueriaberkeley.com/menus on 2026-09-05
   */
@@ -20741,7 +20741,7 @@ export const ROSTER_RESEARCH: Record<string, Partial<LocalSeed>> = {
       ] },
       { name: "Tacos", items: [
         ["Regular Taco","Served with meat, onion, cilantro and salsa.",375,"sol-taqueria-regular-taco"],
-        ["Served with meat, onion, cilantro, salsa and cheese.","",475,"sol-taqueria-served-with-meat-onion-cilantro-salsa-an"],
+        ["Taco with Cheese","Served with meat, onion, cilantro, salsa and cheese.",475,"sol-taqueria-served-with-meat-onion-cilantro-salsa-an"],
         ["Super Taco","Meat, lettuce, cheese, sour cream, guacamole, cilantro.",595,"sol-taqueria-super-taco"],
         ["Taco Plate","Served with rice and beans on two tacos with meat",1150,"sol-taqueria-taco-plate"],
         ["Fish Taco","Fish, salsa, lettuce, pico de gallo,",745,"sol-taqueria-fish-taco"],

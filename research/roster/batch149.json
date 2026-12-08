@@ -1,0 +1,90 @@
+{
+  "previousCutoffRow": 256088,
+  "cutoffRow": 256108,
+  "lastGlennRow": 256108,
+  "posts": [
+    {
+      "by": "bayarea_fooddreamz",
+      "place": "Wagyu Factory — Oakland",
+      "city": "Oakland",
+      "brand": "b_wagyufactoryoakland",
+      "reel": "https://www.instagram.com/reel/Dgqj8G8B-Ld/",
+      "credit": "All-you-can-eat Japanese BBQ and hot pot at Wagyu Factory in Oakland, reviewed by @bayarea_fooddreamz.",
+      "clip": "creator",
+      "code": "Dgqj8G8B-Ld",
+      "postingAccount": "bayarea_fooddreamz",
+      "asset": "/clips/review-Dgqj8G8B-Ld.mp4",
+      "poster": "/clips/review-Dgqj8G8B-Ld-poster.webp",
+      "messageRow": 256100,
+      "postedDate": "20261207",
+      "excerpt": "3.5–18.5s of 42.7s"
+    },
+    {
+      "by": "irenedony",
+      "place": "Chubby Cattle BBQ — Pleasanton",
+      "city": "Pleasanton",
+      "brand": "b_chubbycattlebbqpleasanton",
+      "reel": "https://www.instagram.com/reel/DgptEf3tVZk/",
+      "credit": "Gold-tier wagyu at Chubby Cattle BBQ in Pleasanton, reviewed by @irenedony in collaboration with @californiaslatest. Membership pricing is from the original post.",
+      "clip": "creator",
+      "featuring": [
+        "californiaslatest"
+      ],
+      "code": "DgptEf3tVZk",
+      "postingAccount": "irenedony",
+      "asset": "/clips/review-DgptEf3tVZk.mp4",
+      "poster": "/clips/review-DgptEf3tVZk-poster.webp",
+      "messageRow": 256107,
+      "postedDate": "20261207",
+      "excerpt": "14.4–29.4s of 29.8s"
+    }
+  ],
+  "placements": {
+    "berkeley-goods-1": "b_soltaqueria",
+    "beasty-mexican-1": "b_soltaqueria"
+  },
+  "listings": {
+    "b_soltaqueria": {
+      "name": "Sol Taqueria",
+      "city": "Berkeley",
+      "cityPage": "Goods",
+      "address": "1335 San Pablo Ave, Berkeley, CA 94702",
+      "site": "https://www.soltaqueriaberkeley.com/",
+      "instagram": "soltaqueriaberkeley"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_soltaqueria",
+      "asset": "/icons/sol-taqueria-v149.webp",
+      "attachment": "IMG_2265.png",
+      "source": "https://static.wixstatic.com/media/fab297_42e925a7e2a14b0c8cb14ff9b5e5d2e0~mv2.png",
+      "disposition": "Fitted the matching official sun emblem onto the supplied red background, preserving the full mark inside the tile. Inspected at 512 and 72 pixels.",
+      "luma": 0.1662
+    }
+  ],
+  "attachmentLedger": {
+    "IMG_2263.PNG": "Matched published location, phone, email and hours.",
+    "IMG_2259.PNG": "Confirmed official Instagram handle and website.",
+    "IMG_2265.png": "Supplied red sun emblem. Matched the artwork to the restaurant’s high-resolution PNG."
+  },
+  "linkedPanels": [
+    {
+      "brand": "b_soltaqueria",
+      "heading": "Menu and ordering",
+      "href": "https://www.soltaqueriaberkeley.com/online-ordering"
+    }
+  ],
+  "backgroundChecks": {
+    "b_wagyufactoryoakland": "/clips/review-DgEfcA7nO2a.mp4",
+    "b_chubbycattlebbqpleasanton": "/clips/chubby-cattle-bbq-pleasanton-b76.mp4"
+  },
+  "sourceDecisions": [
+    "Sol Taqueria already occupies the Berkeley Mexican tile under Goods. Its new Mexican category tile opens the same listing.",
+    "Restored the official name of the Taco with Cheese while preserving the menu item ID and price.",
+    "The Wagyu Factory caption and storefront footage confirm 528 34th Street in Oakland. The Chubby Cattle caption specifies Pleasanton and the public Instagram embed names @californiaslatest as a collaborator with @irenedony.",
+    "Both restaurants already have four inline films. The new clips play on the existing creator pages and in Watch. The restaurant review rows link to the creator and original post."
+  ],
+  "unresolved": [],
+  "goodsDescriptionSize": "15px"
+}

@@ -2985,6 +2985,7 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-music-0': 'b_alliemcintosh',
   'beasty-music-1': 'b_lyricsborn',
   'beasty-mexican-0': 'b_laparrillalocaoakland',
+  'beasty-mexican-1': 'b_soltaqueria',
   'beasty-mediterranean-0': 'b_manakishoven',
   'san-jose-goods2-38': 'b_manakishovensanjose',
   'oakland-goods2-59': 'b_laparrillalocaoakland',

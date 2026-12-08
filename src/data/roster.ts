@@ -931,9 +931,18 @@ export const ROSTER_SEED: LocalSeed[] = [
     logoTemplate: 'monogram', logoInitials: 'TF', logoFace: 'grotesk',
     site: 'https://www.farmacysf.com/',
   }),
-  seed('sol-taqueria', 'Sol Taqueria', 'Sol Taqueria', 'Mexican', '#B4531B', {
-    logoTemplate: 'monogram', logoInitials: 'ST', logoFace: 'slab',
+  seed('sol-taqueria', 'Sol Taqueria', 'Sol Taqueria', 'Mexican', '#C62724', {
+    icon: 'sol-taqueria-v149',
+    tagline: 'Jalisco-style tacos, huaraches and burritos on San Pablo Avenue.',
     site: 'https://www.soltaqueriaberkeley.com/',
+    instagram: 'soltaqueriaberkeley',
+    panels: [{
+      head: 'Menu and ordering',
+      links: [
+        { label: 'View the official menu', href: 'https://www.soltaqueriaberkeley.com/menus' },
+        { label: 'Order pickup or delivery', href: 'https://www.soltaqueriaberkeley.com/online-ordering' },
+      ],
+    }],
   }),
   seed('one-house-bakery', 'One House Bakery', 'One House Bak…', 'Bakery', '#6B4A22', {
     icon: 'one-house-bakery-v112',

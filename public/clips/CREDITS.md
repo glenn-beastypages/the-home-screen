@@ -1730,3 +1730,10 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DgjDzGTSiZ_.mp4` | [Instagram](https://www.instagram.com/reel/DgjDzGTSiZ_/) | Build-your-own Korean bowls at Bibim Grill, filmed by @munchingwkat during an invited visit. | 4s-19s of 31s -> 2594KB |
 | `review-DgooAI8ycgt.mp4` | [Instagram](https://www.instagram.com/reel/DgooAI8ycgt/) | Review by @sisicooksandeats at Little Plearn Thai Kitchen in Berkeley. | 18s-33s of 46s -> 1791KB |
 | `review-DgqDm7bPDUg.mp4` | [Instagram](https://www.instagram.com/reel/DgqDm7bPDUg/) | Bánh mì and Vietnamese coffee at Thiên Lý in South San Francisco, reviewed by @foodandsachi. The bundle was announced through Dec 20 in the original post. | 12s-27s of 29s -> 2221KB |
+
+## Batch 149 · December 7, 2026
+
+| Asset | Original | Credits | Excerpt |
+|---|---|---|---|
+| `review-Dgqj8G8B-Ld.mp4` | [Instagram](https://www.instagram.com/reel/Dgqj8G8B-Ld/) | All-you-can-eat Japanese BBQ and hot pot at Wagyu Factory in Oakland, reviewed by @bayarea_fooddreamz. | 3.5–18.5s of 42.7s |
+| `review-DgptEf3tVZk.mp4` | [Instagram](https://www.instagram.com/reel/DgptEf3tVZk/) | Gold-tier wagyu at Chubby Cattle BBQ in Pleasanton, reviewed by @irenedony in collaboration with @californiaslatest. Membership pricing is from the original post. | 14.4–29.4s of 29.8s |

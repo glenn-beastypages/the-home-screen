@@ -1626,4 +1626,5 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'the-hangar-sfo-v148': 0.06,
   'town-biscuits-v148': 0.6559,
   'toyitos-mini-bites-v148': 0.7957,
+  'sol-taqueria-v149': 0.1662,
 }

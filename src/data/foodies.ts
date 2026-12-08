@@ -3522,6 +3522,9 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "munchingwkat", "place": "Bibim Grill", "reel": "https://www.instagram.com/reel/DgjDzGTSiZ_/", "credit": "Build-your-own Korean bowls at Bibim Grill, filmed by @munchingwkat during an invited visit.", "clip": "creator"},
   {"by": "sisicooksandeats", "place": "Little Plearn Thai Kitchen", "city": "Berkeley", "brand": "b_littleplearnthaikitchen", "reel": "https://www.instagram.com/reel/DgooAI8ycgt/", "credit": "Review by @sisicooksandeats at Little Plearn Thai Kitchen in Berkeley.", "clip": true},
   {"by": "foodandsachi", "place": "Thiên Lý Vietnamese Kitchen", "city": "South San Francisco", "brand": "b_thienlyhouse", "reel": "https://www.instagram.com/reel/DgqDm7bPDUg/", "credit": "Bánh mì and Vietnamese coffee at Thiên Lý in South San Francisco, reviewed by @foodandsachi. The bundle was announced through Dec 20 in the original post.", "clip": true},
+  // Batch 149.
+  {"by": "bayarea_fooddreamz", "place": "Wagyu Factory — Oakland", "city": "Oakland", "brand": "b_wagyufactoryoakland", "reel": "https://www.instagram.com/reel/Dgqj8G8B-Ld/", "credit": "All-you-can-eat Japanese BBQ and hot pot at Wagyu Factory in Oakland, reviewed by @bayarea_fooddreamz.", "clip": "creator"},
+  {"by": "irenedony", "place": "Chubby Cattle BBQ — Pleasanton", "city": "Pleasanton", "brand": "b_chubbycattlebbqpleasanton", "reel": "https://www.instagram.com/reel/DgptEf3tVZk/", "credit": "Gold-tier wagyu at Chubby Cattle BBQ in Pleasanton, reviewed by @irenedony in collaboration with @californiaslatest. Membership pricing is from the original post.", "clip": "creator", "featuring": ["californiaslatest"]},
 ]
 
 /*
