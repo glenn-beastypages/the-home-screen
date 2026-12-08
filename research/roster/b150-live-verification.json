@@ -1,0 +1,64 @@
+{
+  "verifiedAt": "2026-12-08T15:48:27.929023+00:00",
+  "releaseCommit": "d5cd5ca774c8e65123e4d95f954cfb5c8c49e2f5",
+  "renderDeploy": "dep-dcc24plg1s2s73ejvpug",
+  "lastGlennRow": 256167,
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-DVcTGFjH.js": "af4e97358401cdb56a5df4f25eb835410209c29638612e6bd94618684c0d300d",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "Chrome": {
+    "clipsPlayed": 19,
+    "originalPostAndCreatorLinks": 2,
+    "businessBackgroundsPlayed": 3,
+    "artworkOpened": 8,
+    "listingsOpenedWithMenuLinks": 11,
+    "directoryTilesOpened": 6,
+    "dishdashLocationLinksVisible": true,
+    "goodsListingOpened": true,
+    "mediaHashesMatched": 46
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 19,
+    "originalPostAndCreatorLinks": 2,
+    "businessBackgroundsPlayed": 3,
+    "artworkOpened": 8,
+    "listingsOpenedWithMenuLinks": 11,
+    "directoryTilesOpened": 6,
+    "dishdashLocationLinksVisible": true,
+    "goodsListingOpened": true,
+    "mediaHashesMatched": 46
+  },
+  "newDirectorySeats": [
+    "beasty-middleeastern-0",
+    "beasty-indian-8",
+    "napa-goods2-0",
+    "beasty-diner2-5",
+    "menlo-park-goods2-0",
+    "beasty-diner2-6",
+    "sunnyvale-goods-9",
+    "cupertino-goods2-4",
+    "milpitas-goods2-12",
+    "san-jose-goods2-43",
+    "fremont-goods2-12",
+    "sunnyvale-goods2-2",
+    "dublin-goods2-3",
+    "beasty-foodies2-457",
+    "beasty-foodies2-458",
+    "beasty-foodies2-459",
+    "beasty-foodies2-460"
+  ],
+  "localSignedInChromeWatchClipsPlayed": [
+    "/clips/review-DduOMadvoCb.mp4",
+    "/clips/review-Dal8D9mhtjz.mp4"
+  ],
+  "dataAudit": "Same 18 existing film-count errors as the preceding main revision."
+}
