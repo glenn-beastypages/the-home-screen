@@ -1125,7 +1125,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "aloha_stephanie",
     "name": "@aloha_stephanie",
-    "label": "aloha_stephanie"
+    "label": "aloha_stephanie",
+    "instagram": "aloha_stephanie",
+    "icon": "foodie-aloha-stephanie-v151"
   },
   {
     "handle": "zoegabon",
@@ -2252,6 +2254,15 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "blacktigereats", "name": "Teason Miao", "label": "Black Tiger Eats", "instagram": "blacktigereats", "icon": "foodie-blacktigereats-v150"},
   {"handle": "traveljeanieous", "name": "Jeanie Fang", "label": "Travel Jeanieous", "instagram": "traveljeanieous", "icon": "foodie-traveljeanieous-v150"},
   {"handle": "irenieeweeniee", "name": "Irene", "label": "Irenieeweeniee", "instagram": "irenieeweeniee", "icon": "foodie-irenieeweeniee-v150"},
+  // Batch 151.
+  {"handle": "noellexplores", "name": "Noelle Salta", "label": "Noelle Explores", "instagram": "noellexplores", "icon": "foodie-noellexplores-v151"},
+  {"handle": "carolsaebee", "name": "Carol Kim", "label": "Carol Kim", "instagram": "carolsaebee", "icon": "foodie-carolsaebee-v151"},
+  {"handle": "kimmy.eatz", "name": "Kim", "label": "Kimmy Eatz", "instagram": "kimmy.eatz", "icon": "foodie-kimmy-eatz-v151"},
+  {"handle": "shane.shmacks", "name": "Shane", "label": "Shane Shmacks", "instagram": "shane.shmacks", "icon": "foodie-shane-shmacks-v151"},
+  {"handle": "vithsensemarketing", "name": "Vith Sense Marketing", "label": "Vith Sense Marketing", "instagram": "vithsensemarketing", "icon": "foodie-vithsensemarketing-v151", "cuisine": "Food films"},
+  {"handle": "withcarmina", "name": "Carmina", "label": "With Carmina", "instagram": "withcarmina", "icon": "foodie-withcarmina-v151"},
+  {"handle": "bayarea707citytours", "name": "Bay Area 707 City Tours", "label": "Bay Area 707 City Tours", "instagram": "bayarea707citytours", "icon": "foodie-bayarea707citytours-v151", "cuisine": "Bay Area city tours"},
+  {"handle": "yay_area_food_reviews", "name": "Yay Area Food Reviews", "label": "Yay Area Food Reviews", "instagram": "yay_area_food_reviews", "icon": "foodie-yay-area-food-reviews-v151"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3547,6 +3558,26 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "irenieeweeniee", "place": "Son & Garden — San Francisco", "city": "San Francisco", "brand": "b_sonandgardensanfrancisco", "reel": "https://www.instagram.com/reel/DepMH3zTBSx/", "credit": "Brunch and tea at Son & Garden in San Francisco, reviewed by @irenieeweeniee. Instagram collaboration with @sonandgarden.", "clip": true, "featuring": ["sonandgarden"]},
   {"by": "smackinfood", "place": "Kodawari Japanese Cuisine", "city": "San Mateo", "brand": "b_kodawarisushi", "reel": "https://www.instagram.com/reel/DY-EmQ8h7Xn/", "credit": "Kaisen don and beef katsu at Kodawari in San Mateo, reviewed by @smackinfood. Instagram collaboration with @kodawarijapanesecuisine.", "clip": true, "featuring": ["kodawarijapanesecuisine"]},
   {"by": "smackinfood", "place": "Ace King BBQ", "city": "Newark", "brand": "b_acekingbbq", "reel": "https://www.instagram.com/reel/DWm_J8tjw6T/", "credit": "Skewers at Ace King BBQ in Newark, reviewed by @smackinfood. Instagram collaboration with @acekingnewark.", "clip": "creator", "featuring": ["acekingnewark"]},
+  // Batch 151.
+  {"by": "celineeats", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DVcckNViRKA/", "credit": "Building a sushi box by the piece. Filmed by @celineeats. Instagram collaboration with @buriburiburlingame.", "clip": true, "featuring": ["buriburiburlingame"]},
+  {"by": "noellexplores", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DfqhVRsRmnG/", "credit": "Nigiri and rolls in a build-your-own sushi box. Filmed by @noellexplores. Instagram collaboration with @buriburiburlingame.", "clip": true, "featuring": ["buriburiburlingame"]},
+  {"by": "__tiiipppseats", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DXuiE7igFQw/", "credit": "The Buri Buri stop from a Burlingame food crawl. Filmed by @__tiiipppseats. Instagram collaboration with @buriburiburlingame.", "clip": "creator", "featuring": ["buriburiburlingame"]},
+  {"by": "orangeginger", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DSv4UgCD9FC/", "credit": "Mix-and-match sushi by the piece. Filmed by @orangeginger. Instagram collaboration with @buriburiburlingame.", "clip": "creator", "featuring": ["buriburiburlingame"]},
+  {"by": "beaut.eats", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DSQL-KGjwGi/", "credit": "Build-your-own nigiri and sushi bento. Filmed by @beaut.eats. Instagram collaboration with @bayareafeast.", "clip": "creator", "featuring": ["bayareafeast"]},
+  {"by": "mamamarquez888", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DSLlXYMEnNn/", "credit": "Sushi rolls and nigiri from the Burlingame counter. Filmed by @mamamarquez888. Instagram collaboration with @buriburiburlingame.", "clip": "creator", "featuring": ["buriburiburlingame"]},
+  {"by": "kimoni.eatss", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DSLXPi6kgA7/", "credit": "A look inside Buri Buri during its grand opening. Filmed by @kimoni.eatss. Instagram collaboration with @downtownburlingame.", "clip": true, "featuring": ["downtownburlingame"]},
+  {"by": "aloha_stephanie", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DTWF6S9kplA/", "credit": "A sushi picnic after a visit to Buri Buri. Filmed by @aloha_stephanie.", "clip": "creator"},
+  {"by": "carolsaebee", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DdKQ_kay7bG/", "credit": "A visit to Buri Buri’s downtown Burlingame sushi counter. Filmed by @carolsaebee.", "clip": "creator"},
+  {"by": "kimmy.eatz", "place": "Buri Buri Burlingame", "city": "Burlingame", "brand": "b_buriburiburlingame", "reel": "https://www.instagram.com/reel/DS5_eiPkpDZ/", "credit": "Building a sushi box in Burlingame. Filmed by @kimmy.eatz.", "clip": "creator"},
+  {"by": "biteswithnatalia", "place": "Yami Bowl Bar & BBQ", "city": "San Jose", "brand": "b_yamibowl", "reel": "https://www.instagram.com/reel/DgsjIo5S5fw/", "credit": "Noodles and barbecue at Yami Bowl. Filmed by @biteswithnatalia. Instagram collaboration with @thebayarea.lifestyle.", "clip": "creator", "featuring": ["thebayarea.lifestyle"]},
+  {"by": "shane.shmacks", "place": "Chowrasta — Fremont", "city": "Fremont", "brand": "b_chowrastafremont", "reel": "https://www.instagram.com/reel/Dgqw9nmRayX/", "credit": "A tasting at Chowrasta in Fremont. Filmed by @shane.shmacks. Instagram collaboration with @chowrastafca.", "clip": true, "featuring": ["chowrastafca"]},
+  {"by": "vithsensemarketing", "place": "Chowrasta — Fremont", "city": "Fremont", "brand": "b_chowrastafremont", "reel": "https://www.instagram.com/reel/DaldKNGvDyt/", "credit": "How Chowrasta makes dum biryani. Filmed by @vithsensemarketing.", "clip": true},
+  {"by": "vithsensemarketing", "place": "Chowrasta — Fremont", "city": "Fremont", "brand": "b_chowrastafremont", "reel": "https://www.instagram.com/reel/Daa6_OKpK1X/", "credit": "From Chowrasta’s kitchen to the table. Filmed by @vithsensemarketing. Instagram collaboration with @chowrastafca.", "clip": true, "featuring": ["chowrastafca"]},
+  {"by": "withcarmina", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/Dgq2ZSlAICL/", "credit": "A look at the Mini Backyard Boogie platter. Filmed by @withcarmina. Instagram collaboration with @backyardbbq707.", "clip": true, "featuring": ["backyardbbq707"]},
+  {"by": "realtorandreviewer", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/Db3wZ5xvSJ7/", "credit": "Brisket and sides from Traballo’s. Filmed by @realtorandreviewer. Instagram collaboration with @backyardbbq707.", "clip": true, "featuring": ["backyardbbq707"]},
+  {"by": "bayareafoodz", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DRVugO3gc5i/", "credit": "Inside the family-run barbecue kitchen. Filmed by @bayareafoodz. Instagram collaboration with @backyardbbq707.", "clip": true, "featuring": ["backyardbbq707"]},
+  {"by": "bayarea707citytours", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DOznVTNkavq/", "credit": "Brisket sandwich and fries at Traballo’s. Filmed by @bayarea707citytours.", "clip": "creator"},
+  {"by": "yay_area_food_reviews", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DeI_XNBSj9O/", "credit": "A barbecue plate at Traballo’s in Benicia. Filmed by @yay_area_food_reviews.", "clip": "creator"},
 ]
 
 /*

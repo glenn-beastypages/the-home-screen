@@ -3142,4 +3142,18 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-458': 'b_foodieblacktigereats',
   'beasty-foodies2-459': 'b_foodietraveljeanieous',
   'beasty-foodies2-460': 'b_foodieirenieeweeniee',
+
+  // Batch 151.
+  'burlingame-goods2-6': 'b_buriburiburlingame',
+  'beasty-sushi2-4': 'b_buriburiburlingame',
+  'fremont-goods-3': 'b_chowrastafremont',
+  'beasty-indian-9': 'b_chowrastafremont',
+  'beasty-foodies2-461': 'b_foodienoellexplores',
+  'beasty-foodies2-462': 'b_foodiecarolsaebee',
+  'beasty-foodies2-463': 'b_foodiekimmyeatz',
+  'beasty-foodies2-464': 'b_foodieshaneshmacks',
+  'beasty-foodies2-465': 'b_foodievithsensemarketing',
+  'beasty-foodies2-466': 'b_foodiewithcarmina',
+  'beasty-foodies2-467': 'b_foodiebayarea707citytours',
+  'beasty-foodies2-468': 'b_foodieyayareafoodreviews',
 }

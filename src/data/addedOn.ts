@@ -1498,4 +1498,15 @@ export const ADDED_ON: Record<string, string> = {
   'b_georgeandkins': '2026-12-08',
   'b_sonandgardenmenlopark': '2026-12-08',
   'b_sonandgardensanfrancisco': '2026-12-08',
+  // Batch 151.
+  'b_buriburiburlingame': '2026-12-08',
+  'b_chowrastafremont': '2026-12-08',
+  'b_foodiebayarea707citytours': '2026-12-08',
+  'b_foodiecarolsaebee': '2026-12-08',
+  'b_foodiekimmyeatz': '2026-12-08',
+  'b_foodienoellexplores': '2026-12-08',
+  'b_foodieshaneshmacks': '2026-12-08',
+  'b_foodievithsensemarketing': '2026-12-08',
+  'b_foodiewithcarmina': '2026-12-08',
+  'b_foodieyayareafoodreviews': '2026-12-08',
 }

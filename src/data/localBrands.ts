@@ -2689,7 +2689,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     "tagline": "Indian and Pan-Asian cooking. The restaurant says its meats are hand-slaughtered Zabiha halal.",
     "color": "#1a1a1a",
     "prep": 0,
-    "category": "Indian Food",
+    "category": "Indian Cuisine",
     "address": "4137 Bay St, Fremont, CA 94538",
     "phone": "(510) 771-9747",
     "hours": "Mon–Thu 11:30am–3pm and 5:30–10pm, Fri–Sat 11:30am–10:30pm, Sun 11:30am–10pm",
@@ -4578,22 +4578,9 @@ export const LOCAL_SEED: LocalSeed[] = [
     phone: '(707) 342-7748',
     address: '3001 Bayshore Rd Ste 1, Benicia, CA 94510',
     site: 'https://traballosbackyardbbq.com/',
-    /*
-      NO ICON, AND THIS ONE IS IMPORTANT.
-
-      The obvious pick — the transparent 1024px badge used on every page of
-      their site — has four errors baked into the artwork: it reads "BACKKYARD",
-      "3001 Beyshove Rd", "Benicta CA" and "@Backyardbbg707". Their own footer,
-      contact page and Instagram all say Backyard, Bayshore, Benicia and
-      @backyardbbq707. Their T-SHIRT artwork carries the correct wording, so the
-      site badge is a corrupted regeneration of the real mark.
-
-      Publishing it would put a misspelled address and a dead Instagram handle
-      on their page. The app draws its own mark until they send a clean file.
-    */
-    logoTemplate: 'badge',
-    logoFace: 'slab',
-    logoInitials: 'TB',
+    icon: 'traballos-backyard-bbq-v151',
+    instagram: 'backyardbbq707',
+    clip: {"src": "/clips/review-Df3K4l7zoyo.mp4", "poster": "/clips/review-Df3K4l7zoyo-poster.webp", "href": "https://www.instagram.com/reel/Df3K4l7zoyo/", "credit": "A look at the barbecue from the kitchen. Filmed by @backyardbbq707.", "platform": "Instagram"},
     items: [],
     /* Their whole published menu, read from https://traballosbackyardbbq.com/ on 2026-09-04 with their own photos; sections as they publish them. */
     sections: [
@@ -6594,7 +6581,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     prep: 0,
     /* Dublin's Indian seat is Pippal's. Yellow sheet rather than a second
        Indian tile on the numbered page. */
-    category: 'Indian food',
+    category: 'Indian Cuisine',
     phone: '(925) 556-9999',
     address: '6830 Village Parkway, Dublin, CA 94568',
     site: 'https://www.biryaniz.com/',
@@ -100056,7 +100043,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     "tagline": "Biryani, curries, and vegetarian dishes in Brentwood.",
     "color": "#591323",
     "prep": 0,
-    "category": "Indian Food",
+    "category": "Indian Cuisine",
     "icon": "biryani-pot-brentwood-v139",
     "items": [],
     "address": "3130 Balfour Rd, Suite E, Brentwood, CA 94513",
@@ -101062,4 +101049,54 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  {
+    "slug": "buri-buri-burlingame",
+    "name": "Buri Buri Burlingame",
+    "label": "Buri Buri",
+    "cuisine": "Sushi and bento",
+    "tagline": "Pick your own nigiri and rolls by the piece in downtown Burlingame.",
+    "color": "#eff8f8",
+    "prep": 0,
+    "category": "Sushi",
+    "icon": "buri-buri-burlingame-v151",
+    "address": "1100 Howard Ave Ste D, Burlingame, CA 94010",
+    "phone": "(650) 273-7399",
+    "email": "anne@buri-buri.com",
+    "instagram": "buriburiburlingame",
+    "site": "https://www.buriburlingame.com/menu",
+    "siteCta": "See the menu",
+    "contactOnly": "The sushi selection changes daily. See the restaurant’s menu before you visit.",
+    "clip": {
+      "src": "/clips/review-DR_DJ33iT4_.mp4",
+      "poster": "/clips/review-DR_DJ33iT4_-poster.webp",
+      "href": "https://www.instagram.com/reel/DR_DJ33iT4_/",
+      "credit": "A look at the sushi counter. Filmed by @buriburiburlingame.",
+      "platform": "Instagram"
+    },
+    "items": []
+  },
+  {
+    "slug": "chowrasta-fremont",
+    "name": "Chowrasta — Fremont",
+    "label": "Chowrasta",
+    "cuisine": "Hyderabadi Indian",
+    "tagline": "Dum biryani, curries and Zafrani chai in Fremont.",
+    "color": "#dbc8a1",
+    "prep": 0,
+    "category": "Indian Cuisine",
+    "icon": "chowrasta-fremont-v151",
+    "address": "39370 Civic Center Dr Suite A, Fremont, CA 94538",
+    "phone": "(510) 771-9677",
+    "email": "ecomshahi@gmail.com",
+    "hours": "Mon–Thu 11am–3pm and 5–10:30pm, Fri–Sat 11am–3pm and 5–11pm, Sun 11:30am–3pm and 5–11pm",
+    "instagram": "chowrastafca",
+    "site": "https://chowrastafca.com/",
+    "orderUrl": "https://online-ordering.innowi.com/branch/chowrasta",
+    "siteCta": "View menu and order",
+    "dietary": [
+      "Halal"
+    ],
+    "contactOnly": "Chowrasta describes its food as Zabiha halal. See the restaurant’s menu for current prices.",
+    "items": []
+  }
 ]

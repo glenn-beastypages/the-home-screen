@@ -1636,4 +1636,17 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'george-and-kins-v150': 0.9387,
   'house-of-raha-v150': 0.0272,
   'son-and-garden-v150': 0.8934,
+  // Batch 151.
+  'buri-buri-burlingame-v151': 0.7805,
+  'chowrasta-fremont-v151': 0.4655,
+  'foodie-aloha-stephanie-v151': 0.2563,
+  'foodie-bayarea707citytours-v151': 0.5421,
+  'foodie-carolsaebee-v151': 0.093,
+  'foodie-kimmy-eatz-v151': 0.3977,
+  'foodie-noellexplores-v151': 0.5363,
+  'foodie-shane-shmacks-v151': 0.2242,
+  'foodie-vithsensemarketing-v151': 0.8455,
+  'foodie-withcarmina-v151': 0.1955,
+  'foodie-yay-area-food-reviews-v151': 0.2149,
+  'traballos-backyard-bbq-v151': 0.1257,
 }

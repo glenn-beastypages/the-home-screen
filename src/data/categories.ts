@@ -153,7 +153,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   { kind: 'burritos', heading: 'Burritos', about: 'Taquerias and shops for burritos', wall: wall('diner'), test: /\bburritos?\b/i },
   { kind: 'popupcatering', heading: 'Pop-up/Catering', about: 'Food and drink pop-ups available for events', wall: wall('catering'), test: /pop[ -]?up/i },
   { kind: 'elsalvadoran', heading: 'El Salvadoran', about: 'Salvadoran food and pupuserías', wall: wall('diner'), test: /salvadoran|pupuser[ií]a/i },
-  { kind: 'indian', heading: 'Indian Food', about: 'Indian restaurants, regional cooking, and biryani', wall: wall('diner'), test: /\bindian\b/i, not: /pizza/i },
+  { kind: 'indian', heading: 'Indian Cuisine', about: 'Indian restaurants, regional cooking, and biryani', wall: wall('diner'), test: /\bindian\b/i, not: /pizza/i },
   { kind: 'thai', heading: 'Thai', about: 'Thai restaurants and Thai cooking', wall: wall('diner'), test: /\bthai\b/i, not: /massage|tea shop/i },
   { kind: 'peruvian', heading: 'Peruvian', about: 'Peruvian restaurants and ceviche', wall: wall('diner'), test: /peruvian|cevicher/i },
   { kind: 'jamaican', heading: 'Jamaican', about: 'Jamaican restaurants and jerk cooking', wall: wall('bbq'), test: /jamaican|jerk chicken/i },
