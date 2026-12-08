@@ -1,0 +1,53 @@
+{
+  "verifiedAt": "2026-12-08T06:32:48.309938+00:00",
+  "releaseCommit": "13aec0cfeb488b23703d9c840de4837a0ac41475",
+  "renderDeploy": "dep-dcbq1gdg1s2s73e7mqvg",
+  "lastGlennRow": 256108,
+  "health": {
+    "/api/health": 200,
+    "/goods/api/health": 200
+  },
+  "pagesAssets": {
+    "/assets/index-BvkTZyZO.js": "7ce1f6e63ea31995d004a839c541dc28ea32263fe908aaa95e809f0f42e36334",
+    "/assets/index-N9XkwHn_.css": "fba1acfb0068bd5a4535957c011eab4e183a6de6fb0c67732af0c95b61f64def"
+  },
+  "goodsAssets": {
+    "/goods/assets/index-CaxadSYj.js": "e0b212cfc3624023a3b188c852f54ec728f05423f1d4b94e2e613add9905a200",
+    "/goods/assets/index-BBXwda6l.css": "abcae31966124945cb32a5e1842f3332b124c20ab56c734887b9dbfab11c95f9"
+  },
+  "Chrome": {
+    "clipsPlayed": 2,
+    "businessToCreatorAndOriginalLinks": 2,
+    "existingBusinessBackgroundsPlayed": 2,
+    "solTaqueriaMexicanTileOpened": true,
+    "solTaqueriaBerkeleyTileOpened": true,
+    "solTaqueriaOrderLinkVerified": true,
+    "solTaqueriaContactAndMenuVerified": true,
+    "goodsListingOpened": true
+  },
+  "iPhoneWebKit": {
+    "clipsPlayed": 2,
+    "businessToCreatorAndOriginalLinks": 2,
+    "existingBusinessBackgroundsPlayed": 2,
+    "solTaqueriaMexicanTileOpened": true,
+    "solTaqueriaBerkeleyTileOpened": true,
+    "solTaqueriaOrderLinkVerified": true,
+    "solTaqueriaContactAndMenuVerified": true,
+    "goodsListingOpened": true
+  },
+  "mediaAndArtworkHashes": {
+    "/clips/review-DgptEf3tVZk-poster.webp": "f6cafdca6362cbf153f4c342ac98e9653871774695106fc7fc03a278e68baef7",
+    "/clips/review-DgptEf3tVZk.mp4": "d22bb1c0f2fae763e9371fd3a2bb51a31313061246a3c92a8cadd4488567414b",
+    "/clips/review-Dgqj8G8B-Ld-poster.webp": "905dd003facfa6d7a9177d0b3b29b35c91cb05cd04d979837eb85cb439a44349",
+    "/clips/review-Dgqj8G8B-Ld.mp4": "70a9a1c33f15a5fa9b373390cf53fe2c56da67b1943a6d8bf74d603adc6feace",
+    "/icons/sol-taqueria-v149.webp": "3897f4f40dde9788601d841c375c176c998885f49dbed9d1823ca78b5e876b97"
+  },
+  "newDirectorySeats": [
+    "beasty-mexican-1"
+  ],
+  "localSignedInChromeWatchClipsPlayed": [
+    "/clips/review-Dgqj8G8B-Ld.mp4",
+    "/clips/review-DgptEf3tVZk.mp4"
+  ],
+  "dataAudit": "Same 18 existing film-count errors as the preceding main revision."
+}
