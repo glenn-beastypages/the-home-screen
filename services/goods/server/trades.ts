@@ -84,10 +84,18 @@ const shipmentCommand = z.discriminatedUnion("action", [
     .object({
       action: z.literal("tracking"),
       carrier: z.string().trim().min(2).max(32),
+      // Carriers print tracking numbers in spaced groups; members paste them that way.
       code: z
         .string()
-        .trim()
-        .regex(/^[a-z\d-]{6,40}$/i),
+        .transform((value) => value.replace(/\s+/g, ""))
+        .pipe(
+          z
+            .string()
+            .regex(
+              /^[a-z\d-]{6,40}$/i,
+              "Enter the tracking number from your receipt.",
+            ),
+        ),
     })
     .strict(),
 ]);

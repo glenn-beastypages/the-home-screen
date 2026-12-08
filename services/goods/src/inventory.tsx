@@ -51,7 +51,7 @@ export function Inventory() {
     return (
       <Empty
         title="Sell your goods"
-        body="List an item for sale or trade."
+        body=""
         action={{ label: "Create an account", to: "/signup?returnTo=/sell" }}
       >
         <Link className="text-button" to="/login?returnTo=/sell">
@@ -112,6 +112,7 @@ export function Inventory() {
               <Link to={"/sell/" + l.id}>
                 <Photo listing={l} />
                 <div className="inventory-card-heading">
+                  {l.code && <span className="code-pill">{l.code}</span>}
                   <Status value={l.status} />
                 </div>
                 <h3>{l.title || "Untitled draft"}</h3>
@@ -143,15 +144,7 @@ export function Inventory() {
               history: "No listing history",
             }[tab] || "No listings yet"
           }
-          body={
-            {
-              all: "Add a photo and a few details to list your first item.",
-              draft: "Unpublished listings you save will appear here.",
-              reserved: "Items reserved for a trade or order appear here.",
-              history: "Find your completed and archived listings here.",
-              active: "Published items appear here while they are available.",
-            }[tab] || ""
-          }
+          body=""
         />
       )}
     </>
@@ -375,7 +368,12 @@ export function ListingEditor({ id }: { id?: string }) {
       return { ...f, photos };
     });
   };
-  const priceText = form.price.trim();
+  // "$60" and "1,250" are how people write prices. Only commas that group thousands are
+  // dropped; "12,50" stays invalid rather than becoming 1250.
+  const typedPrice = form.price.trim().replace(/^\$\s*/, "");
+  const priceText = /^\d{1,3}(?:,\d{3})+(?:\.\d{0,2})?$/.test(typedPrice)
+    ? typedPrice.replace(/,/g, "")
+    : typedPrice;
   const priceCents =
     priceText === "" ? null : Math.round(Number(priceText) * 100);
   const invalidPrice =
@@ -501,7 +499,9 @@ export function ListingEditor({ id }: { id?: string }) {
       sessionStorage.removeItem(cacheKey + ":operation");
       toast(
         status === "active"
-          ? "Your listing is live."
+          ? id && listing?.status === "active"
+            ? "Changes saved."
+            : "Your listing is live."
           : status === "archived"
             ? "Listing moved to history."
             : "Draft saved.",
@@ -511,7 +511,7 @@ export function ListingEditor({ id }: { id?: string }) {
       );
       const returnToTrade =
         returnTo &&
-        /^\/(?:items\/[a-f0-9-]{36}\?offer=1|trades\/[a-f0-9-]{36})$/i.test(
+        /^\/(?:(?:items|inbox)\/[a-f0-9-]{36}\?offer=1|sellers\/[\w-]{1,64}\?offer=1|trades\/[a-f0-9-]{36})$/i.test(
           returnTo,
         );
       if (status === "active")
@@ -528,7 +528,7 @@ export function ListingEditor({ id }: { id?: string }) {
     return (
       <Empty
         title="Your next good listing."
-        body="Sign in to add photos and publish your item."
+        body=""
         action={{
           label: "Sign in",
           to:
@@ -563,7 +563,7 @@ export function ListingEditor({ id }: { id?: string }) {
     description: form.description,
     category: form.category,
     condition: form.condition,
-    priceCents,
+    priceCents: invalidPrice ? null : priceCents,
     tradeEnabled: form.tradeEnabled,
     tradePreferences: form.tradePreferences,
     status: "active",
@@ -596,8 +596,8 @@ export function ListingEditor({ id }: { id?: string }) {
           <h2>{listing.title}</h2>
           <p className="muted">
             {listing.status === "reserved"
-              ? "This item is reserved. Its details stay fixed until the order or trade is resolved."
-              : "This listing is preserved in history or has been restricted. Its original details stay attached to past exchanges."}
+              ? "This item is reserved."
+              : "This listing is preserved in history or has been restricted."}
           </p>
           <div className="editor-preview">
             <Photo listing={listing} />
@@ -620,10 +620,13 @@ export function ListingEditor({ id }: { id?: string }) {
               >
                 <button
                   onClick={() => {
-                    if (i < step) goToStep(i);
+                    if (i < step) return goToStep(i);
+                    for (let stage = step; stage < i; stage++)
+                      if (showIssues(stage, validate(stage))) return;
+                    if (i > step) goToStep(i);
                   }}
                   aria-current={i === step ? "step" : undefined}
-                  disabled={i > step}
+                  disabled={i > step && !id}
                 >
                   <span>{i < step ? <Check size={14} /> : i + 1}</span>
                   {name}
@@ -638,10 +641,6 @@ export function ListingEditor({ id }: { id?: string }) {
                   <h2 id="listing-step-heading" tabIndex={-1}>
                     Add photos
                   </h2>
-                  <p className="muted">
-                    Add up to six clear photos. The first one is your cover.
-                    JPEG, PNG or WebP, up to 10 MB each.
-                  </p>
                   <input
                     ref={input}
                     type="file"
@@ -805,11 +804,9 @@ export function ListingEditor({ id }: { id?: string }) {
                         rows={5}
                         value={form.description}
                         onChange={(e) => set("description", e.target.value)}
-                        placeholder="Tell us about the fit, condition and any details worth knowing."
                       />
                       <small id="listing-description-hint">
-                        {form.description.length}/1000 · Describe your item’s
-                        condition and any wear or flaws.
+                        {form.description.length}/1000
                       </small>
                       {inlineError("description")}
                     </label>
@@ -864,24 +861,15 @@ export function ListingEditor({ id }: { id?: string }) {
                         )}
                       </span>
                       <input
-                        {...field("price", "listing-price-hint")}
+                        {...field("price")}
                         aria-labelledby="listing-price-label"
                         type="text"
                         inputMode="decimal"
                         required={!form.tradeEnabled}
                         value={form.price}
                         onChange={(e) => set("price", e.target.value)}
-                        placeholder={
-                          form.tradeEnabled
-                            ? "Leave blank for trade only"
-                            : "e.g. 45.00"
-                        }
+                        placeholder="e.g. 45.00"
                       />
-                      <small id="listing-price-hint">
-                        {form.tradeEnabled
-                          ? "Used to compare trade offers."
-                          : "Your asking price."}
-                      </small>
                       {inlineError("price")}
                     </label>
                     <label className="check-label">
@@ -912,7 +900,6 @@ export function ListingEditor({ id }: { id?: string }) {
                         </span>
                         <textarea
                           aria-labelledby="listing-trade-preferences-label"
-                          aria-describedby="listing-trade-preferences-hint"
                           rows={3}
                           maxLength={500}
                           value={form.tradePreferences}
@@ -921,9 +908,6 @@ export function ListingEditor({ id }: { id?: string }) {
                           }
                           placeholder="e.g. Like-new sneakers in size 9"
                         />
-                        <small id="listing-trade-preferences-hint">
-                          What you’d like to receive in a trade.
-                        </small>
                       </label>
                     )}
                   </div>
@@ -934,9 +918,6 @@ export function ListingEditor({ id }: { id?: string }) {
                   <h2 id="listing-step-heading" tabIndex={-1}>
                     Review your listing
                   </h2>
-                  <p className="muted">
-                    Check the photos and details before publishing.
-                  </p>
                   <div className="listing-preview">
                     <Photo listing={preview} />
                     <div>
@@ -947,7 +928,9 @@ export function ListingEditor({ id }: { id?: string }) {
                       <p className="muted">
                         {form.category} · {form.condition}
                       </p>
-                      <h3>{money(preview.priceCents)}</h3>
+                      {preview.priceCents !== null && (
+                        <h3>{money(preview.priceCents)}</h3>
+                      )}
                       <p className="preserve-lines">{form.description}</p>
                       {!form.tradeEnabled &&
                         form.shipsPurchases &&
@@ -1016,12 +999,11 @@ export function ListingEditor({ id }: { id?: string }) {
                 <Photo listing={preview} />
                 <div className="preview-caption">
                   <strong>{form.title || "Your item"}</strong>
-                  {priceCents !== null && <span>{money(priceCents)}</span>}
+                  {priceCents !== null && !invalidPrice && (
+                    <span>{money(priceCents)}</span>
+                  )}
                   {form.condition && <small>{form.condition}</small>}
                 </div>
-                {!form.photos.length && (
-                  <p>Your first photo becomes the cover.</p>
-                )}
               </aside>
             )}
           </div>
@@ -1030,7 +1012,7 @@ export function ListingEditor({ id }: { id?: string }) {
       {archive && (
         <Confirm
           title="Remove this listing?"
-          body="The item will move to history. Pending trade offers for it will close. Past exchanges keep their original record."
+          body="The item will move to history. Pending trade offers for it will close."
           onClose={() => setArchive(false)}
           onConfirm={() => save("archived")}
           busy={busy}

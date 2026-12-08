@@ -122,7 +122,7 @@ function AppRoute({ route }: { route: string }) {
   return (
     <Empty
       title="Page unavailable"
-      body="Browse the marketplace or go back to your previous page."
+      body=""
       action={{ label: "Explore goods", to: "/explore" }}
     />
   );
@@ -329,10 +329,34 @@ export default function App() {
   }, [toast]);
   useEffect(() => {
     const path = route.split("?")[0];
+    const section = path.split("/")[1] ?? "";
+    const titles: Record<string, string> = {
+      "": "Secondhand marketplace",
+      explore: "Explore",
+      favorites: "Saved goods",
+      "saved-searches": "Saved searches",
+      items: "Item",
+      sellers: "Seller shelf",
+      sell: "Your listings",
+      practice: "Practice",
+      orders: "Orders",
+      trades: "Trades",
+      inbox: "Inbox",
+      notifications: "Notifications",
+      profile: "Your profile",
+      settings: "Account settings",
+      admin: "Moderation",
+      "purple-ribbon-concierge": "Purple Ribbon Concierge",
+      "closets-for-a-cause": "Purple Ribbon Concierge",
+      "managed-resale": "Managed resale",
+      login: "Sign in",
+      signup: "Create an account",
+      "forgot-password": "Reset password",
+      "reset-password": "Reset password",
+      about: "How it works",
+    };
     document.title =
-      (path === "/"
-        ? "Secondhand marketplace"
-        : path.split("/")[1].replace(/^./, (c) => c.toUpperCase())) +
+      (Object.hasOwn(titles, section) ? titles[section] : "Page unavailable") +
       " · BSTY Goods";
   }, [route]);
   const requireUser = (
@@ -343,6 +367,12 @@ export default function App() {
     return false;
   };
   const active = route.split("?")[0];
+  const authRoute = [
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/reset-password",
+  ].includes(active);
   const showSearch = ![
     "/explore",
     "/login",
@@ -382,7 +412,7 @@ export default function App() {
             {nav.slice(1, 4).map((n) => (
               <Link
                 className={
-                  (n.path === "/" ? active === "/" : active.startsWith(n.path))
+                  active === n.path || active.startsWith(n.path + "/")
                     ? "selected"
                     : ""
                 }
@@ -453,7 +483,14 @@ export default function App() {
                 <Avatar profile={user} size={35} />
               </Link>
             ) : (
-              <Link className="button compact header-signin" to="/login">
+              <Link
+                className="button compact header-signin"
+                to={
+                  authRoute
+                    ? "/login"
+                    : "/login?returnTo=" + encodeURIComponent(route)
+                }
+              >
                 Sign in <ArrowRight size={15} />
               </Link>
             )}
@@ -512,9 +549,7 @@ export default function App() {
             key={path}
             to={path}
             className={
-              (path === "/" ? active === "/" : active.startsWith(path))
-                ? "selected"
-                : ""
+              active === path || active.startsWith(path + "/") ? "selected" : ""
             }
           >
             <span className={name === "Sell" ? "sell-nav-icon" : ""}>

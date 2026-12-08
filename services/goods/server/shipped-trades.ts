@@ -665,9 +665,15 @@ export function registerShippedTrades(
         carrier: z.enum(["USPS", "UPS", "FedEx", "DHLExpress"]),
         code: z
           .string()
-          .trim()
-          .toUpperCase()
-          .regex(/^[A-Z0-9]{7,40}$/),
+          .transform((value) => value.replace(/\s+/g, "").toUpperCase())
+          .pipe(
+            z
+              .string()
+              .regex(
+                /^[A-Z0-9]{7,40}$/,
+                "Enter the tracking number from your receipt.",
+              ),
+          ),
       })
       .strict(),
     z.object({ action: z.literal("quote"), parcel: parcelSize }).strict(),

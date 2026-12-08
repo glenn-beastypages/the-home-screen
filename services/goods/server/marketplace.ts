@@ -45,7 +45,10 @@ function validatePrices({ minPrice, maxPrice }: z.infer<typeof catalogSearch>) {
 }
 
 // The listing transaction already holds the seller's profile lock.
-async function nextListingCode(db: PoolClient, ownerId: string): Promise<string> {
+async function nextListingCode(
+  db: PoolClient,
+  ownerId: string,
+): Promise<string> {
   const { rows } = await db.query<{ code: string }>(
     `SELECT s.code FROM inventory_slots s
      WHERE s.owner_id=$1 AND NOT EXISTS (
@@ -90,7 +93,11 @@ export function registerMarketplace(
           username: z
             .string()
             .trim()
-            .regex(/^[a-z0-9_]{3,32}$/)
+            .toLowerCase()
+            .regex(
+              /^[a-z0-9_]{3,32}$/,
+              "Use 3 to 32 letters, numbers or underscores.",
+            )
             .optional(),
           bio: z.string().trim().max(500).optional(),
           location: z.string().trim().max(80).optional(),

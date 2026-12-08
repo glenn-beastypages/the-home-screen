@@ -14,7 +14,7 @@
   --bg: #f8f8f4;
   --surface: #fff;
   --ink: #1b1c1c;
-  --muted: #6b6e64;
+  --muted: #6d6c6a;
   --line: #e3e4dd;
   --accent: #f3d21b;
   --accent-hover: #e2c113;
@@ -185,7 +185,7 @@ svg {
   border: 2px solid var(--bg);
   border-radius: 20px;
   padding: 1px 4px;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 14px;
   min-width: 18px;
   text-align: center;
@@ -315,7 +315,7 @@ svg {
 }
 .eyebrow {
   text-transform: uppercase;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 680;
   letter-spacing: 1.7px;
   line-height: 1.6;
@@ -423,22 +423,22 @@ svg {
   white-space: nowrap;
 }
 .seller-discovery-card span:not(.avatar) {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .seller-discovery-card small {
-  font-size: 9px;
-  color: #6b745e;
+  font-size: 11px;
+  color: #706f6d;
 }
 .seller-discovery-card > svg {
   margin-left: auto;
-  color: #7d8b6c;
+  color: #84837e;
 }
 .seller-discovery-card:hover {
-  border-color: #92a17d;
+  border-color: #999893;
 }
 @media (max-width: 1100px) {
   .seller-discovery-grid {
@@ -458,13 +458,13 @@ svg {
     height: 40px !important;
   }
   .seller-discovery-card strong {
-    font-size: 11px;
+    font-size: 12px;
   }
   .seller-discovery-card span:not(.avatar) {
-    font-size: 9px;
+    font-size: 11px;
   }
   .seller-discovery-card small {
-    font-size: 8px;
+    font-size: 11px;
   }
 }
 .product-grid {
@@ -488,7 +488,7 @@ svg {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  color: #a1a594;
+  color: #a3a29d;
   border-radius: inherit;
 }
 .item-photo img {
@@ -520,7 +520,7 @@ svg {
   position: absolute;
   right: 8px;
   bottom: 8px;
-  font-size: 10px;
+  font-size: 11px;
   text-transform: capitalize;
   padding: 5px 8px;
   background: #20221edb;
@@ -547,14 +547,14 @@ svg {
 }
 .trade-mark {
   color: var(--green);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   display: flex;
   align-items: center;
   gap: 4px;
 }
 .product-condition {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
   display: block;
   margin-top: 6px;
@@ -611,14 +611,14 @@ svg {
   padding: 10px;
 }
 .filters label {
-  font-size: 11px;
+  font-size: 12px;
   gap: 7px;
 }
 .filters .field-row {
   gap: 8px;
 }
 .filters .text-button {
-  font-size: 11px;
+  font-size: 12px;
   padding: 0;
 }
 .explore-results {
@@ -651,7 +651,7 @@ svg {
 }
 .result-summary {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   margin: 22px 0;
 }
 .mobile-filter {
@@ -678,7 +678,7 @@ svg {
   place-items: center;
   background: #ecede5;
   border-radius: 50%;
-  color: #767e65;
+  color: #7a7974;
   margin-bottom: 23px;
 }
 .empty h2 {
@@ -728,7 +728,7 @@ svg {
   white-space: nowrap;
   padding: 0;
   align-self: center;
-  font-size: 11px;
+  font-size: 12px;
 }
 .error-box > span {
   flex: 1;
@@ -743,7 +743,7 @@ svg {
   bottom: 26px;
   left: 50%;
   transform: translateX(-50%);
-  background: #22251f;
+  background: #242321;
   color: #fff;
   padding: 11px 11px 11px 20px;
   border-radius: 7px;
@@ -760,7 +760,7 @@ svg {
   min-height: 30px;
 }
 .toast .icon-button:hover {
-  background: #494d43;
+  background: #4c4b49;
 }
 .connection-banner {
   display: flex;
@@ -790,8 +790,8 @@ svg {
 .avatar {
   display: inline-flex;
   border-radius: 50%;
-  background: #e9eddd;
-  color: #4e5941;
+  background: #ebeae3;
+  color: #545351;
   align-items: center;
   justify-content: center;
   font-size: 16px;
@@ -823,7 +823,7 @@ svg {
   font-size: 13px;
 }
 .seller small {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
 }
 .seller > svg {
@@ -836,7 +836,7 @@ svg {
   gap: 6px;
 }
 .seller.small strong {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 450;
 }
 .status {
@@ -844,7 +844,7 @@ svg {
   align-items: center;
   padding: 5px 8px;
   line-height: 1;
-  font-size: 10px;
+  font-size: 11px;
   border-radius: 3px;
   text-transform: capitalize;
   background: #eeefe9;
@@ -923,7 +923,7 @@ svg {
   color: #fff;
   border-radius: 22px;
   padding: 6px 12px;
-  font-size: 11px;
+  font-size: 12px;
 }
 .gallery-expand {
   position: absolute;
@@ -1001,7 +1001,7 @@ svg {
   margin: 19px 0 4px;
 }
 .trade-callout {
-  background: #eef1e7;
+  background: #f0efe8;
   padding: 15px;
   border-radius: 5px;
   display: flex;
@@ -1016,7 +1016,7 @@ svg {
   font-size: 12px;
 }
 .trade-callout p {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   margin: 4px 0 0;
   line-height: 1.5;
@@ -1104,7 +1104,7 @@ svg {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
 }
 .profile-facts span {
@@ -1120,7 +1120,7 @@ svg {
   white-space: nowrap;
 }
 .seller-controls .text-button {
-  font-size: 11px;
+  font-size: 12px;
 }
 .public-shelf {
   display: grid;
@@ -1136,7 +1136,7 @@ svg {
   top: 12px;
   left: 12px;
   padding: 8px 10px;
-  background: #f4f7e9;
+  background: #f6f5ee;
   border-radius: 3px;
   font-size: 13px;
   font-family: ui-monospace, monospace;
@@ -1196,7 +1196,7 @@ select {
 label small {
   font-weight: 400;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.55;
 }
 .form {
@@ -1345,7 +1345,7 @@ label small {
   white-space: nowrap;
 }
 .inventory-card > a > .muted {
-  font-size: 10px;
+  font-size: 11px;
   margin: 0 16px;
   display: block;
 }
@@ -1355,7 +1355,7 @@ label small {
   border-top: 1px solid var(--line);
 }
 .inventory-card-footer .text-button {
-  font-size: 10px;
+  font-size: 11px;
   display: flex;
   justify-content: space-between;
 }
@@ -1377,19 +1377,19 @@ label small {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   padding: 0;
   width: 100%;
 }
 .editor-steps button > span {
-  border: 1px solid #cfd4c4;
+  border: 1px solid #d2d1ca;
   border-radius: 50%;
   width: 24px;
   height: 24px;
   display: grid;
   place-items: center;
-  font-size: 10px;
+  font-size: 11px;
 }
 .editor-steps li.current {
   border-bottom-color: var(--accent);
@@ -1404,9 +1404,9 @@ label small {
   color: var(--ink);
 }
 .editor-steps li.done button > span {
-  background: #e6ecdc;
-  color: #6a7d54;
-  border-color: #e6ecdc;
+  background: #e9e8e1;
+  color: #747371;
+  border-color: #e9e8e1;
 }
 .editor-layout {
   display: grid;
@@ -1430,7 +1430,7 @@ label small {
 }
 .editor-panel > .eyebrow {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
 }
 .photo-editor-grid {
   display: grid;
@@ -1439,8 +1439,8 @@ label small {
   margin-top: 25px;
 }
 .upload-target {
-  border: 1px dashed #c9d0bb;
-  background: #f1f4e9;
+  border: 1px dashed #cdccc5;
+  background: #f3f2eb;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1448,16 +1448,16 @@ label small {
   cursor: pointer;
   border-radius: 5px;
   gap: 10px;
-  color: #6a7b54;
+  color: #72716f;
   min-height: 140px;
 }
 .upload-target strong {
-  font-size: 11px;
+  font-size: 12px;
 }
 .upload-target > span {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 450;
-  color: #8e9a7d;
+  color: #94938e;
 }
 .uploaded-photo {
   position: relative;
@@ -1478,7 +1478,7 @@ label small {
   left: 8px;
   background: var(--accent);
   color: var(--ink);
-  font-size: 8px;
+  font-size: 11px;
   padding: 5px 7px;
   border-radius: 3px;
 }
@@ -1504,7 +1504,7 @@ label small {
 .photo-reorder button {
   background: transparent;
   padding: 5px;
-  font-size: 9px;
+  font-size: 11px;
 }
 .upload-failure {
   padding: 13px;
@@ -1514,11 +1514,11 @@ label small {
   gap: 10px;
   margin-top: 12px;
   border-radius: 4px;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--red);
 }
 .upload-failure strong {
-  font-size: 10px;
+  font-size: 11px;
   overflow-wrap: anywhere;
 }
 .upload-failure p {
@@ -1527,7 +1527,7 @@ label small {
 }
 .upload-failure .text-button {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 11px;
 }
 .upload-failure > .icon-button {
   min-height: 25px;
@@ -1561,7 +1561,7 @@ label small {
   top: calc(120px + env(safe-area-inset-top));
 }
 .editor-aside > .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--muted);
 }
 .editor-aside h3 {
@@ -1575,7 +1575,7 @@ label small {
   line-height: 1.9;
 }
 .editor-aside > .muted {
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.9;
   display: block;
 }
@@ -1600,7 +1600,7 @@ label small {
 }
 .editor-remove {
   margin-top: 25px;
-  font-size: 11px;
+  font-size: 12px;
 }
 .listing-preview {
   display: grid;
@@ -1630,7 +1630,7 @@ label small {
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: #e9efdf;
+  background: #ecebe4;
   color: #6d8551;
   display: grid;
   place-items: center;
@@ -1655,7 +1655,7 @@ label small {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
 }
 .publish-summary strong {
@@ -1707,17 +1707,17 @@ label small {
   margin: 0 0 28px;
 }
 .auth-form > .eyebrow {
-  color: #656f58;
-  font-size: 9px;
+  color: #6a6967;
+  font-size: 11px;
 }
 .auth-form .form {
   gap: 21px;
 }
 .auth-form .form > .text-button {
-  font-size: 11px;
+  font-size: 12px;
 }
 .auth-switch {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   margin: 28px 0 15px;
   text-align: center;
@@ -1727,7 +1727,7 @@ label small {
   font-weight: 600;
 }
 .auth-form > .text-button {
-  font-size: 10px;
+  font-size: 11px;
   margin-top: 7px;
   display: flex;
   width: 100%;
@@ -1767,7 +1767,7 @@ label small {
   margin: 0 0 9px;
 }
 .my-profile .button {
-  font-size: 11px;
+  font-size: 12px;
 }
 .profile-destinations {
   display: grid;
@@ -1786,21 +1786,21 @@ label small {
   transition: background 0.16s;
 }
 .profile-destination:hover {
-  background: #f1f4e9;
+  background: #f3f2eb;
 }
 .profile-destination > svg:first-child {
-  color: #879873;
+  color: #908f8a;
 }
 .profile-destination > svg:last-child {
   margin-left: auto;
-  color: #959b8d;
+  color: #999893;
 }
 .profile-destination h3 {
   font-size: 15px;
   margin: 0 0 6px;
 }
 .profile-destination p {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   margin: 0;
 }
@@ -1837,7 +1837,7 @@ label small {
   gap: 7px;
 }
 .avatar-editor small {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--muted);
 }
 .settings-aside {
@@ -1853,7 +1853,7 @@ label small {
   margin-bottom: 14px;
 }
 .settings-aside .text-button {
-  font-size: 11px;
+  font-size: 12px;
 }
 .settings-aside > .panel > p {
   font-size: 12px;
@@ -1902,10 +1902,10 @@ label small {
   font-size: 21px;
 }
 .conversation-list .empty p {
-  font-size: 11px;
+  font-size: 12px;
 }
 .conversation-list .empty .button {
-  font-size: 11px;
+  font-size: 12px;
 }
 .conversation-row {
   display: flex;
@@ -1930,15 +1930,15 @@ label small {
   font-size: 12px;
 }
 .conversation-row span:not(.avatar):not(.unread-dot) {
-  font-size: 11px;
+  font-size: 12px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   color: var(--muted);
 }
 .conversation-row small {
-  font-size: 9px;
-  color: #6b7062;
+  font-size: 11px;
+  color: #6e6d6b;
   white-space: nowrap;
   text-overflow: ellipsis;
   overflow: hidden;
@@ -1980,11 +1980,11 @@ label small {
 }
 .message-heading small {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 11px;
 }
 .message-heading .block-message {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
 }
 .mobile-thread-back {
@@ -1998,8 +1998,8 @@ label small {
   gap: 12px;
   min-height: 46px;
   border-bottom: 1px solid var(--line);
-  font-size: 11px;
-  color: #68765b;
+  font-size: 12px;
+  color: #706f6d;
 }
 .thread-context > svg:last-child {
   margin-left: auto;
@@ -2012,9 +2012,9 @@ label small {
   flex-shrink: 0;
 }
 .thread-context strong {
-  font-size: 10px;
+  font-size: 11px;
   margin-right: 5px;
-  color: #5c6c4c;
+  color: #656462;
 }
 .message-history {
   flex: 1;
@@ -2057,8 +2057,8 @@ label small {
   overflow-wrap: anywhere;
 }
 .message-bubble time {
-  font-size: 8px;
-  color: #656e5b;
+  font-size: 11px;
+  color: #6a6967;
   display: block;
   margin-top: 8px;
 }
@@ -2067,8 +2067,8 @@ label small {
 }
 .message-row > .text-button {
   padding: 4px 3px 0;
-  font-size: 8px;
-  color: #a6ab9c;
+  font-size: 11px;
+  color: #a9a8a3;
   opacity: 0.7;
   min-height: 20px;
 }
@@ -2107,7 +2107,7 @@ label small {
 .conversation-start {
   margin: auto;
   text-align: center;
-  color: #8d9980;
+  color: #94938e;
   padding: 30px 10px;
 }
 .conversation-start > svg {
@@ -2118,8 +2118,8 @@ label small {
   margin-bottom: 6px;
 }
 .conversation-start small {
-  font-size: 9px;
-  color: #6d765f;
+  font-size: 11px;
+  color: #72716f;
 }
 .notification-list {
   border-top: 1px solid var(--line);
@@ -2165,11 +2165,11 @@ label small {
   line-height: 1.65;
 }
 .notification-row time {
-  font-size: 9px;
-  color: #676e5d;
+  font-size: 11px;
+  color: #6b6a68;
 }
 .notification-row > svg {
-  color: #9ba58f;
+  color: #a1a09b;
 }
 .about-page {
   padding: 40px 5%;
@@ -2253,7 +2253,7 @@ label small {
   overflow-wrap: anywhere;
 }
 .admin-row small {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted);
 }
 .admin-row p {
@@ -2264,7 +2264,7 @@ label small {
 }
 .admin-row .button {
   white-space: nowrap;
-  font-size: 10px;
+  font-size: 11px;
 }
 .admin-row .actions {
   flex-shrink: 0;
@@ -2420,7 +2420,7 @@ label small {
     padding: 15px;
   }
   .message-bubble p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .seller-profile {
     gap: 23px;
@@ -2439,7 +2439,7 @@ label small {
     font-size: 13px;
   }
   .profile-destination p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .my-profile {
     padding: 25px;
@@ -2490,7 +2490,7 @@ label small {
     font-size: 13px;
   }
   .header-signin {
-    font-size: 10px !important;
+    font-size: 11px !important;
     min-height: 32px !important;
     padding: 8px 11px !important;
     margin-left: 5px;
@@ -2510,13 +2510,13 @@ label small {
     padding: 23px 20px calc(100px + env(safe-area-inset-bottom));
     gap: 13px;
     flex-wrap: wrap;
-    font-size: 9px;
-  }
-  .site-footer > .footer-brand {
     font-size: 11px;
   }
+  .site-footer > .footer-brand {
+    font-size: 12px;
+  }
   .site-footer > a {
-    font-size: 9px;
+    font-size: 11px;
   }
   .bottom-nav {
     position: fixed;
@@ -2539,13 +2539,13 @@ label small {
     justify-content: center;
     gap: 5px;
     flex: 1;
-    color: #6b7260;
+    color: #6f6e6c;
   }
   .bottom-nav > a.selected {
     color: var(--ink);
   }
   .bottom-nav small {
-    font-size: 9px;
+    font-size: 11px;
     font-weight: 500;
     line-height: 1.1;
   }
@@ -2568,7 +2568,7 @@ label small {
   }
   .toast {
     bottom: calc(82px + env(safe-area-inset-bottom));
-    font-size: 11px;
+    font-size: 12px;
     max-width: calc(100% - 24px);
     width: max-content;
   }
@@ -2580,12 +2580,12 @@ label small {
     letter-spacing: -1.8px;
   }
   .page-heading .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 1.4px;
     margin-bottom: 9px;
   }
   .page-heading .button {
-    font-size: 10px;
+    font-size: 11px;
     min-height: 37px;
     padding: 10px 12px;
     gap: 6px;
@@ -2594,7 +2594,7 @@ label small {
     width: 14px;
   }
   .back-link {
-    font-size: 10px;
+    font-size: 11px;
     margin-bottom: 20px;
   }
   .section {
@@ -2606,7 +2606,7 @@ label small {
     gap: 15px;
   }
   .section-heading .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 1.2px;
     margin-bottom: 7px;
   }
@@ -2615,7 +2615,7 @@ label small {
     letter-spacing: -1.3px;
   }
   .section-heading .text-button {
-    font-size: 10px;
+    font-size: 11px;
     gap: 6px;
   }
   .section-heading .text-button svg {
@@ -2630,18 +2630,18 @@ label small {
     border-radius: 4px;
   }
   .product-title {
-    font-size: 11px;
+    font-size: 12px;
     margin: 11px 0 6px;
     font-weight: 600;
   }
   .product-meta {
-    font-size: 11px;
+    font-size: 12px;
   }
   .trade-mark {
-    font-size: 8px;
+    font-size: 11px;
   }
   .product-condition {
-    font-size: 9px;
+    font-size: 11px;
     margin-top: 5px;
   }
   .favorite {
@@ -2654,7 +2654,7 @@ label small {
     width: 16px;
   }
   .image-status {
-    font-size: 8px;
+    font-size: 11px;
     padding: 5px;
     bottom: 7px;
     right: 7px;
@@ -2669,7 +2669,7 @@ label small {
     display: inline-flex;
   }
   .explore-results .result-summary {
-    font-size: 10px;
+    font-size: 11px;
     margin: 20px 0;
   }
   .search-bar {
@@ -2677,10 +2677,10 @@ label small {
     gap: 8px;
   }
   .search-bar input {
-    font-size: 11px;
+    font-size: 12px;
   }
   .search-bar .button {
-    font-size: 10px;
+    font-size: 11px;
     min-height: 34px;
     padding: 8px 12px;
   }
@@ -2701,7 +2701,7 @@ label small {
     line-height: 1.8;
   }
   .empty .button {
-    font-size: 11px;
+    font-size: 12px;
     padding: 12px 18px;
     min-height: 43px;
   }
@@ -2722,12 +2722,12 @@ label small {
     padding: 22px;
   }
   .error-box {
-    font-size: 11px;
+    font-size: 12px;
     padding: 12px;
     gap: 7px;
   }
   .error-box .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
   .error-box > svg {
     width: 16px;
@@ -2737,13 +2737,13 @@ label small {
     gap: 10px;
   }
   .item-topline .back-link {
-    font-size: 10px;
+    font-size: 11px;
   }
   .item-topline .actions {
     gap: 15px;
   }
   .item-topline .text-button {
-    font-size: 10px;
+    font-size: 11px;
     gap: 5px;
   }
   .item-topline .text-button svg {
@@ -2762,7 +2762,7 @@ label small {
   .gallery-counter {
     bottom: 13px;
     left: 13px;
-    font-size: 10px;
+    font-size: 11px;
     padding: 5px 10px;
   }
   .gallery-expand {
@@ -2793,15 +2793,15 @@ label small {
     margin-bottom: 15px;
   }
   .code-pill {
-    font-size: 11px;
+    font-size: 12px;
     padding: 6px 8px;
   }
   .status {
-    font-size: 9px;
+    font-size: 11px;
     padding: 5px 7px;
   }
   .item-subtitle {
-    font-size: 11px;
+    font-size: 12px;
   }
   .item-price {
     font-size: 28px;
@@ -2813,10 +2813,10 @@ label small {
     margin: 22px 0;
   }
   .trade-callout strong {
-    font-size: 11px;
+    font-size: 12px;
   }
   .trade-callout p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .seller {
     padding: 18px 0;
@@ -2826,7 +2826,7 @@ label small {
     font-size: 12px;
   }
   .seller small {
-    font-size: 10px;
+    font-size: 11px;
   }
   .item-actions {
     background: rgba(248, 248, 244, 0.98);
@@ -2844,7 +2844,7 @@ label small {
     flex: 1;
     min-width: 0;
     min-height: 43px;
-    font-size: 11px;
+    font-size: 12px;
     gap: 7px;
     padding: 10px 11px;
   }
@@ -2875,7 +2875,7 @@ label small {
     height: 3px;
     width: 30px;
     border-radius: 3px;
-    background: #cfd3c5;
+    background: #d1d0c9;
     margin: -13px auto 20px;
   }
   .modal-heading {
@@ -2896,7 +2896,7 @@ label small {
     font-size: 12px;
   }
   .modal > .actions .button {
-    font-size: 11px;
+    font-size: 12px;
     min-height: 43px;
     padding: 12px 15px;
   }
@@ -2921,7 +2921,7 @@ label small {
     flex: 1;
   }
   .seller-profile .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
     margin-bottom: 8px;
   }
   .seller-profile h1 {
@@ -2929,7 +2929,7 @@ label small {
     letter-spacing: -1.2px;
   }
   .seller-profile .muted {
-    font-size: 11px;
+    font-size: 12px;
   }
   .seller-profile p {
     font-size: 12px;
@@ -2938,14 +2938,14 @@ label small {
   }
   .profile-facts {
     gap: 11px;
-    font-size: 9px;
+    font-size: 11px;
     line-height: 1.5;
   }
   .seller-controls {
     gap: 20px;
   }
   .seller-controls .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
   .public-shelf {
     gap: 23px 11px;
@@ -2953,11 +2953,11 @@ label small {
   .shelf-code {
     top: 8px;
     left: 8px;
-    font-size: 9px;
+    font-size: 11px;
     padding: 6px 7px;
   }
   .shelf-item h3 {
-    font-size: 10px;
+    font-size: 11px;
     margin: 11px 0 7px;
     letter-spacing: 0;
     line-height: 1.5;
@@ -2967,10 +2967,10 @@ label small {
     gap: 6px;
   }
   .shelf-item .product-meta > span {
-    font-size: 10px;
+    font-size: 11px;
   }
   .shelf-item .product-meta .status {
-    font-size: 8px;
+    font-size: 11px;
     padding: 4px 5px;
   }
   .tab-bar {
@@ -2978,7 +2978,7 @@ label small {
     margin-bottom: 24px;
   }
   .tab-bar button {
-    font-size: 10px;
+    font-size: 11px;
     padding: 13px 0 14px;
   }
   .inventory-toolbar {
@@ -2986,13 +2986,14 @@ label small {
   }
   .inventory-toolbar .tab-bar {
     gap: 18px;
-    max-width: calc(100% - 70px);
+    /* Nothing shares this row since the view switch went; the tabs get the full width. */
+    max-width: 100%;
   }
   .inventory-toolbar .tab-bar button {
-    font-size: 9px;
+    font-size: 11px;
   }
   .inventory-card .code-pill {
-    font-size: 8px;
+    font-size: 11px;
     padding: 4px 6px;
   }
   .inventory-card-heading {
@@ -3000,15 +3001,15 @@ label small {
     gap: 4px;
   }
   .inventory-card-heading .status {
-    font-size: 7px;
+    font-size: 11px;
     padding: 4px 5px;
   }
   .inventory-card h3 {
-    font-size: 10px;
+    font-size: 11px;
     margin: 0 11px 7px;
   }
   .inventory-card > a > .muted {
-    font-size: 8px;
+    font-size: 11px;
     margin: 0 11px;
   }
   .inventory-card-footer {
@@ -3016,7 +3017,7 @@ label small {
     margin-top: 10px;
   }
   .inventory-card-footer .text-button {
-    font-size: 8px;
+    font-size: 11px;
     gap: 4px;
     padding: 5px 0;
   }
@@ -3030,7 +3031,7 @@ label small {
     padding-bottom: 14px;
   }
   .editor-steps button {
-    font-size: 8px;
+    font-size: 11px;
     flex-direction: column;
     gap: 8px;
     align-items: center;
@@ -3038,13 +3039,13 @@ label small {
   .editor-steps button > span {
     width: 23px;
     height: 23px;
-    font-size: 9px;
+    font-size: 11px;
   }
   .editor-panel {
     padding: 24px 20px;
   }
   .editor-panel > .eyebrow {
-    font-size: 7px;
+    font-size: 11px;
     letter-spacing: 1.3px;
   }
   .editor-panel h2 {
@@ -3053,7 +3054,7 @@ label small {
     line-height: 1.25;
   }
   .editor-panel > p {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.8;
   }
   .photo-editor-grid {
@@ -3066,16 +3067,16 @@ label small {
     gap: 9px;
   }
   .upload-target strong {
-    font-size: 10px;
+    font-size: 11px;
   }
   .upload-target > span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .upload-target > svg {
     width: 24px;
   }
   .cover-label {
-    font-size: 7px;
+    font-size: 11px;
     left: 6px;
     top: 6px;
     padding: 4px 6px;
@@ -3090,7 +3091,7 @@ label small {
     min-height: 28px;
   }
   .photo-reorder button {
-    font-size: 8px;
+    font-size: 11px;
   }
   .photo-reorder button svg {
     width: 14px;
@@ -3101,10 +3102,10 @@ label small {
     gap: 10px;
   }
   .editor-bottom .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
   .editor-bottom .button {
-    font-size: 10px;
+    font-size: 11px;
     min-height: 40px;
     padding: 11px 15px;
     gap: 7px;
@@ -3117,7 +3118,7 @@ label small {
   }
   .form label,
   label {
-    font-size: 11px;
+    font-size: 12px;
     gap: 8px;
   }
   .form input,
@@ -3131,7 +3132,7 @@ label small {
     padding: 12px;
   }
   .check-label {
-    font-size: 11px !important;
+    font-size: 12px !important;
     gap: 10px;
   }
   .check-label input {
@@ -3145,11 +3146,11 @@ label small {
   }
   .form label small,
   label small {
-    font-size: 9px;
+    font-size: 11px;
     line-height: 1.6;
   }
   .optional {
-    font-size: 10px;
+    font-size: 11px;
   }
   .listing-preview {
     display: flex;
@@ -3167,7 +3168,7 @@ label small {
     font-size: 20px;
   }
   .listing-preview p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .publish-symbol {
     height: 60px;
@@ -3186,14 +3187,14 @@ label small {
     height: 68px;
   }
   .publish-summary strong {
-    font-size: 11px;
+    font-size: 12px;
   }
   .publish-summary > div {
-    font-size: 9px;
+    font-size: 11px;
     gap: 7px;
   }
   .editor-panel > .button {
-    font-size: 11px;
+    font-size: 12px;
   }
   .editor-preview {
     flex-direction: column;
@@ -3221,7 +3222,7 @@ label small {
     max-width: 390px;
   }
   .auth-form > .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
   }
   .auth-form > h1 {
     font-size: 34px;
@@ -3245,11 +3246,11 @@ label small {
     font-size: 14px;
   }
   .auth-switch {
-    font-size: 11px;
+    font-size: 12px;
     margin-top: 30px;
   }
   .auth-form > .text-button {
-    font-size: 10px;
+    font-size: 11px;
     margin-top: 20px;
   }
   .auth-success {
@@ -3275,17 +3276,17 @@ label small {
     margin-bottom: 7px;
   }
   .my-profile p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .my-profile .small-copy {
-    font-size: 9px;
+    font-size: 11px;
     line-height: 1.7;
     display: block;
   }
   .my-profile > .button {
     width: 100%;
     margin-top: 4px;
-    font-size: 11px;
+    font-size: 12px;
     min-height: 41px;
   }
   .profile-destinations {
@@ -3301,7 +3302,7 @@ label small {
     font-size: 13px;
   }
   .profile-destination p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .profile-destination > svg:first-child {
     width: 23px;
@@ -3310,7 +3311,7 @@ label small {
     width: 17px;
   }
   .logout {
-    font-size: 11px;
+    font-size: 12px;
     margin-top: 20px;
   }
   .settings-layout {
@@ -3333,16 +3334,16 @@ label small {
     height: 65px !important;
   }
   .avatar-editor .button {
-    font-size: 10px;
+    font-size: 11px;
     min-height: 35px;
     padding: 9px 12px;
   }
   .avatar-editor small {
-    font-size: 8px;
+    font-size: 11px;
     line-height: 1.5;
   }
   .settings-layout .form > .button {
-    font-size: 11px;
+    font-size: 12px;
     min-height: 43px;
     width: 100%;
   }
@@ -3353,19 +3354,19 @@ label small {
     padding: 23px 21px;
   }
   .settings-aside > .panel > p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .settings-aside .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
   .settings-aside h3 {
     font-size: 15px;
   }
   .settings-aside .small-copy {
-    font-size: 10px;
+    font-size: 11px;
   }
   .settings-aside .block-row {
-    font-size: 11px;
+    font-size: 12px;
   }
   .inbox-layout {
     display: block;
@@ -3414,10 +3415,10 @@ label small {
     font-size: 12px;
   }
   .conversation-row span:not(.avatar):not(.unread-dot) {
-    font-size: 11px;
+    font-size: 12px;
   }
   .conversation-row small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .conversation-list .empty {
     padding-top: 70px;
@@ -3446,19 +3447,19 @@ label small {
     font-size: 12px;
   }
   .message-heading > a:not(.icon-button) {
-    font-size: 11px;
+    font-size: 12px;
     gap: 4px;
   }
   .message-heading small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .message-heading .block-message {
-    font-size: 9px;
+    font-size: 11px;
     margin-left: auto;
   }
   .thread-context {
     padding: 10px 16px;
-    font-size: 10px;
+    font-size: 11px;
     min-height: 42px;
     gap: 10px;
   }
@@ -3467,7 +3468,7 @@ label small {
     height: 32px;
   }
   .thread-context strong {
-    font-size: 9px;
+    font-size: 11px;
     margin-right: 4px;
   }
   .thread-context > svg {
@@ -3481,17 +3482,17 @@ label small {
     padding: 12px 14px;
   }
   .message-bubble p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .message-bubble time {
-    font-size: 8px;
+    font-size: 11px;
     margin-top: 8px;
   }
   .message-row {
     max-width: 88%;
   }
   .message-row > .text-button {
-    font-size: 8px;
+    font-size: 11px;
   }
   .message-composer {
     padding: 12px;
@@ -3508,10 +3509,10 @@ label small {
     padding: 11px;
   }
   .conversation-start p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .conversation-start small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .notification-row {
     padding: 21px 13px;
@@ -3529,10 +3530,10 @@ label small {
     margin-bottom: 6px;
   }
   .notification-row p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .notification-row time {
-    font-size: 8px;
+    font-size: 11px;
   }
   .notification-row > svg {
     width: 14px;
@@ -3548,7 +3549,7 @@ label small {
     padding: 20px 0;
   }
   .about-page > .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
   }
   .about-page > h1 {
     font-size: 42px;
@@ -3571,7 +3572,7 @@ label small {
     border-bottom: 1px solid var(--line);
   }
   .about-grid > section > span {
-    font-size: 10px;
+    font-size: 11px;
     margin-bottom: 14px;
   }
   .about-grid h2 {
@@ -3588,15 +3589,15 @@ label small {
     font-size: 25px;
   }
   .about-care p {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.9;
   }
   .about-care .button {
-    font-size: 11px;
+    font-size: 12px;
     min-height: 43px;
   }
   .operator-label {
-    font-size: 10px;
+    font-size: 11px;
     gap: 6px;
   }
   .operator-label svg {
@@ -3613,15 +3614,15 @@ label small {
     line-height: 1.5;
   }
   .admin-row p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .admin-row .button {
-    font-size: 9px;
+    font-size: 11px;
     min-height: 36px;
     padding: 10px 13px;
   }
   .admin-row .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
 }
 @media (max-width: 370px) {
@@ -3637,7 +3638,7 @@ label small {
     padding: 5px;
   }
   .header-signin {
-    font-size: 9px !important;
+    font-size: 11px !important;
     padding: 8px 9px !important;
   }
   .main-content {
@@ -3649,7 +3650,7 @@ label small {
   }
   .page-heading .button {
     padding: 10px;
-    font-size: 9px;
+    font-size: 11px;
     gap: 5px;
   }
   .site-footer {
@@ -3665,7 +3666,7 @@ label small {
     gap: 15px;
   }
   .inventory-toolbar .tab-bar button {
-    font-size: 8px;
+    font-size: 11px;
   }
   .photo-editor-grid {
     gap: 8px;
@@ -3706,7 +3707,7 @@ label small {
 /* Keep supporting text readable on warm surfaces. Decorative artwork retains its palette. */
 input::placeholder,
 textarea::placeholder {
-  color: #6d7264;
+  color: #706f6d;
 }
 .product-condition,
 .result-summary,
@@ -3722,13 +3723,13 @@ textarea::placeholder {
 .upload-target > span,
 .editor-aside > .eyebrow,
 .conversation-start small {
-  color: #626c58;
+  color: #686765;
 }
 .message-row.mine .message-bubble time {
   color: #65540d;
 }
 .message-row > .text-button {
-  color: #6c735f;
+  color: #706f6d;
   opacity: 1;
 }
 @media (max-width: 700px) {
@@ -3771,7 +3772,7 @@ textarea::placeholder {
   align-items: center;
   gap: 7px;
   color: #5e5b36;
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 600;
   margin-bottom: 15px;
 }
@@ -3782,8 +3783,8 @@ textarea::placeholder {
   margin-bottom: 13px;
 }
 .shared-sign-in > p {
-  color: #63695c;
-  font-size: 11px;
+  color: #676664;
+  font-size: 12px;
   line-height: 1.85;
   margin-bottom: 21px;
 }
@@ -3795,7 +3796,7 @@ textarea::placeholder {
 .google-button {
   background: #fff;
   color: #1f1f1f;
-  border-color: #747775;
+  border-color: #777674;
   font-size: 14px;
   font-weight: 500;
 }
@@ -3805,28 +3806,28 @@ textarea::placeholder {
   border-color: #4d5156;
 }
 .shared-sign-in .shared-sign-in-note {
-  font-size: 10px;
-  color: #6b705f;
+  font-size: 11px;
+  color: #6e6d6b;
   margin: 14px 0 0;
   line-height: 1.7;
 }
 .shared-setup-note p {
-  font-size: 10px;
-  color: #6b705f;
+  font-size: 11px;
+  color: #6e6d6b;
   margin: 14px 0 0;
   line-height: 1.7;
 }
 .shared-setup-note .text-button {
-  font-size: 10px;
+  font-size: 11px;
   padding: 5px 0 0;
 }
 .legacy-toggle {
   width: 100%;
   text-align: left;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 11px;
   padding: 19px 0;
-  color: #626957;
+  color: #666563;
 }
 .legacy-email-panel {
   border-top: 1px solid var(--line);
@@ -3839,7 +3840,7 @@ textarea::placeholder {
   margin-bottom: 12px;
 }
 .legacy-email-panel > .small-copy {
-  font-size: 10px;
+  font-size: 11px;
   margin-bottom: 21px;
   line-height: 1.8;
 }
@@ -3847,17 +3848,17 @@ textarea::placeholder {
   display: inline-flex;
   gap: 7px;
   align-items: center;
-  background: #edf4e9;
+  background: #f2f1ea;
   color: #316747;
   padding: 7px 9px;
   border-radius: 4px;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   margin-bottom: 13px;
 }
 .settings-layout input[readonly] {
-  background: #edf0e5;
-  color: #626957;
+  background: #efeee7;
+  color: #666563;
   cursor: default;
 }
 .shared-account-email {
@@ -3868,8 +3869,8 @@ textarea::placeholder {
   overflow-wrap: anywhere;
 }
 .shared-account-email span {
-  color: #626957;
-  font-size: 10px;
+  color: #666563;
+  font-size: 11px;
 }
 .shared-account-email strong {
   color: var(--ink);
@@ -3885,7 +3886,7 @@ textarea::placeholder {
   border-radius: 4px;
   background: #fff8cc;
   color: #5e521b;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.2;
   font-weight: 650;
   letter-spacing: 0.55px;
@@ -3904,7 +3905,7 @@ textarea::placeholder {
 .seller-discovery-card span.demo-badge {
   margin: 5px 0 1px;
   color: #5e521b;
-  font-size: 8px;
+  font-size: 11px;
 }
 .seller-profile .demo-badge {
   margin: 0 8px 9px 0;
@@ -3930,14 +3931,14 @@ textarea::placeholder {
 }
 .demo-catalog-notice p {
   margin: 0;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.75;
 }
 .demo-catalog-notice strong {
   color: #38361f;
 }
 .demo-catalog-notice .text-button {
-  font-size: 11px;
+  font-size: 12px;
   white-space: nowrap;
 }
 .demo-item-notice {
@@ -3977,7 +3978,7 @@ textarea::placeholder {
   .product-image > .demo-badge {
     top: 8px;
     left: 8px;
-    font-size: 8px;
+    font-size: 11px;
   }
 }
 @media (max-width: 700px) {
@@ -3989,7 +3990,7 @@ textarea::placeholder {
     font-size: 26px;
   }
   .shared-sign-in > p {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.85;
   }
   .shared-sign-in .button {
@@ -4000,7 +4001,7 @@ textarea::placeholder {
     font-size: 14px;
   }
   .legacy-toggle {
-    font-size: 10px;
+    font-size: 11px;
     padding: 18px 0;
   }
   .legacy-email-panel {

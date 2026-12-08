@@ -155,11 +155,7 @@ function TradeList({ tab, userId }: { tab: string; userId: string }) {
                   ? "You’re all caught up"
                   : "No open trades"
             }
-            body={
-              tab === "open"
-                ? "Offer one of your listings for an item you want."
-                : ""
-            }
+            body=""
             action={{
               label:
                 tab === "received"

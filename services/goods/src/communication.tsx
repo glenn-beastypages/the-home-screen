@@ -329,7 +329,7 @@ export function Inbox({ id }: { id?: string }) {
               empty={
                 <Empty
                   title="No conversations yet"
-                  body="Open a community listing to message its seller."
+                  body=""
                   action={{ label: "Explore goods", to: "/explore" }}
                 />
               }
@@ -423,7 +423,6 @@ export function Inbox({ id }: { id?: string }) {
                     {!messages.length && !messageError && (
                       <div className="conversation-start">
                         <MessageCircle size={28} strokeWidth={1.2} />
-                        <p>A friendly hello is a good place to start.</p>
                         <small>
                           Keep personal payment and address details private.
                         </small>
@@ -596,7 +595,7 @@ export function Notifications() {
       ) : (
         <Empty
           title="No notifications yet"
-          body="Trade offers, messages and updates about your shelf will appear here."
+          body=""
           action={{ label: "Explore goods", to: "/explore" }}
         />
       )}

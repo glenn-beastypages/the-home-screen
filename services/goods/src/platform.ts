@@ -8,8 +8,13 @@ export async function shareUrl(url: string, title: string) {
     return "shared";
   }
   if (navigator.share) {
-    await navigator.share({ title, url });
-    return "shared";
+    try {
+      await navigator.share({ title, url });
+      return "shared";
+    } catch (error) {
+      // A member who closes the share sheet has decided; anything else falls back to copying.
+      if ((error as Error).name === "AbortError") throw error;
+    }
   }
   if (!navigator.clipboard)
     throw new Error(

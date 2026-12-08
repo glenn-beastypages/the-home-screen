@@ -189,7 +189,7 @@ export function Home() {
         ) : (
           <Empty
             title="No listings yet"
-            body="List an item to start the marketplace."
+            body=""
             action={{ label: "List an item", to: "/sell/new" }}
           />
         )}
@@ -406,7 +406,7 @@ export function SavedSearches() {
       ) : (
         <Empty
           title="No saved searches"
-          body="Run a search or apply filters, then save it to come back to the results."
+          body=""
           action={{ label: "Explore goods", to: "/explore" }}
         />
       )}
@@ -728,7 +728,7 @@ export function Explore({ favorites = false }: { favorites?: boolean }) {
                         ? "No tradeable items found"
                         : "No listings found"
                   }
-                  body={favorites ? "Save an item to find it here later." : ""}
+                  body=""
                   action={
                     favorites
                       ? { label: "Explore goods", to: "/explore" }
@@ -783,9 +783,11 @@ export function Explore({ favorites = false }: { favorites?: boolean }) {
 function ListingOptions({
   id,
   share,
+  owned,
 }: {
   id: string;
   share: () => Promise<void>;
+  owned: boolean;
 }) {
   const [open, setOpen] = useState(false);
   const region = useRef<HTMLDivElement>(null);
@@ -847,7 +849,7 @@ function ListingOptions({
         <button className="text-button" onClick={share}>
           <Share2 size={15} /> Share listing
         </button>
-        <ReportButton targetType="listing" targetId={id} />
+        {!owned && <ReportButton targetType="listing" targetId={id} />}
       </div>
     </div>
   );
@@ -961,7 +963,7 @@ export function ItemPage({ id }: { id: string }) {
     return (
       <Empty
         title="Listing unavailable"
-        body="This link no longer opens a public listing."
+        body=""
         action={{ label: "Browse all goods", to: "/explore" }}
       />
     );
@@ -1065,7 +1067,7 @@ export function ItemPage({ id }: { id: string }) {
           <ChevronRight aria-hidden="true" size={13} />
           <span aria-current="page">{l.title || "Untitled draft"}</span>
         </nav>
-        <ListingOptions id={l.id} share={share} />
+        <ListingOptions id={l.id} share={share} owned={owned} />
       </div>
       <div className="item-layout">
         <div className="item-visual">
@@ -1198,7 +1200,7 @@ export function ItemPage({ id }: { id: string }) {
                 </div>
               </>
             )}
-            {owned && isTradeable(l) && (
+            {owned && isTradeable(l) && l.priceCents !== null && (
               <div className="trade-callout">
                 <ArrowLeftRight size={19} />
                 <div>
@@ -1320,9 +1322,6 @@ export function ItemPage({ id }: { id: string }) {
           wide
         >
           {gallery}
-          <p className="muted small-copy">
-            Pinch to zoom on supported devices.
-          </p>
         </Dialog>
       )}
       {trade && user && !owned && isTradeable(l) && (

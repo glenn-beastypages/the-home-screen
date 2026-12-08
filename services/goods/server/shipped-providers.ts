@@ -13,11 +13,12 @@ export const shippingAddress = z
       .toUpperCase()
       .regex(
         /^(AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)$/,
+        "Enter the two-letter state code, like CA.",
       ),
     zip: z
       .string()
       .trim()
-      .regex(/^\d{5}(-\d{4})?$/),
+      .regex(/^\d{5}(-\d{4})?$/, "Enter a 5-digit ZIP code."),
   })
   .strict();
 export type ShippingAddress = z.infer<typeof shippingAddress>;
@@ -27,9 +28,15 @@ export const trackingReference = z
     carrier: z.enum(["USPS", "UPS", "FedEx", "DHLExpress"]),
     code: z
       .string()
-      .trim()
-      .toUpperCase()
-      .regex(/^[A-Z0-9]{7,40}$/),
+      .transform((value) => value.replace(/\s+/g, "").toUpperCase())
+      .pipe(
+        z
+          .string()
+          .regex(
+            /^[A-Z0-9]{7,40}$/,
+            "Enter the tracking number from your receipt.",
+          ),
+      ),
   })
   .strict();
 

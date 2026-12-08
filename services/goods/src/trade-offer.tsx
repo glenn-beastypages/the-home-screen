@@ -417,7 +417,7 @@ export function TradeComposer({
       : null,
   );
   const options = useResource<TradeOptions>("/trade-options");
-  const [codeLookup, setCodeLookup] = useState(false);
+  const codeLookup = true;
   const [ownIds, setOwnIds] = useState<string[]>(
     () =>
       original?.yours
@@ -579,7 +579,7 @@ export function TradeComposer({
           ) : !mine.length && !partner.length ? (
             <Empty
               title="List something to trade"
-              body="Enable trades on your listing."
+              body=""
               action={{
                 label: "List an item",
                 to:
@@ -619,7 +619,6 @@ export function TradeComposer({
                   empty={
                     <>
                       <strong>Your trade shelf is empty</strong>
-                      <p>Add an item and turn on trades to offer it.</p>
                       <Link
                         className="button secondary"
                         to={
@@ -647,18 +646,6 @@ export function TradeComposer({
                   empty="This seller has no available trade listings."
                 />
               </div>
-              {(codeLookup ||
-                mine.length > yours.length ||
-                partner.length > theirs.length) && (
-                <button
-                  className="code-lookup-toggle text-button"
-                  type="button"
-                  aria-expanded={codeLookup}
-                  onClick={() => setCodeLookup(!codeLookup)}
-                >
-                  {codeLookup ? "Hide shelf codes" : "Find by shelf code"}
-                </button>
-              )}
               {mine.length > 0 && !staleItems && method === "meetup" && (
                 <OfferCash cash={cash} yours={yours} theirs={theirs} />
               )}
@@ -773,7 +760,6 @@ export function TradeComposer({
                     maxLength={2000}
                     value={note}
                     onChange={(e) => setNote(e.target.value)}
-                    placeholder="Tell them what you have in mind"
                   />
                 </label>
               )}

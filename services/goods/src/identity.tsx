@@ -234,7 +234,6 @@ export function SharedSignIn({
         <ShieldCheck size={16} />
         <span>BEASTY Pages + BSTY Goods</span>
       </div>
-      <p>Use the same BEASTY account across both sites.</p>
       <div className="shared-sign-in-actions">
         <button
           className="button full"
@@ -277,11 +276,7 @@ export function SharedSignIn({
           Google sign-in is not available right now. Continue with BEASTY Pages
           to use a sign-in code.
         </p>
-      ) : (
-        <p className="shared-sign-in-note">
-          Google and sign-in codes use the same BEASTY account.
-        </p>
-      )}
+      ) : null}
       {error && <ErrorBox error={error} />}
     </section>
   );

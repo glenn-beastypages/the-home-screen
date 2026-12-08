@@ -294,9 +294,7 @@ export function Orders() {
                   ))}
                 </ul>
               ) : (
-                <p className="muted">
-                  Your purchases and sales will appear here.
-                </p>
+                <p className="muted">No orders yet.</p>
               )}
             </>
           )}

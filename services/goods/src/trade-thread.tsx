@@ -202,9 +202,6 @@ export function TradeThread({
       >
         {loading && <Loading />}
         {readError && <ErrorBox error={readError} />}
-        {!completed && !loading && !timeline.length && !readError && (
-          <p className="swap-subtle">Start the conversation with a message.</p>
-        )}
         {next && (
           <button className="text-button" disabled={older} onClick={earlier}>
             {older ? <Spinner /> : "Load earlier messages"}

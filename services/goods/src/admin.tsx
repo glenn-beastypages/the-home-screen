@@ -72,7 +72,7 @@ export function Admin() {
     return (
       <Empty
         title="Operator access required."
-        body="This workspace is available to authorized marketplace operators."
+        body=""
         action={{ label: "Back to marketplace", to: "/explore" }}
       />
     );
@@ -140,10 +140,6 @@ export function Admin() {
           <Shield size={17} /> Operator
         </span>
       </PageTitle>
-      <p className="muted">
-        Review concerns, protect the community and record the reason for every
-        intervention.
-      </p>
       <Link className="button secondary" to="/admin/resale">
         Managed resale requests
       </Link>
@@ -199,10 +195,7 @@ export function Admin() {
                 </article>
               ))
             ) : (
-              <Empty
-                title="A clear queue."
-                body="Reports from members will appear here for review."
-              />
+              <Empty title="A clear queue." body="" />
             ))}
           {tab === "listings" &&
             data?.listings.map((l) => (
@@ -329,8 +322,7 @@ export function Admin() {
           }}
         >
           <p className="muted">
-            This action will be recorded in the audit history. Review the source
-            records before proceeding.
+            This action will be recorded in the audit history.
           </p>
           {action.action === "resolve_trade" && (
             <label>

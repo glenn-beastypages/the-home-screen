@@ -228,6 +228,11 @@ export function ManagedResale({
                       name="contactEmail"
                       type="email"
                       autoComplete="email"
+                      defaultValue={
+                        user.email?.endsWith("@members.beasty.invalid")
+                          ? ""
+                          : user.email
+                      }
                       required
                       maxLength={254}
                     />

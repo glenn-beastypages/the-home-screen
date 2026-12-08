@@ -19,6 +19,9 @@ export async function createHostedGoods(origin: string, baseSecret: string, clie
     AUTH_SECRET: process.env.GOODS_AUTH_SECRET || accountSecret(baseSecret, 'goods-session'),
     DATABASE_URL: process.env.GOODS_DATABASE_URL || process.env.DATABASE_URL,
     PGPOOL_MAX: process.env.GOODS_PGPOOL_MAX || '5',
+    // Goods runs behind the same single proxy hop as Pages. Without this every visitor shares
+    // the proxy's address, and so one request allowance ("Too many requests" for everyone at once).
+    TRUST_PROXY: process.env.GOODS_TRUST_PROXY || '1',
     MAIL_MODE: prod ? 'resend' : 'spool',
     MAIL_FROM: process.env.OTP_FROM_EMAIL || process.env.MAIL_FROM,
     MAIL_SPOOL_DIR: resolve(root, '.verify/goods-mail'),

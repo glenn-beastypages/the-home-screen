@@ -18,15 +18,15 @@
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --bg: #fff;
   --surface: #fff;
-  --ink: #202523;
-  --muted: #59615e;
-  --line: #daded9;
+  --ink: #242321;
+  --muted: #5f5e5c;
+  --line: #dddcd5;
   --soft: #f1f3f0;
   --accent: #ffdb22;
   --accent-hover: #edc912;
   --accent-soft: #fff4bc;
   --accent-edge: #debd19;
-  --link-ink: #252c29;
+  --link-ink: #2b2a28;
   --focus: #15569c;
   --gutter: clamp(24px, 4vw, 64px);
   background: var(--bg);
@@ -91,7 +91,7 @@ h2,
 }
 .button.secondary {
   background: var(--surface);
-  border-color: #b9c0bc;
+  border-color: #bebdb8;
 }
 .button:hover:not(:disabled) {
   transform: none;
@@ -109,12 +109,12 @@ textarea,
 .filters input,
 .filters select {
   background-color: #fff;
-  border-color: #bcc4be;
+  border-color: #c2c1bc;
   border-radius: 7px;
 }
 input::placeholder,
 textarea::placeholder {
-  color: #5f6962;
+  color: #666563;
 }
 .panel,
 .modal {
@@ -463,12 +463,12 @@ textarea::placeholder {
 }
 .demo-badge,
 .seller-discovery-card span.demo-badge {
-  color: #3f4541;
+  color: #444341;
   background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #ced4ce;
+  border: 1px solid #d3d2cb;
   border-radius: 3px;
   font:
-    600 10px/1.25 "DM Sans",
+    600 11px/1.25 "DM Sans",
     sans-serif;
   text-transform: none;
   letter-spacing: 0;
@@ -638,7 +638,7 @@ textarea::placeholder {
   margin: 0;
 }
 .purchase-action > small {
-  font-size: 11px;
+  font-size: 12px;
 }
 .item-info > .seller {
   margin: 12px 0;
@@ -771,14 +771,14 @@ textarea::placeholder {
   color: white;
 }
 .message-row.mine time {
-  color: #d7e6d9;
+  color: #e1e0d9;
 }
 .message-bubble p {
   font-size: 14px;
 }
 .notification-row.unread,
 .conversation-row.selected {
-  background: #eff4eb;
+  background: #f2f1ea;
   box-shadow: inset 3px 0 var(--pine);
 }
 .swap-current,
@@ -1048,7 +1048,7 @@ textarea::placeholder {
     font-size: clamp(22px, 6vw, 38px);
   }
   .market-trade-link {
-    font-size: 11px;
+    font-size: 12px;
     gap: 4px;
     margin-top: 2px;
     min-height: 35px;
@@ -1097,7 +1097,7 @@ textarea::placeholder {
   }
   .demo-catalog-notice p,
   .demo-catalog-notice .text-button {
-    font-size: 11px;
+    font-size: 12px;
   }
   .demo-catalog-notice .text-button {
     min-height: 24px;
@@ -1312,24 +1312,17 @@ textarea::placeholder {
   margin-bottom: 0.25rem;
 }
 
-@font-face {
-  font-family: "DM Serif Text";
-  src: url("/fonts/dm-serif-text.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
 :root {
   --bg: #fffefb;
   --surface: #fff;
-  --soft: #f1f3ed;
-  --ink: #182e24;
-  --muted: #53645b;
-  --line: #d7ded5;
+  --soft: #f4f3ee;
+  --ink: #171716;
+  --muted: #5c5b57;
+  --line: #dddbd3;
   --accent: #ffdc34;
   --accent-soft: #fff4bb;
   --accent-edge: #c5a51f;
-  --pine: #183d31;
-  --heading-serif: "DM Serif Text", Georgia, serif;
+  --pine: #171716;
   --ticket-font: ui-monospace, SFMono-Regular, Consolas, monospace;
 }
 body {
@@ -1370,7 +1363,7 @@ button:focus-visible {
 }
 .item-subtitle,
 .exchange-caption small {
-  font: 600 10px/1.3 var(--ticket-font);
+  font: 600 11px/1.3 var(--ticket-font);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -1387,7 +1380,7 @@ button:focus-visible {
 .item-kicker .code-pill {
   color: #24251f;
   background: #faf8ec;
-  font: 650 10px/1.2 var(--ticket-font);
+  font: 650 11px/1.2 var(--ticket-font);
   letter-spacing: 0.03em;
   padding: 5px 7px;
   border: 0;
@@ -1457,8 +1450,8 @@ button:focus-visible {
   align-items: center;
 }
 .product-facts .trade-mark {
-  color: #39563f;
-  font-size: 11px;
+  color: #4c4b49;
+  font-size: 12px;
   font-weight: 650;
   background: none;
   border: 0;
@@ -1653,10 +1646,10 @@ button:focus-visible {
   font-weight: 700;
 }
 .swap-composer .swap-value small {
-  font-size: 11px;
+  font-size: 12px;
 }
 .swap-picker-list {
-  max-height: clamp(230px, 34vh, 345px);
+  max-height: clamp(260px, 48vh, 520px);
   overflow: auto;
   scrollbar-width: thin;
 }
@@ -1696,7 +1689,7 @@ button:focus-visible {
   object-fit: contain;
 }
 .exchange-image .shelf-ticket {
-  font-size: 11px;
+  font-size: 12px;
   bottom: 6px;
   left: 6px;
 }
@@ -1735,7 +1728,7 @@ button:focus-visible {
 }
 .exchange-caption small {
   grid-column: 1/-1;
-  font-size: 9px;
+  font-size: 11px;
 }
 .exchange-empty {
   display: flex;
@@ -1753,7 +1746,7 @@ button:focus-visible {
 .empty-slot {
   display: grid;
   place-items: center;
-  color: #626556;
+  color: #636260;
 }
 .exchange-empty strong {
   font-size: 16px;
@@ -1851,7 +1844,7 @@ button:focus-visible {
   width: 100%;
   height: 100%;
   place-items: center;
-  color: #42473b;
+  color: #454442;
 }
 .exchange-symbol svg {
   width: 45px;
@@ -1912,7 +1905,7 @@ button:focus-visible {
     font-size: 14px;
   }
   .swap-composer .swap-value small {
-    font-size: 9px;
+    font-size: 11px;
   }
   .exchange-empty {
     min-height: calc(clamp(105px, 29vw, 160px) + 54px);
@@ -1922,7 +1915,7 @@ button:focus-visible {
     font-size: 14px;
   }
   .exchange-empty p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .empty-slot svg {
     width: 28px;
@@ -1978,7 +1971,7 @@ button:focus-visible {
   text-decoration: underline;
 }
 .exchange-caption small {
-  font-size: 10px;
+  font-size: 11px;
 }
 .swap-composer .swap-code input,
 .swap-composer .swap-code button,
@@ -1995,7 +1988,7 @@ button:focus-visible {
 }
 .market-masthead {
   --accent: #ffdb22;
-  --ink: #202523;
+  --ink: #242321;
   color: var(--ink);
 }
 .market-categories {
@@ -2111,7 +2104,7 @@ button:focus-visible {
 .header-search,
 .search-bar {
   background: #f3f4ef;
-  border: 1px solid #d7ded5;
+  border: 1px solid #dcdbd4;
   border-radius: 24px;
 }
 .header-search input {
@@ -2119,6 +2112,9 @@ button:focus-visible {
 }
 .site-footer {
   background: var(--pine);
+  /* Full-width band; content stays on the page grid. */
+  max-width: none;
+  padding-inline: max(var(--gutter), calc((100% - 1512px) / 2 + var(--gutter)));
 }
 .closet-announcement {
   background: none;
@@ -2148,20 +2144,20 @@ button:focus-visible {
 .swap-composer .modal-heading h2,
 .market-resale h2 {
   color: var(--ink);
-  font-family: var(--heading-serif);
-  font-weight: 400;
-  line-height: 1.07;
-  text-transform: none;
-  letter-spacing: -0.04em;
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 0.98;
+  text-transform: uppercase;
+  letter-spacing: -0.005em;
 }
 .page-heading h1,
 .seller-profile h1,
 .swap-page h1 {
-  font-size: clamp(34px, 4.2vw, 56px);
+  font-size: clamp(38px, 4.2vw, 60px);
 }
 .market-home .section-heading h2,
 .related-shelf .section-heading h2 {
-  font-size: clamp(31px, 3.5vw, 50px);
+  font-size: clamp(32px, 3.4vw, 46px);
 }
 .market-home .market-feed {
   margin-top: clamp(20px, 2vw, 34px);
@@ -2211,7 +2207,7 @@ button:focus-visible {
   border: 0;
   padding: 0;
   color: var(--muted);
-  font: 500 11px/1.3 var(--ticket-font);
+  font: 500 12px/1.3 var(--ticket-font);
 }
 .product-card .favorite {
   background: #fff;
@@ -2261,7 +2257,7 @@ button:focus-visible {
   color: inherit;
 }
 .market-resale p {
-  color: #e0eae0;
+  color: #e7e6df;
 }
 
 /* Listing photography and buying decisions form the two halves of the spread. */
@@ -2448,11 +2444,11 @@ button:focus-visible {
 }
 .buy-summary .item-actions .button.secondary {
   color: var(--pine);
-  background: #eff3ee;
+  background: #f2f1ea;
   border-color: transparent;
 }
 .buy-summary .item-actions .button.secondary:hover {
-  background: #e1ebe2;
+  background: #e8e7e0;
 }
 .listing-seller {
   margin: 14px 0 0;
@@ -2522,8 +2518,8 @@ button:focus-visible {
 }
 .seller-profile,
 .my-profile.panel {
-  background: #edf2e9;
-  border: 1px solid #d7dfd1;
+  background: #f0efe8;
+  border: 1px solid #dcdbd4;
   border-radius: 9px;
 }
 .editor-aside {
@@ -2540,7 +2536,7 @@ button:focus-visible {
   border-radius: 6px;
 }
 .practice-chat p:first-child {
-  background: #e7efe4;
+  background: #ecebe4;
 }
 .practice-status {
   background: var(--soft);
@@ -2553,7 +2549,7 @@ button:focus-visible {
 }
 .delivery-picker label:has(:checked) {
   outline-color: var(--pine);
-  background: #eef4ee;
+  background: #f3f2eb;
 }
 .delivery-picker input {
   accent-color: var(--pine);
@@ -2723,7 +2719,7 @@ button:focus-visible {
   gap: 10px;
   margin-block: 14px;
   padding: 11px 13px;
-  background: #eff4eb;
+  background: #f2f1ea;
   color: var(--pine);
   border-radius: 6px;
 }
@@ -2737,11 +2733,11 @@ button:focus-visible {
 }
 .editor-steps button:disabled {
   opacity: 1;
-  color: #626d65;
+  color: #6a6967;
 }
 .editor-steps button:disabled > span {
-  border-color: #b8c3b6;
-  color: #626d65;
+  border-color: #bfbeb9;
+  color: #6a6967;
 }
 .editor-steps li.current button > span {
   color: var(--ink);
@@ -2755,9 +2751,9 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: center;
-  border: 1.5px dashed #9aaa99;
+  border: 1.5px dashed #a4a39e;
   color: var(--pine);
-  background: #f3f6ef;
+  background: #f5f4ed;
 }
 .photo-editor-grid > .upload-target:only-child {
   grid-column: 1/-1;
@@ -2766,7 +2762,7 @@ button:focus-visible {
 }
 .editor-panel .upload-target:is(:hover, .dragging) {
   border-color: var(--pine);
-  background: #e4efdf;
+  background: #ebeae3;
 }
 .upload-target strong {
   font-size: 15px;
@@ -2784,12 +2780,12 @@ button:focus-visible {
 }
 @media (max-width: 700px) {
   .editor-steps button {
-    font-size: 11px;
+    font-size: 12px;
   }
   .editor-steps button > span {
     width: 25px;
     height: 25px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .editor-panel .upload-target:only-child {
     min-height: 154px;
@@ -3031,4 +3027,12 @@ button:focus-visible {
 }
 .practice-terms .keep-trade-item {
   display: flex;
+}
+
+/* Card content keeps clear of its own edge. */
+.seller-profile {
+  padding-inline: clamp(14px, 2vw, 28px);
+}
+.swap-composer-body > .swap-method-note {
+  margin-inline: 0;
 }

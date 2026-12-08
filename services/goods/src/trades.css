@@ -153,7 +153,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   text-align: right;
 }
@@ -191,7 +191,7 @@
 .swap-item-text small {
   color: var(--muted);
   display: block;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.25;
   font-weight: 600;
   letter-spacing: 0;
@@ -254,7 +254,7 @@
   margin: 0;
   padding: 8px 12px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 .swap-controls,
 .swap-inline-actions {
@@ -431,7 +431,7 @@
 }
 .swap-chat strong,
 .swap-log time {
-  font-size: 11px;
+  font-size: 12px;
 }
 .swap-log time {
   color: var(--muted);
@@ -681,7 +681,7 @@
     font-size: 12px;
   }
   .swap-item-text small {
-    font-size: 10px;
+    font-size: 11px;
   }
   .swap-item > svg {
     display: none;

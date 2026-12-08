@@ -132,10 +132,6 @@ export function AuthPage({
     <div className="auth-layout">
       <div className="auth-intro">
         <img src={withBase("/brand/bsty-goods.svg")} alt="BSTY Goods" />
-        <p>
-          Use your BEASTY Pages account to list goods, save items, and manage
-          trades.
-        </p>
       </div>
       <section className="auth-form-wrap">
         <div className="auth-form auth-shared-form">
@@ -148,11 +144,9 @@ export function AuthPage({
                   ? "Forgot your password?"
                   : "Choose a new password"}
           </h1>
-          {!sharedMode && (
+          {!sharedMode && mode === "forgot" && (
             <p className="muted">
-              {mode === "forgot"
-                ? "Reset the password for an existing Goods email account. Shared BEASTY accounts are managed on BEASTY Pages."
-                : "Choose a new password for your Goods email account."}
+              Shared BEASTY accounts are managed on BEASTY Pages.
             </p>
           )}
           {callbackError && <ErrorBox error={callbackError} />}
@@ -190,17 +184,17 @@ export function AuthPage({
                     onRetry={identity.reload}
                   />
                   {mode !== "signup" && (
-                  <button
-                    className="legacy-toggle text-button"
-                    aria-expanded={legacyOpen}
-                    aria-controls="goods-email-form"
-                    onClick={() => setLegacyOpen((v) => !v)}
-                  >
-                    {legacyOpen
-                      ? "Hide Goods email sign-in"
-                      : "Use an existing Goods email account"}
-                    <ArrowRight size={15} />
-                  </button>
+                    <button
+                      className="legacy-toggle text-button"
+                      aria-expanded={legacyOpen}
+                      aria-controls="goods-email-form"
+                      onClick={() => setLegacyOpen((v) => !v)}
+                    >
+                      {legacyOpen
+                        ? "Hide Goods email sign-in"
+                        : "Use an existing Goods email account"}
+                      <ArrowRight size={15} />
+                    </button>
                   )}
                 </>
               )}
@@ -216,11 +210,12 @@ export function AuthPage({
                           ? "Create a separate Goods email account"
                           : "Goods email sign-in"}
                       </h2>
-                      <p className="muted small-copy">
-                        {mode === "signup"
-                          ? "You can link this account to BEASTY Pages in Settings."
-                          : "Already had a Goods email account? Sign in here first, then link BEASTY Pages in Settings to keep your inventory and trade history."}
-                      </p>
+                      {mode !== "signup" && (
+                        <p className="muted small-copy">
+                          Sign in here first, then link BEASTY Pages in Settings
+                          to keep your inventory and trade history.
+                        </p>
+                      )}
                     </>
                   )}
                   {mode === "reset" && !token ? (
@@ -237,7 +232,6 @@ export function AuthPage({
                             required
                             minLength={2}
                             maxLength={60}
-                            placeholder="What should we call you?"
                           />
                         </label>
                       )}
@@ -297,19 +291,13 @@ export function AuthPage({
                       )}
                     </form>
                   )}
-                  {sharedMode && (
+                  {sharedMode && mode !== "login" && (
                     <p className="auth-switch">
-                      {mode === "login"
-                        ? "Need a Goods email account?"
-                        : "Already have a Goods email account?"}{" "}
+                      Already have a Goods email account?{" "}
                       <Link
-                        to={
-                          (mode === "login" ? "/signup" : "/login") +
-                          "?returnTo=" +
-                          encodeURIComponent(returnTo)
-                        }
+                        to={"/login?returnTo=" + encodeURIComponent(returnTo)}
                       >
-                        {mode === "login" ? "Create one" : "Sign in"}
+                        Sign in
                       </Link>
                     </p>
                   )}
@@ -375,45 +363,38 @@ export function ProfilePage() {
           {
             to: "/sell",
             title: "Your listings",
-            body: "Manage items and drafts",
             icon: Grid2X2,
           },
           {
             to: "/favorites",
             title: "Saved goods",
-            body: "Items you’ve saved",
             icon: Heart,
           },
           {
             to: "/trades",
             title: "Your exchanges",
-            body: "Offers, reservations and history",
             icon: ArrowLeftRight,
           },
           {
             to: "/inbox",
             title: "Your conversations",
-            body: "Messages with buyers and sellers",
             icon: MessageCircle,
           },
           {
             to: "/sellers/" + user.id,
             title: "Public storefront",
-            body: "View your listings as a shopper",
             icon: UserRound,
           },
           {
             to: "/settings",
             title: "Account settings",
-            body: "Profile, privacy and account controls",
             icon: Settings,
           },
-        ].map(({ to, title, body, icon: Icon }) => (
+        ].map(({ to, title, icon: Icon }) => (
           <Link to={to} className="profile-destination" key={to}>
             <Icon size={24} strokeWidth={1.4} />
             <div>
               <h3>{title}</h3>
-              <p>{body}</p>
             </div>
             <ArrowRight size={19} />
           </Link>
@@ -481,13 +462,15 @@ export function SettingsPage() {
     setBusy(true);
     setError("");
     try {
-      await api("/me", "PATCH", {
+      const saved = await api<{ user: Profile }>("/me", "PATCH", {
         ...(!linked && !identity.loading && !identity.error ? { name } : {}),
         username,
         bio,
         location: locationName,
         ...(photo ? { avatarPhotoId: photo.id } : {}),
       });
+      // The server stores usernames in lower case; show what was saved.
+      setUsername(saved.user.username);
       await refreshUser();
       toast("Profile updated.");
     } catch (e) {
@@ -506,6 +489,10 @@ export function SettingsPage() {
       body.append("file", f);
       const d = await api<{ photo: Photo }>("/uploads", "POST", body);
       setPhoto(d.photo);
+      // A chosen photo is the member's decision; apply it without a second step.
+      await api("/me", "PATCH", { avatarPhotoId: d.photo.id });
+      await refreshUser();
+      toast("Photo updated.");
     } catch (e) {
       setError((e as Error).message);
     } finally {
@@ -563,7 +550,7 @@ export function SettingsPage() {
             <div>
               <input
                 type="file"
-                accept="image/jpeg,image/png,image/webp,image/heic,image/heif"
+                accept="image/jpeg,image/png,image/webp"
                 ref={file}
                 className="file-input"
                 aria-label="Profile photograph"
@@ -580,7 +567,6 @@ export function SettingsPage() {
               >
                 {uploading ? <Spinner /> : <Camera size={16} />} Change photo
               </button>
-              <small>Save your profile to apply this photo.</small>
             </div>
           </div>
           <label>
@@ -603,16 +589,11 @@ export function SettingsPage() {
           <label>
             Username
             <input
-              maxLength={30}
-              minLength={3}
-              pattern="[A-Za-z0-9_]+"
+              maxLength={32}
               required
               value={username}
               onChange={(e) => setUsername(e.target.value)}
             />
-            <small>
-              Letters, numbers and underscores. Visible on your storefront.
-            </small>
           </label>
           <label>
             Bio
@@ -621,20 +602,16 @@ export function SettingsPage() {
               maxLength={500}
               value={bio}
               onChange={(e) => setBio(e.target.value)}
-              placeholder="A few words about you and your collection."
             />
           </label>
           <label>
             City or region
             <input
-              maxLength={100}
+              maxLength={80}
               value={locationName}
               onChange={(e) => setLocation(e.target.value)}
               placeholder="e.g. Oakland, CA"
             />
-            <small>
-              Share a general area. Keep your exact address private.
-            </small>
           </label>
           {error && !deleting && <ErrorBox error={error} />}
           <button className="button" disabled={busy || uploading}>
@@ -657,10 +634,6 @@ export function SettingsPage() {
                 <span className="shared-connected">
                   <Check size={15} /> BEASTY Pages connected
                 </span>
-                <p className="muted small-copy">
-                  Your name and sign-in are managed by BEASTY Pages. Your Goods
-                  username, bio, photos, inventory and trades stay in Goods.
-                </p>
                 {identity.data?.identity?.email && (
                   <p className="shared-account-email">
                     <span>Shared email</span>
@@ -676,11 +649,6 @@ export function SettingsPage() {
               </>
             ) : (
               <>
-                <p className="muted small-copy">
-                  Already use BEASTY Pages? Link it to this signed-in Goods
-                  account to keep your shelf and trade history. You’ll confirm
-                  your BEASTY account before the connection is saved.
-                </p>
                 <button
                   className="button full"
                   type="button"
@@ -718,7 +686,6 @@ export function SettingsPage() {
             <h3>Blocked accounts</h3>
             <p className="muted small-copy">
               Blocked accounts cannot start new trades or send you messages.
-              Existing exchange records remain.
             </p>
             {blockError && <ErrorBox error={blockError} />}
             {blocks?.items.length ? (
@@ -742,10 +709,8 @@ export function SettingsPage() {
             <p className="muted small-copy">
               Disable your account and withdraw pending offers. Resolve accepted
               or disputed trades first. Exchange and moderation records are
-              retained for support; this action does not erase other
-              participants’ history.
-              {linked &&
-                " Your BEASTY Pages account is managed separately and will not be deleted here."}
+              retained; this action does not erase other participants’ history.
+              {linked && " Your BEASTY Pages account is not deleted."}
             </p>
             <button
               className="text-button danger"

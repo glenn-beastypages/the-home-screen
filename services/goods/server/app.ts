@@ -31,6 +31,35 @@ import {
 } from "./purchase-provider.js";
 import { registerPurchases } from "./purchases.js";
 
+/** Says what to fix in a member's words; schema-written messages pass through unchanged. */
+function validationMessage(issue: z.core.$ZodIssue): string {
+  const builtIn = /^(Invalid|Too small|Too big|Unrecognized)/.test(
+    issue.message,
+  );
+  if (!builtIn) return issue.message;
+  const field = [...issue.path]
+    .reverse()
+    .find((part): part is string => typeof part === "string");
+  const label = (field ?? "")
+    .replace(/([a-z])([A-Z])/g, "$1 $2")
+    .replace(/Cents$|Ids?$/, "")
+    .trim()
+    .toLowerCase();
+  if (!label) return "Check what you entered and try again.";
+  if (issue.code === "too_big" && issue.origin === "string")
+    return `Shorten the ${label} to ${issue.maximum} characters or fewer.`;
+  if (issue.code === "too_big" && issue.origin === "number")
+    return `Lower the ${label}.`;
+  if (issue.code === "too_small" && issue.origin === "string")
+    return Number(issue.minimum) > 1
+      ? `Add a little more to the ${label}.`
+      : `Add the ${label}.`;
+  if (issue.code === "too_small" && issue.origin === "number")
+    return `Raise the ${label}.`;
+  if (issue.code === "invalid_type") return `Add the ${label}.`;
+  return `Check the ${label} and try again.`;
+}
+
 export async function createApp(
   overrides: NodeJS.ProcessEnv = {},
   tradeProvider?: ShippingProviders,
@@ -169,6 +198,14 @@ export async function createApp(
           : config.API_RATE_LIMIT || 600,
       );
       const key = hash([req.ip, authRequest ? "auth" : "api"]);
+      // Counters are per visitor address; clear finished windows now and then so the table
+      // stays the size of current traffic.
+      if (Math.random() < 0.002)
+        void pool
+          .query(
+            "DELETE FROM rate_limits WHERE reset_at < now() - interval '10 minutes'",
+          )
+          .catch(() => {});
       const r = (
         await pool.query(
           `INSERT INTO rate_limits(key,count,reset_at) VALUES($1,1,now()+interval '1 minute') ON CONFLICT(key) DO UPDATE SET count=CASE WHEN rate_limits.reset_at<now() THEN 1 ELSE rate_limits.count+1 END,reset_at=CASE WHEN rate_limits.reset_at<now() THEN now()+interval '1 minute' ELSE rate_limits.reset_at END RETURNING count`,
@@ -275,9 +312,7 @@ export async function createApp(
         .json({ error: err.message, code: err.code });
     if (err instanceof z.ZodError)
       return res.status(400).json({
-        error: err.issues
-          .map((i) => `${i.path.join(".") || "Request"}: ${i.message}`)
-          .join(" "),
+        error: [...new Set(err.issues.map(validationMessage))].join(" "),
         code: "VALIDATION_ERROR",
       });
     if (err instanceof multer.MulterError)
