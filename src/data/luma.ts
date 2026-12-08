@@ -1627,4 +1627,13 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'town-biscuits-v148': 0.6559,
   'toyitos-mini-bites-v148': 0.7957,
   'sol-taqueria-v149': 0.1662,
+  // Batch 150.
+  'dishdash-v150': 0.0752,
+  'foodie-blacktigereats-v150': 0.1783,
+  'foodie-butch-wyld-v150': 0.3342,
+  'foodie-irenieeweeniee-v150': 0.7768,
+  'foodie-traveljeanieous-v150': 0.3079,
+  'george-and-kins-v150': 0.9387,
+  'house-of-raha-v150': 0.0272,
+  'son-and-garden-v150': 0.8934,
 }

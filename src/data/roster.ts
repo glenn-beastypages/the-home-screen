@@ -943,6 +943,7 @@ export const ROSTER_SEED: LocalSeed[] = [
         { label: 'Order pickup or delivery', href: 'https://www.soltaqueriaberkeley.com/online-ordering' },
       ],
     }],
+    clip: {"src": "/clips/review-DdZc02bj9hm.mp4", "poster": "/clips/review-DdZc02bj9hm-poster.webp", "href": "https://www.instagram.com/reel/DdZc02bj9hm/", "credit": "Jalisco-style tacos and molcajetes in Berkeley, posted by @soltaqueriaberkeley.", "platform": "Instagram"},
   }),
   seed('one-house-bakery', 'One House Bakery', 'One House Bak…', 'Bakery', '#6B4A22', {
     icon: 'one-house-bakery-v112',

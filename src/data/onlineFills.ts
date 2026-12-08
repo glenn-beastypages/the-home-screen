@@ -3710,7 +3710,7 @@ export const ONLINE_FILLS: Record<string, Partial<LocalSeed>> = {
     ],
     hours: "Mon–Thu 11:30am–3pm & 5:30–10pm, Fri–Sat 11:30am–10:30pm, Sun 11:30am–10pm",
     phone: "(510) 771-9747",
-    siteNote: "Menu (their Toast menu, last updated Sep 13, 2026), hours and phone are from their OpenTable page."
+    siteNote: "See House of Raha’s current menu and prices."
   },
   'house-of-wings': {
     sections: [

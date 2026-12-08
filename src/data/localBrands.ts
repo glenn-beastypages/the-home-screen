@@ -2681,42 +2681,34 @@ export const LOCAL_SEED: LocalSeed[] = [
     items: [],
   },
   {
-    /*
-      HOUSE OF RAHA \u2014 "Fremont \u2022 Goods", 2026-08-26, "needs website".
-
-      NO SITE, which is why he sent them: Instagram is the whole presence.
-      Address, trade and the halal line are their own bio, and the icon is
-      their own mark with Instagram's story ring painted out \u2014 that gradient
-      and the white gap inside it are Instagram's chrome, not one line of
-      theirs.
-
-      THE HALAL LINE IS THEIRS AND IS QUOTED AS THEIRS. Their bio says "Zabiha
-      Halal certified vendors" \u2014 a claim about who they buy from. This app
-      does not certify anybody, so it is repeated as their statement and the
-      dietary tag stays the plain word.
-    */
-    slug: 'house-of-raha',
-    icon: 'house-of-raha',
-    name: 'House of Raha',
-    label: 'House of Raha',
-    cuisine: 'Pan Asian',
-    tagline: 'Pan Asian cuisine, Fremont.',
-    color: '#12100C|#C89A5B',
-    prep: 0,
-    category: 'Asian',
-    phone: '',
-    address: '4137 Bay Street, Fremont, CA',
-    dietary: ['Halal'],
-    contactOnly:
-      'Pan Asian cooking on Bay Street in Fremont, doing private events, catering and reservations. In their own words their vendors are Zabiha Halal certified. They have no website yet and publish no prices, so nothing is priced here \u2014 their Instagram is where to reach them.',
-    clip: {
-      src: '/clips/house-of-raha.mp4',
-      poster: '/clips/house-of-raha-poster.webp',
-      href: 'https://www.instagram.com/reel/Dbq3kjRPWEg/',
-      platform: 'Instagram',
-      credit: 'Filmed by @smackinfood',
+    "slug": "house-of-raha",
+    "icon": "house-of-raha-v150",
+    "name": "House of Raha",
+    "label": "House of Raha",
+    "cuisine": "Halal Indian and Pan-Asian",
+    "tagline": "Indian and Pan-Asian cooking. The restaurant says its meats are hand-slaughtered Zabiha halal.",
+    "color": "#1a1a1a",
+    "prep": 0,
+    "category": "Indian Food",
+    "address": "4137 Bay St, Fremont, CA 94538",
+    "phone": "(510) 771-9747",
+    "hours": "Mon–Thu 11:30am–3pm and 5:30–10pm, Fri–Sat 11:30am–10:30pm, Sun 11:30am–10pm",
+    "email": "houseofrahaca@gmail.com",
+    "site": "https://houseofrahaca.com/menu/",
+    "siteCta": "See the official menu",
+    "instagram": "houseofrahaofficial",
+    "dietary": [
+      "Halal"
+    ],
+    "clip": {
+      "src": "/clips/house-of-raha.mp4",
+      "poster": "/clips/house-of-raha-poster.webp",
+      "href": "https://www.instagram.com/reel/Dbq3kjRPWEg/",
+      "credit": "House of Raha’s halal Pan-Asian and Indian cooking in Fremont, filmed by @smackinfood. Instagram collaboration with @houseofrahaofficial.",
+      "platform": "Instagram",
+      "by": "smackinfood"
     },
-    items: [],
+    "items": []
   },
   {
     /*
@@ -44969,7 +44961,7 @@ export const LOCAL_SEED: LocalSeed[] = [
           "src": "/clips/harris-restaurant.mp4",
           "poster": "/clips/harris-restaurant-poster.webp",
           "href": "https://www.instagram.com/reel/DYGUBaxBlR_/",
-          "credit": "Filmed by @smackinfood",
+          "credit": "Wagyu and prime rib at Harris’ Restaurant in San Francisco, filmed by @smackinfood. Instagram collaboration with @harrisrestaurantsf.",
           "platform": "Instagram",
           "by": "smackinfood"
       }
@@ -100803,6 +100795,268 @@ export const LOCAL_SEED: LocalSeed[] = [
           {
             "label": "Menu and pickup",
             "href": "https://order.toasttab.com/online/thecrabbaysj"
+          }
+        ]
+      }
+    ]
+  },
+  // Batch 150.
+  {
+    "slug": "dishdash-sunnyvale",
+    "name": "Dishdash — Sunnyvale",
+    "label": "Dishdash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "190 S Murphy Ave, Sunnyvale, CA 94086",
+    "phone": "(408) 774-1889",
+    "hours": "Mon–Thu 11am–9pm, Fri 11am–9:30pm, Sat 11:30am–9:30pm, Sun 4–9pm",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dishdash-sunnyvale/",
+    "tagline": "Table-service Middle Eastern dining on Murphy Avenue.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu",
+    "email": "marketing@dishdash.net",
+    "panels": [
+      {
+        "head": "All seven locations",
+        "links": [
+          {
+            "label": "Dishdash — Sunnyvale · 190 S Murphy Ave",
+            "href": "https://www.dishdash.com/location/dishdash-sunnyvale/"
+          },
+          {
+            "label": "Dish N Dash — Cupertino · 20750 Stevens Creek Blvd",
+            "href": "https://www.dishdash.com/location/dish-n-dash-cupertino/"
+          },
+          {
+            "label": "Dish N Dash — Milpitas · 260 Ranch Dr",
+            "href": "https://www.dishdash.com/location/dish-n-dash-milpitas/"
+          },
+          {
+            "label": "Dish N Dash — San Jose · 2551 N 1st St",
+            "href": "https://www.dishdash.com/location/dish-n-dash-san-jose/"
+          },
+          {
+            "label": "Dish N Dash — Fremont · 43514 Christy St",
+            "href": "https://www.dishdash.com/location/dish-n-dash-fremont/"
+          },
+          {
+            "label": "Dish N Dash — Sunnyvale · 736 N Mathilda Ave",
+            "href": "https://www.dishdash.com/location/dish-n-dash-to-go-sunnyvale/"
+          },
+          {
+            "label": "Dish N Dash — Dublin · 4808 Dublin Blvd",
+            "href": "https://www.dishdash.com/location/dish-n-dash/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dish-n-dash-cupertino",
+    "name": "Dish N Dash — Cupertino",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "20750 Stevens Creek Blvd, Cupertino, CA 95014",
+    "phone": "(408) 899-2565",
+    "hours": "Sun–Thu 11am–9pm, Fri–Sat 11am–9:30pm",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash-cupertino/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "dish-n-dash-milpitas",
+    "name": "Dish N Dash — Milpitas",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "260 Ranch Dr, Milpitas, CA 95035",
+    "phone": "(408) 262-6949",
+    "hours": "Sun–Thu 11am–9pm, Fri–Sat 11am–9:30pm",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash-milpitas/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "dish-n-dash-san-jose",
+    "name": "Dish N Dash — San Jose",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "2551 N 1st St, San Jose, CA 95131",
+    "phone": "(408) 577-1995",
+    "hours": "Mon–Sat 11am–9pm, closed Sunday",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash-san-jose/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "dish-n-dash-fremont",
+    "name": "Dish N Dash — Fremont",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "43514 Christy St, Fremont, CA 94538",
+    "phone": "(510) 249-9220",
+    "hours": "Sun–Thu 11am–9pm, Fri–Sat 11am–9:30pm",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash-fremont/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "dish-n-dash-sunnyvale",
+    "name": "Dish N Dash — Sunnyvale",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "736 N Mathilda Ave, Sunnyvale, CA 94085",
+    "phone": "(408) 530-9200",
+    "hours": "Mon–Sat 11am–9pm, closed Sunday",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash-to-go-sunnyvale/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "dish-n-dash-dublin",
+    "name": "Dish N Dash — Dublin",
+    "label": "Dish N Dash",
+    "cuisine": "Middle Eastern",
+    "color": "#3b3734",
+    "icon": "dishdash-v150",
+    "address": "4808 Dublin Blvd, Dublin, CA 94568",
+    "phone": "(888) 489-6690",
+    "hours": "Sun–Thu 11am–9pm, Fri–Sat 11am–9:30pm",
+    "instagram": "dishdashrestaurants",
+    "site": "https://www.dishdash.com/location/dish-n-dash/",
+    "tagline": "Counter-service Middle Eastern plates, wraps and fresh juices.",
+    "contactOnly": "See this location’s menus and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Middle Eastern",
+    "siteCta": "See this location’s menu"
+  },
+  {
+    "slug": "george-and-kins",
+    "name": "George + Kin’s",
+    "label": "George + Kin’s",
+    "cuisine": "Breakfast and diner",
+    "color": "#fff7ed",
+    "icon": "george-and-kins-v150",
+    "address": "3824 Bel Aire Plaza, Napa, CA 94558",
+    "phone": "(707) 622-2189",
+    "hours": "Daily 8am–8pm",
+    "instagram": "georgeandkins",
+    "site": "https://georgeandkins.com/",
+    "tagline": "Napa diner with griddle breakfasts, baked goods and shakes.",
+    "contactOnly": "See the diner’s menu for pickup and delivery.",
+    "prep": 0,
+    "items": [],
+    "category": "Breakfast and diner",
+    "email": "hello@georgeandkins.com",
+    "siteCta": "Order online",
+    "orderUrl": "https://georgeandkins.com/menu"
+  },
+  {
+    "slug": "son-and-garden-menlo-park",
+    "name": "Son & Garden — Menlo Park",
+    "label": "Son & Garden",
+    "cuisine": "Breakfast and brunch",
+    "color": "#FFFFFF",
+    "icon": "son-and-garden-v150",
+    "address": "1195 Merrill St, Menlo Park, CA 94025",
+    "phone": "(650) 665-7963",
+    "hours": "Mon–Fri 9am–2pm, Sat–Sun 9am–3pm",
+    "instagram": "sonandgarden",
+    "site": "https://sonandgarden.com/menlo-park",
+    "tagline": "Brunch and afternoon tea on Merrill Street.",
+    "contactOnly": "See this location’s brunch menu and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Breakfast and brunch",
+    "email": "love@sonandgarden.com",
+    "siteCta": "Order online",
+    "orderUrl": "https://sonandgarden.com/menu/menlo-park",
+    "panels": [
+      {
+        "head": "Both Son & Garden locations",
+        "links": [
+          {
+            "label": "Menlo Park menu",
+            "href": "https://sonandgarden.com/menu/menlo-park"
+          },
+          {
+            "label": "San Francisco location",
+            "href": "https://sonandgarden.com/san-francisco"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "son-and-garden-san-francisco",
+    "name": "Son & Garden — San Francisco",
+    "label": "Son & Garden",
+    "cuisine": "Breakfast and brunch",
+    "color": "#FFFFFF",
+    "icon": "son-and-garden-v150",
+    "address": "700 Polk St, San Francisco, CA 94109",
+    "phone": "(415) 913-7404",
+    "instagram": "sonandgarden",
+    "site": "https://sonandgarden.com/san-francisco",
+    "tagline": "Brunch and afternoon tea on Polk Street.",
+    "contactOnly": "See this location’s brunch menu and ordering options.",
+    "prep": 0,
+    "items": [],
+    "category": "Breakfast and brunch",
+    "email": "love@sonandgarden.com",
+    "siteCta": "Order online",
+    "orderUrl": "https://sonandgarden.com/menu/san-francisco",
+    "panels": [
+      {
+        "head": "Both Son & Garden locations",
+        "links": [
+          {
+            "label": "San Francisco menu",
+            "href": "https://sonandgarden.com/menu/san-francisco"
+          },
+          {
+            "label": "Menlo Park location",
+            "href": "https://sonandgarden.com/menlo-park"
           }
         ]
       }

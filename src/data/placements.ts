@@ -3123,4 +3123,23 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-sweets2-6': 'b_toyitosminibites',
   'san-jose-goods2-42': 'b_thecrabbaysanjose',
   'beasty-seafood-17': 'b_thecrabbaysanjose',
+
+  // Batch 150.
+  'beasty-middleeastern-0': 'b_dishdashsunnyvale',
+  'beasty-indian-8': 'b_houseofraha',
+  'napa-goods2-0': 'b_georgeandkins',
+  'beasty-diner2-5': 'b_georgeandkins',
+  'menlo-park-goods2-0': 'b_sonandgardenmenlopark',
+  'beasty-diner2-6': 'b_sonandgardenmenlopark',
+  'sunnyvale-goods-9': 'b_dishdashsunnyvale',
+  'cupertino-goods2-4': 'b_dishndashcupertino',
+  'milpitas-goods2-12': 'b_dishndashmilpitas',
+  'san-jose-goods2-43': 'b_dishndashsanjose',
+  'fremont-goods2-12': 'b_dishndashfremont',
+  'sunnyvale-goods2-2': 'b_dishndashsunnyvale',
+  'dublin-goods2-3': 'b_dishndashdublin',
+  'beasty-foodies2-457': 'b_foodiebutchwyld',
+  'beasty-foodies2-458': 'b_foodieblacktigereats',
+  'beasty-foodies2-459': 'b_foodietraveljeanieous',
+  'beasty-foodies2-460': 'b_foodieirenieeweeniee',
 }

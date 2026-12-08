@@ -1737,3 +1737,25 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 |---|---|---|---|
 | `review-Dgqj8G8B-Ld.mp4` | [Instagram](https://www.instagram.com/reel/Dgqj8G8B-Ld/) | All-you-can-eat Japanese BBQ and hot pot at Wagyu Factory in Oakland, reviewed by @bayarea_fooddreamz. | 3.5–18.5s of 42.7s |
 | `review-DgptEf3tVZk.mp4` | [Instagram](https://www.instagram.com/reel/DgptEf3tVZk/) | Gold-tier wagyu at Chubby Cattle BBQ in Pleasanton, reviewed by @irenedony in collaboration with @californiaslatest. Membership pricing is from the original post. | 14.4–29.4s of 29.8s |
+
+## Batch 150 · December 8, 2026
+
+| Asset | Original | Credits | Excerpt |
+|---|---|---|---|
+| `review-DNEIiYayt3N.mp4` | [Instagram](https://www.instagram.com/reel/DNEIiYayt3N/) | Brunch at Sol Taqueria in Berkeley, reviewed by @thesnacksensei. Instagram collaboration with @soltaqueriaberkeley. | 24s-39s of 90s -> 2406KB |
+| `review-DJ-gYFaJMHo.mp4` | [Instagram](https://www.instagram.com/reel/DJ-gYFaJMHo/) | Molcajete, huarache and tacos at Sol Taqueria in Berkeley, reviewed by @smackinfood. Instagram collaboration with @soltaqueriaberkeley. | 4s-19s of 32s -> 2335KB |
+| `review-C__qr8xyaVk.mp4` | [Instagram](https://www.instagram.com/reel/C__qr8xyaVk/) | Jalisco-style cooking at Sol Taqueria in Berkeley, reviewed by @andoperdidatraveling. Instagram collaboration with @soltaqueriaberkeley. | 16s-31s of 60s -> 2635KB |
+| `review-DXNOhfgEhlG.mp4` | [Instagram](https://www.instagram.com/reel/DXNOhfgEhlG/) | Sol Taqueria in Berkeley, reviewed by @butch_wyld_. | 2s-17s of 29s -> 2821KB |
+| `review-DdZc02bj9hm.mp4` | [Instagram](https://www.instagram.com/reel/DdZc02bj9hm/) | Jalisco-style tacos and molcajetes in Berkeley, posted by @soltaqueriaberkeley. | 0s-15s of 16s -> 2661KB |
+| `review-DfnvQIeORqa.mp4` | [Instagram](https://www.instagram.com/reel/DfnvQIeORqa/) | Wraps and agua frescas at World Wrapps, reviewed by @smackinfood. Instagram collaboration with @worldwrapps. | 2s-17s of 22s -> 2179KB |
+| `review-DekUbtKh0VT.mp4` | [Instagram](https://www.instagram.com/reel/DekUbtKh0VT/) | Potstickers and soup dumplings at M Dumpling in San Ramon, reviewed by @smackinfood. Instagram collaboration with @m_dumpling_. | 2s-17s of 24s -> 1961KB |
+| `review-DduOMadvoCb.mp4` | [Instagram](https://www.instagram.com/reel/DduOMadvoCb/) | Kebabs and Middle Eastern plates at Dish N Dash in Cupertino, reviewed by @smackinfood. Instagram collaboration with @dishdashrestaurants. | 2s-17s of 32s -> 1864KB |
+| `review-Dch_cXstrNT.mp4` | [Instagram](https://www.instagram.com/reel/Dch_cXstrNT/) | Vietnamese coffee at Binge Coffee House in San Francisco, reviewed by @smackinfood. Instagram collaboration with @bingecoffeehouse. | 0s-8s of 8s -> 821KB |
+| `review-Dal8D9mhtjz.mp4` | [Instagram](https://www.instagram.com/reel/Dal8D9mhtjz/) | Pancakes and diner brunch at George + Kin’s in Napa, reviewed by @smackinfood. Instagram collaboration with @georgeandkins. | 6s-21s of 25s -> 1794KB |
+| `review-DZbV5OPpPaa.mp4` | [Instagram](https://www.instagram.com/reel/DZbV5OPpPaa/) | Brunch at Son & Garden on Merrill Street in Menlo Park, reviewed by @smackinfood. Instagram collaboration with @sonandgarden. | 1s-16s of 19s -> 2114KB |
+| `review-DgitCz_MHNx.mp4` | [Instagram](https://www.instagram.com/reel/DgitCz_MHNx/) | Loco moco and brunch at Son & Garden on Polk Street, reviewed by @blacktigereats. Instagram collaboration with @sonandgarden. | 0s-12s of 12s -> 1700KB |
+| `review-DfsgipIy6K_.mp4` | [Instagram](https://www.instagram.com/reel/DfsgipIy6K_/) | Afternoon tea and drinks at Son & Garden in San Francisco, reviewed by @bayarea.moms. Instagram collaboration with @sonandgarden. | 3s-18s of 31s -> 2159KB |
+| `review-DfNJWtXPfe3.mp4` | [Instagram](https://www.instagram.com/reel/DfNJWtXPfe3/) | Matcha pancakes during a Halloween visit to Son & Garden in San Francisco, filmed by @traveljeanieous. Instagram collaboration with @sonandgarden. | 0s-11s of 11s -> 1950KB |
+| `review-DepMH3zTBSx.mp4` | [Instagram](https://www.instagram.com/reel/DepMH3zTBSx/) | Brunch and tea at Son & Garden in San Francisco, reviewed by @irenieeweeniee. Instagram collaboration with @sonandgarden. | 3s-18s of 34s -> 1697KB |
+| `review-DY-EmQ8h7Xn.mp4` | [Instagram](https://www.instagram.com/reel/DY-EmQ8h7Xn/) | Kaisen don and beef katsu at Kodawari in San Mateo, reviewed by @smackinfood. Instagram collaboration with @kodawarijapanesecuisine. | 2s-17s of 22s -> 2205KB |
+| `review-DWm_J8tjw6T.mp4` | [Instagram](https://www.instagram.com/reel/DWm_J8tjw6T/) | Skewers at Ace King BBQ in Newark, reviewed by @smackinfood. Instagram collaboration with @acekingnewark. | 1s-16s of 18s -> 1850KB |
