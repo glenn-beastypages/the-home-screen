@@ -834,7 +834,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "bayarea.foodie.san",
     "name": "@bayarea.foodie.san",
-    "label": "bayarea.foodie.san"
+    "label": "bayarea.foodie.san",
+    "instagram": "bayarea.foodie.san",
+    "icon": "foodie-bayarea-foodie-san-v152"
   },
   {
     "handle": "truly_athi",
@@ -2238,7 +2240,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "jaytoodamnsicc", "name": "Javier Acevedo", "label": "Javier Acevedo", "instagram": "jaytoodamnsicc", "icon": "foodie-jaytoodamnsicc-v148"},
   {"handle": "jhawkeats", "name": "Jordan", "label": "Jordan", "instagram": "jhawkeats", "icon": "foodie-jhawkeats-v148"},
   {"handle": "journeywith_amy", "name": "@journeywith_amy", "label": "journeywith_amy", "instagram": "journeywith_amy", "icon": "foodie-journeywith-amy-v148"},
-  {"handle": "kam.hayeat", "name": "Kamie | Bay Area Food Bae", "label": "Kamie | Bay Area Food Bae", "instagram": "kam.hayeat", "icon": "foodie-kam-hayeat-v148"},
+  {"handle": "kam.hayeat", "name": "Kamie | Bay Area Food Bae", "label": "Kamie | Bay Area Food Bae", "instagram": "kam.hayeat", "icon": "foodie-kam-hayeat-v152"},
   {"handle": "ladyg.adventures", "name": "The hungry sassy lady😋", "label": "The hungry sassy lady😋", "instagram": "ladyg.adventures", "icon": "foodie-ladyg-adventures-v148"},
   {"handle": "munchingwkat", "name": "kat \"૮₍ •⤙•˶₊˚ෆ", "label": "kat \"૮₍ •⤙•˶₊˚ෆ", "instagram": "munchingwkat", "icon": "foodie-munchingwkat-v148"},
   {"handle": "nomsbykat", "name": "kat | bay area ꣑ৎ", "label": "kat | bay area ꣑ৎ", "instagram": "nomsbykat", "icon": "foodie-nomsbykat-v148"},
@@ -2263,6 +2265,11 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "withcarmina", "name": "Carmina", "label": "With Carmina", "instagram": "withcarmina", "icon": "foodie-withcarmina-v151"},
   {"handle": "bayarea707citytours", "name": "Bay Area 707 City Tours", "label": "Bay Area 707 City Tours", "instagram": "bayarea707citytours", "icon": "foodie-bayarea707citytours-v151", "cuisine": "Bay Area city tours"},
   {"handle": "yay_area_food_reviews", "name": "Yay Area Food Reviews", "label": "Yay Area Food Reviews", "instagram": "yay_area_food_reviews", "icon": "foodie-yay-area-food-reviews-v151"},
+  // Batch 152.
+  {"handle": "trexeatseverything", "name": "TRex Eats Everything", "label": "TRex Eats Everything", "instagram": "trexeatseverything", "icon": "foodie-trexeatseverything-v152"},
+  {"handle": "byjoannelee", "name": "Joanne Lee", "label": "Joanne Lee", "instagram": "byjoannelee", "icon": "foodie-byjoannelee-v152"},
+  {"handle": "lizzys.munchies", "name": "Lizzy’s Munchies", "label": "Lizzy’s Munchies", "instagram": "lizzys.munchies", "icon": "foodie-lizzys-munchies-v152"},
+  {"handle": "ayetealicious", "name": "Anh & Rene", "label": "Ayetealicious", "instagram": "ayetealicious", "icon": "foodie-ayetealicious-v152"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3578,6 +3585,32 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "bayareafoodz", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DRVugO3gc5i/", "credit": "Inside the family-run barbecue kitchen. Filmed by @bayareafoodz. Instagram collaboration with @backyardbbq707.", "clip": true, "featuring": ["backyardbbq707"]},
   {"by": "bayarea707citytours", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DOznVTNkavq/", "credit": "Brisket sandwich and fries at Traballo’s. Filmed by @bayarea707citytours.", "clip": "creator"},
   {"by": "yay_area_food_reviews", "place": "Traballo’s Backyard BBQ", "city": "Benicia", "brand": "b_traballosbackyardbbq", "reel": "https://www.instagram.com/reel/DeI_XNBSj9O/", "credit": "A barbecue plate at Traballo’s in Benicia. Filmed by @yay_area_food_reviews.", "clip": "creator"},
+  // Batch 152.
+  {"by": "charlikestoeat", "place": "Heads & Tails Barbecue", "city": "Berkeley", "brand": "b_headsandtailsbarbecue", "reel": "https://www.instagram.com/reel/DWpmIGVjDUP/", "credit": "A Tex-Mex barbecue tasting in Berkeley. Filmed by @charlikestoeat. Instagram collaboration with @headsandtailsbarbecue.", "clip": true, "featuring": ["headsandtailsbarbecue"]},
+  {"by": "snackateriansf", "place": "Thiên Lý Vietnamese Kitchen", "city": "South San Francisco", "brand": "b_thienlyhouse", "reel": "https://www.instagram.com/reel/Dgs6ihQTnNV/", "credit": "Bún bò Huế and bánh khọt at Thiên Lý. Filmed by @snackateriansf. Instagram collaboration with @thienly.us.", "clip": true, "featuring": ["thienly.us"]},
+  {"by": "trexeatseverything", "place": "Um.Ma", "city": "San Francisco", "brand": "b_ummasf", "reel": "https://www.instagram.com/reel/DgsTG5lT_Qe/", "credit": "Galbi and Korean comfort food at Um.Ma in the Inner Sunset. Filmed by @trexeatseverything. Instagram collaboration with @californiaslatest.", "clip": "creator", "featuring": ["californiaslatest"]},
+  {"by": "trexeatseverything", "place": "Fiery Hot Pot and Grill", "city": "San Francisco", "brand": "b_fieryhotpotandgrill", "reel": "https://www.instagram.com/reel/DgDUoXLTpPC/", "credit": "All-you-can-eat hot pot and Korean barbecue on Irving Street. Filmed by @trexeatseverything. Instagram collaboration with @fiery_sf.", "clip": true, "featuring": ["fiery_sf"]},
+  {"by": "grubwitmike", "place": "Katsu Burger", "city": "Santa Clara", "brand": "b_katsuburgersantaclara", "reel": "https://www.instagram.com/reel/DgtbkkXRskx/", "credit": "A katsu burger tasting in Santa Clara. Filmed by @grubwitmike. Instagram collaboration with @katsuburger.ca.", "clip": true, "featuring": ["katsuburger.ca"]},
+  {"by": "_whatarethechances_", "place": "Insomnibar", "city": "San Jose", "brand": "b_insomnibar", "reel": "https://www.instagram.com/reel/DgrRgzSobVC/", "credit": "Matcha and drinks at Insomnibar in San Jose. Filmed by @_whatarethechances_. Instagram collaboration with @insomnibar.", "clip": "creator", "featuring": ["insomnibar"]},
+  {"by": "love_me_some_mimi", "place": "The Crab Bay", "city": "San Jose", "brand": "b_thecrabbaysanjose", "reel": "https://www.instagram.com/reel/DgqASQ2PNnT/", "credit": "Lobster and a seafood boil at The Crab Bay on South White Road. Filmed by @love_me_some_mimi. Instagram collaboration with @thecrabbaysj, @thebayarea.lifestyle.", "clip": true, "featuring": ["thecrabbaysj", "thebayarea.lifestyle"]},
+  {"by": "eatwithsie", "place": "Bula Pies Fiji", "city": "Vallejo", "brand": "b_bulapies", "reel": "https://www.instagram.com/reel/DglCKffMFqH/", "credit": "A steak and cheese pie from Bula Pies Fiji in Vallejo. Filmed by @eatwithsie. Instagram collaboration with @jackfrooteats.", "clip": true, "featuring": ["jackfrooteats"]},
+  {"by": "chelchomps", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DdzFJliSnbF/", "credit": "Salt breads and cakes from Milldang. Filmed by @chelchomps.", "clip": true},
+  {"by": "bayarea.foodies", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DVSZ-hvkVRq/", "credit": "A salt bread tasting at Milldang. Filmed by @bayarea.foodies.", "clip": "creator"},
+  {"by": "badies.af", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DbyO_UqpwWm/", "credit": "A look inside the bakery and its salt breads. Filmed by @badies.af.", "clip": "creator"},
+  {"by": "bayarea.foodie.san", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DfgCfF0M8AK/", "credit": "Salt bread and cakes in Santa Clara. Filmed by @bayarea.foodie.san.", "clip": true},
+  {"by": "thesnobbiefoodie", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DT1diMhkQMn/", "credit": "Croissants and salt bread at the Milldang counter. Filmed by @thesnobbiefoodie. Instagram collaboration with @food_drinks_travels.", "clip": "creator", "featuring": ["food_drinks_travels"]},
+  {"by": "byjoannelee", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DgF96aISzvt/", "credit": "A visit to Milldang in Santa Clara. Filmed by @byjoannelee.", "clip": "creator"},
+  {"by": "lizzys.munchies", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DUmhlpfgPqs/", "credit": "Trying Milldang’s Korean salt bread. Filmed by @lizzys.munchies. Instagram collaboration with @milldang_official.", "clip": true, "featuring": ["milldang_official"]},
+  {"by": "ayetealicious", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DczgnqJviV2/", "credit": "Salt bread and pastries at Milldang. Filmed by @ayetealicious. Instagram collaboration with @lecubsusa.", "clip": "creator", "featuring": ["lecubsusa"]},
+  {"by": "charweeezy", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DdFvT_ygKVx/", "credit": "Onion cream and other salt breads at Milldang. Filmed by @charweeezy.", "clip": "creator"},
+  {"by": "baeareafo0die", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DbvhEWlR4ki/", "credit": "A look at ribbon croissants and other Milldang pastries. Filmed by @baeareafo0die. Instagram collaboration with @food_drinks_travels. The creator disclosed an invitation.", "clip": "creator", "featuring": ["food_drinks_travels"]},
+  {"by": "kam.hayeat", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DeNn-3mhpi5/", "credit": "Salt bread, a ribbon croissant and mango cake in Santa Clara. Filmed by @kam.hayeat.", "clip": true},
+  {"by": "munchingwkat", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DeknfB5hZ0K/", "credit": "Pastries and salt bread from Milldang. Filmed by @munchingwkat.", "clip": "creator"},
+  {"by": "curated.by.lucy", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DfyNZdOzTrO/", "credit": "Sweet and savory salt bread, croissants and cakes at Milldang. Filmed by @curated.by.lucy. The creator disclosed an invitation.", "clip": "creator"},
+  {"by": "hungryhungryheejin", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DUXEwtTj8BT/", "credit": "Trying Milldang’s salt bread in Santa Clara. Filmed by @hungryhungryheejin.", "clip": "creator"},
+  {"by": "annna_eats", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DbrwsFjtx4T/", "credit": "Pastry and cake cases at Milldang. Filmed by @annna_eats.", "clip": "creator"},
+  {"by": "sfbayfood", "place": "Milldang Bakery & Coffee", "city": "Santa Clara", "brand": "b_milldang", "reel": "https://www.instagram.com/reel/DfSU3PxCqPm/", "credit": "Salt bread and cakes at the bakery counter. Filmed by @sfbayfood.", "clip": "creator"},
+  {"by": "bayarea.foodie.san", "place": "Wooga Korean BBQ", "city": "Cupertino", "brand": "b_woogakoreanbbq", "reel": "https://www.instagram.com/reel/Dglpq-_zyBb/", "credit": "Korean barbecue and noodles at Wooga in Cupertino. Filmed by @bayarea.foodie.san.", "clip": "creator"},
 ]
 
 /*

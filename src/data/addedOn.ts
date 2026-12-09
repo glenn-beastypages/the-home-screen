@@ -1509,4 +1509,12 @@ export const ADDED_ON: Record<string, string> = {
   'b_foodievithsensemarketing': '2026-12-08',
   'b_foodiewithcarmina': '2026-12-08',
   'b_foodieyayareafoodreviews': '2026-12-08',
+  // Batch 152.
+  'b_fieryhotpotandgrill': '2026-12-09',
+  'b_foodieayetealicious': '2026-12-09',
+  'b_foodiebyjoannelee': '2026-12-09',
+  'b_foodielizzysmunchies': '2026-12-09',
+  'b_foodietrexeatseverything': '2026-12-09',
+  'b_milldang': '2026-12-09',
+  'b_southernsmokehousebbq': '2026-12-09',
 }

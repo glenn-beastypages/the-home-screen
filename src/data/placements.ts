@@ -3156,4 +3156,16 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-466': 'b_foodiewithcarmina',
   'beasty-foodies2-467': 'b_foodiebayarea707citytours',
   'beasty-foodies2-468': 'b_foodieyayareafoodreviews',
+
+  // Batch 152.
+  'fairfield-goods2-0': 'b_southernsmokehousebbq',
+  'beasty-bbq2-2': 'b_southernsmokehousebbq',
+  'san-francisco-goods2-111': 'b_fieryhotpotandgrill',
+  'beasty-koreanbbq-10': 'b_fieryhotpotandgrill',
+  'santa-clara-sweets-7': 'b_milldang',
+  'beasty-bakery2-2': 'b_milldang',
+  'beasty-foodies2-469': 'b_foodietrexeatseverything',
+  'beasty-foodies2-470': 'b_foodiebyjoannelee',
+  'beasty-foodies2-471': 'b_foodielizzysmunchies',
+  'beasty-foodies2-472': 'b_foodieayetealicious',
 }

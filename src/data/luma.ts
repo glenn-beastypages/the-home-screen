@@ -1649,4 +1649,14 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'foodie-withcarmina-v151': 0.1955,
   'foodie-yay-area-food-reviews-v151': 0.2149,
   'traballos-backyard-bbq-v151': 0.1257,
+  // Batch 152.
+  'fiery-hot-pot-and-grill-v152': 0.0235,
+  'foodie-ayetealicious-v152': 0.2259,
+  'foodie-bayarea-foodie-san-v152': 0.2257,
+  'foodie-byjoannelee-v152': 0.6191,
+  'foodie-kam-hayeat-v152': 0.1807,
+  'foodie-lizzys-munchies-v152': 0.2608,
+  'foodie-trexeatseverything-v152': 0.2288,
+  'milldang-v152': 0.779,
+  'southern-smokehouse-bbq-v152': 0.1002,
 }

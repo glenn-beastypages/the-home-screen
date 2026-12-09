@@ -101098,5 +101098,78 @@ export const LOCAL_SEED: LocalSeed[] = [
     ],
     "contactOnly": "Chowrasta describes its food as Zabiha halal. See the restaurant’s menu for current prices.",
     "items": []
-  }
+  },
+  {
+    "slug": "southern-smokehouse-bbq",
+    "name": "Southern Smokehouse BBQ",
+    "label": "Southern Smokehouse",
+    "cuisine": "Southern pit barbecue",
+    "tagline": "Pit barbecue, chicken and fish from a Fairfield food truck.",
+    "color": "#070707",
+    "prep": 0,
+    "category": "BBQ",
+    "icon": "southern-smokehouse-bbq-v152",
+    "address": "3400 N Texas St, Fairfield, CA 94533",
+    "phone": "(707) 244-1177",
+    "instagram": "southernsmoke.housebbq",
+    "site": "https://southern-smokehouse-bbq.square.site/",
+    "siteCta": "See the current menu",
+    "contactOnly": "Find the truck in the Lowe’s parking lot. Check its Instagram for this week’s hours.",
+    "clip": {
+      "src": "/clips/review-DU8j9JnCSDo.mp4",
+      "poster": "/clips/review-DU8j9JnCSDo-poster.webp",
+      "href": "https://www.instagram.com/reel/DU8j9JnCSDo/",
+      "credit": "A look at the Fairfield food truck’s pit barbecue. Posted by @southernsmoke.housebbq, who credits Jessie for the review.",
+      "platform": "Instagram"
+    },
+    "clips": [
+      {
+        "src": "/clips/review-DUYhtrViRw1.mp4",
+        "poster": "/clips/review-DUYhtrViRw1-poster.webp",
+        "href": "https://www.instagram.com/reel/DUYhtrViRw1/",
+        "credit": "Fried wings and fish from Southern Smokehouse BBQ. Posted by @southernsmoke.housebbq. Promotions in the original post were time-limited.",
+        "platform": "Instagram"
+      }
+    ],
+    "items": []
+  },
+  {
+    "slug": "fiery-hot-pot-and-grill",
+    "name": "Fiery Hot Pot and Grill",
+    "label": "Fiery",
+    "cuisine": "Korean BBQ and hot pot",
+    "tagline": "Smokeless tabletop grilling and hot pot on Irving Street.",
+    "color": "#070707",
+    "prep": 0,
+    "category": "Korean BBQ",
+    "icon": "fiery-hot-pot-and-grill-v152",
+    "address": "2333 Irving St, San Francisco, CA 94122",
+    "phone": "(628) 280-1776",
+    "email": "Fiery.SF@gmail.com",
+    "instagram": "fiery_sf",
+    "site": "https://www.fierysf.com/menu-fiery-hot-pot-and-grill-irving-st",
+    "siteCta": "See the Irving Street menu",
+    "contactOnly": "See the restaurant’s menu for current hot pot and barbecue options.",
+    "items": []
+  },
+  {
+    "slug": "milldang",
+    "name": "Milldang Bakery & Coffee",
+    "label": "Milldang",
+    "cuisine": "Korean bakery and coffee",
+    "tagline": "Salt bread, croissants and cakes baked in Santa Clara.",
+    "color": "#f5f2ec",
+    "prep": 0,
+    "category": "Bakery",
+    "icon": "milldang-v152",
+    "address": "1488 Halford Ave, Santa Clara, CA 95051",
+    "phone": "(408) 246-2434",
+    "hours": "Daily 8:30am–8:30pm",
+    "instagram": "milldang_official",
+    "needsSite": true,
+    "site": "https://www.instagram.com/milldang_official/",
+    "siteCta": "See Milldang on Instagram",
+    "contactOnly": "Check Milldang’s Instagram for bakery updates.",
+    "items": []
+  },
 ]
