@@ -450,6 +450,9 @@ export const CATEGORY_OVERFLOW: SlotPage[] = [{
   kind: 'diner2', parent: 'diner', heading: 'More breakfast/diner', about: 'More breakfast and brunch restaurants', yellow: true,
   categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Breakfast/Diner', label: 'Available' })),
 }, {
+  kind: 'chinese2', parent: 'chinese', heading: 'More Chinese', about: 'More Chinese restaurants', yellow: true,
+  categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Chinese', label: 'Available' })),
+}, {
   kind: 'korean2', parent: 'korean', heading: 'More Korean', about: 'More Korean restaurants', yellow: true,
   categories: Array.from({ length: 24 }, (_, i) => ({ n: i + 1, name: 'Korean', label: 'Available' })),
 }, {

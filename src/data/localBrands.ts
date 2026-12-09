@@ -101172,4 +101172,55 @@ export const LOCAL_SEED: LocalSeed[] = [
     "contactOnly": "Check Milldang’s Instagram for bakery updates.",
     "items": []
   },
+  {
+    "slug": "noodle-dynasty",
+    "name": "Noodle Dynasty",
+    "label": "Noodle Dynasty",
+    "cuisine": "Chinese hand-pulled noodles",
+    "tagline": "Hand-pulled noodles and slow-cooked broths on Telegraph Avenue.",
+    "color": "#f8f7f3",
+    "prep": 0,
+    "category": "Chinese",
+    "icon": "noodle-dynasty-v153",
+    "address": "2426 Telegraph Ave, Berkeley, CA 94704",
+    "phone": "(510) 644-9292",
+    "email": "noodledynasty@gmail.com",
+    "instagram": "noodle.dynasty",
+    "hours": "Tue–Sun noon–4pm and 5–8pm",
+    "site": "https://noodledynasty.club/menu",
+    "siteCta": "See the current menu",
+    "contactOnly": "See Noodle Dynasty’s menu for current options and prices.",
+    "items": []
+  },
+  {
+    "slug": "mitk-taiwanese-kitchen",
+    "name": "MITK Taiwanese Kitchen",
+    "label": "MITK Kitchen",
+    "cuisine": "Taiwanese fan tuan and bentos",
+    "tagline": "Taiwanese rice rolls and bento boxes from a family-run takeout kitchen.",
+    "color": "#d5eec7",
+    "prep": 0,
+    "category": "Taiwanese Cuisine",
+    "icon": "mitk-taiwanese-kitchen-v153",
+    "address": "23595 Cabot Blvd Ste 101, Hayward, CA 94545",
+    "phone": "(415) 335-8380",
+    "email": "mitk23595@gmail.com",
+    "instagram": "mitkfantuan",
+    "site": "https://www.mitktaiwanesekitchen.com/",
+    "orderUrl": "https://toast.app/r/mitk-kitchen-23595-cabot-blvd",
+    "siteCta": "Order from Cabot Boulevard",
+    "contactOnly": "The Hayward storefront is on Cabot Boulevard. Check pickup details before placing an order.",
+    "panels": [
+      {
+        "head": "Pickup dates and locations",
+        "links": [
+          {
+            "label": "See the latest pickup schedule",
+            "href": "https://www.mitktaiwanesekitchen.com/"
+          }
+        ]
+      }
+    ],
+    "items": []
+  },
 ]
