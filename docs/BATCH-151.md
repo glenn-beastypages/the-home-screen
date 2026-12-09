@@ -7,3 +7,9 @@
 - Eight creators have new listings under More influencers. Stephanie’s existing listing has her verified portrait. The first Influencers page keeps its existing seats.
 
 [Source and artwork ledger](../research/roster/batch151.json) · [Clip credits](../public/clips/CREDITS.md)
+
+## Release verification
+
+Batch 151 went live with Batch 152 on December 9. Chrome and iPhone WebKit each played all 21 clips and verified both listings and their directory placement.
+
+[Live verification record](../research/roster/b152-live-verification.json)
