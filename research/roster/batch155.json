@@ -1,0 +1,107 @@
+{
+  "batch": 155,
+  "sinceRow": 256611,
+  "cutoffRow": 256633,
+  "posts": [
+    {
+      "by": "yummylouey",
+      "place": "Little Sheep",
+      "city": "Newark",
+      "brand": "b_littlesheepnewark",
+      "reel": "https://www.instagram.com/reel/Dgydd47hz4z/",
+      "clip": "creator",
+      "credit": "Review by @yummylouey at Little Sheep, Newark.",
+      "code": "Dgydd47hz4z",
+      "featuring": [],
+      "asset": "/clips/review-Dgydd47hz4z.mp4",
+      "poster": "/clips/review-Dgydd47hz4z-poster.webp",
+      "row": 256614,
+      "excerpt": "2s–17s"
+    },
+    {
+      "by": "yummylouey",
+      "place": "Wagyu Factory — Oakland",
+      "city": "Oakland",
+      "brand": "b_wagyufactoryoakland",
+      "reel": "https://www.instagram.com/reel/DghGOPyhoQ9/",
+      "clip": "creator",
+      "credit": "Review by @yummylouey at Wagyu Factory — Oakland, Oakland. Instagram collaboration with @wagyu.factory.",
+      "featuring": [
+        "wagyu.factory"
+      ],
+      "code": "DghGOPyhoQ9",
+      "asset": "/clips/review-DghGOPyhoQ9.mp4",
+      "poster": "/clips/review-DghGOPyhoQ9-poster.webp",
+      "row": 256616,
+      "excerpt": "2s–17s"
+    },
+    {
+      "by": "connieeatscali",
+      "place": "Mumu Hot Pot — Pleasanton",
+      "city": "Pleasanton",
+      "brand": "b_mumuhotpotpleasanton",
+      "reel": "https://www.instagram.com/reel/DggoF3YuRS7/",
+      "clip": true,
+      "credit": "Review by @connieeatscali at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa.",
+      "featuring": [
+        "mumuhotpot.usa"
+      ],
+      "code": "DggoF3YuRS7",
+      "asset": "/clips/review-DggoF3YuRS7.mp4",
+      "poster": "/clips/review-DggoF3YuRS7-poster.webp",
+      "row": 256618,
+      "excerpt": "2s–17s"
+    },
+    {
+      "by": "thismajourney",
+      "place": "Mumu Hot Pot — Pleasanton",
+      "city": "Pleasanton",
+      "brand": "b_mumuhotpotpleasanton",
+      "reel": "https://www.instagram.com/reel/Dgf8kelhhQm/",
+      "clip": true,
+      "credit": "Review by @thismajourney at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa.",
+      "featuring": [
+        "mumuhotpot.usa"
+      ],
+      "code": "Dgf8kelhhQm",
+      "asset": "/clips/review-Dgf8kelhhQm.mp4",
+      "poster": "/clips/review-Dgf8kelhhQm-poster.webp",
+      "row": 256624,
+      "excerpt": "2s–17s"
+    }
+  ],
+  "existing": [],
+  "placements": {},
+  "listings": {},
+  "artworkDispositions": [
+    {
+      "profilePage": "b_mumuhotpotsunnyvale",
+      "asset": "/icons/mumu-hot-pot-v155.webp",
+      "icon": "mumu-hot-pot-v155",
+      "source": "https://mumuhotpot.com/wp-content/uploads/2026/03/Logo.png",
+      "attachment": "IMG_2600.PNG",
+      "disposition": "Supplied standalone mark matches the official lettering; retained all artwork with lossless format conversion."
+    },
+    {
+      "profilePage": "b_mumuhotpotpleasanton",
+      "asset": "/icons/mumu-hot-pot-v155.webp",
+      "icon": "mumu-hot-pot-v155",
+      "source": "https://mumuhotpot.com/wp-content/uploads/2026/03/Logo.png",
+      "attachment": "IMG_2600.PNG",
+      "disposition": "Supplied standalone mark matches the official lettering; retained all artwork with lossless format conversion."
+    }
+  ],
+  "attachments": [
+    {
+      "name": "IMG_2600.PNG",
+      "row": 256620,
+      "available": true
+    }
+  ],
+  "sourceDecisions": [
+    "Captions identify Little Sheep Newark, Wagyu Factory Oakland, and Mumu Pleasanton. Original reviewer and posting-account credits retained.",
+    "Little Sheep and Wagyu Factory have full film lists; new clips play on the original creator page and Watch, with links from the business.",
+    "Both existing Mumu branches use the supplied green mark. No directory seats changed.",
+    "Later messages ask about future storage and maintenance coverage; no further catalog additions or edits. No paid service changes or replies were made."
+  ]
+}

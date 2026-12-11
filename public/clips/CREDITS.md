@@ -1903,3 +1903,12 @@ Bibim original links DfGZWFXpfX8, DfDFR78P2Hi, DfCmQ2EpPsr and DfALmKdtaig remai
 | `review-DbwOcluy_dO.mp4` and `review-DbwOcluy_dO-poster.webp` | [@thekhaysie](https://www.instagram.com/reel/DbwOcluy_dO/) | A visit to Pakaoma in El Cerrito. Review by @thekhaysie. Instagram collaboration with @pakaoma.thai.lao. 2s–17.0s |
 | `review-DbggLz9BUxE.mp4` and `review-DbggLz9BUxE-poster.webp` | [@yummylouey](https://www.instagram.com/reel/DbggLz9BUxE/) | A visit to Pakaoma in El Cerrito. Review by @yummylouey. Instagram collaboration with @pakaoma.thai.lao. 0s–15.0s |
 | `review-DgypksIB6hO.mp4` and `review-DgypksIB6hO-poster.webp` | [@wthellydanyelly](https://www.instagram.com/reel/DgypksIB6hO/) | A visit to Gusto Mio Focacceria in Walnut Creek. Review by @wthellydanyelly. 2s–17.0s |
+
+## Batch 155 · December 10, 2026
+
+| Local asset | Original Instagram post | Credit and excerpt |
+| --- | --- | --- |
+| `review-Dgydd47hz4z.mp4` and `review-Dgydd47hz4z-poster.webp` | [@yummylouey](https://www.instagram.com/reel/Dgydd47hz4z/) | Review by @yummylouey at Little Sheep, Newark. 2s–17s |
+| `review-DghGOPyhoQ9.mp4` and `review-DghGOPyhoQ9-poster.webp` | [@yummylouey](https://www.instagram.com/reel/DghGOPyhoQ9/) | Review by @yummylouey at Wagyu Factory — Oakland, Oakland. Instagram collaboration with @wagyu.factory. 2s–17s |
+| `review-DggoF3YuRS7.mp4` and `review-DggoF3YuRS7-poster.webp` | [@connieeatscali](https://www.instagram.com/reel/DggoF3YuRS7/) | Review by @connieeatscali at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa. 2s–17s |
+| `review-Dgf8kelhhQm.mp4` and `review-Dgf8kelhhQm-poster.webp` | [@thismajourney](https://www.instagram.com/reel/Dgf8kelhhQm/) | Review by @thismajourney at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa. 2s–17s |

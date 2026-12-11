@@ -3702,6 +3702,12 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "thekhaysie", "place": "Pakaoma", "reel": "https://www.instagram.com/reel/DbwOcluy_dO/", "clip": "creator", "credit": "A visit to Pakaoma in El Cerrito. Review by @thekhaysie. Instagram collaboration with @pakaoma.thai.lao.", "city": "El Cerrito", "brand": "b_pakaoma", "featuring": ["pakaoma.thai.lao"]},
   {"by": "yummylouey", "place": "Pakaoma", "reel": "https://www.instagram.com/reel/DbggLz9BUxE/", "clip": "creator", "credit": "A visit to Pakaoma in El Cerrito. Review by @yummylouey. Instagram collaboration with @pakaoma.thai.lao.", "city": "El Cerrito", "brand": "b_pakaoma", "featuring": ["pakaoma.thai.lao"]},
   {"by": "wthellydanyelly", "place": "Gusto Mio Focacceria", "reel": "https://www.instagram.com/reel/DgypksIB6hO/", "clip": "creator", "credit": "A visit to Gusto Mio Focacceria in Walnut Creek. Review by @wthellydanyelly.", "city": "Walnut Creek", "brand": "b_gustomiofocacceria"},
+  // Batch 155.
+  {"by": "yummylouey", "place": "Little Sheep", "city": "Newark", "brand": "b_littlesheepnewark", "reel": "https://www.instagram.com/reel/Dgydd47hz4z/", "clip": "creator", "credit": "Review by @yummylouey at Little Sheep, Newark."},
+  {"by": "yummylouey", "place": "Wagyu Factory — Oakland", "city": "Oakland", "brand": "b_wagyufactoryoakland", "reel": "https://www.instagram.com/reel/DghGOPyhoQ9/", "clip": "creator", "credit": "Review by @yummylouey at Wagyu Factory — Oakland, Oakland. Instagram collaboration with @wagyu.factory.", "featuring": ["wagyu.factory"]},
+  {"by": "connieeatscali", "place": "Mumu Hot Pot — Pleasanton", "city": "Pleasanton", "brand": "b_mumuhotpotpleasanton", "reel": "https://www.instagram.com/reel/DggoF3YuRS7/", "clip": true, "credit": "Review by @connieeatscali at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa.", "featuring": ["mumuhotpot.usa"]},
+  {"by": "thismajourney", "place": "Mumu Hot Pot — Pleasanton", "city": "Pleasanton", "brand": "b_mumuhotpotpleasanton", "reel": "https://www.instagram.com/reel/Dgf8kelhhQm/", "clip": true, "credit": "Review by @thismajourney at Mumu Hot Pot — Pleasanton, Pleasanton. Instagram collaboration with @mumuhotpot.usa.", "featuring": ["mumuhotpot.usa"]},
+
 ]
 
 /*

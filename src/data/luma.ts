@@ -1687,4 +1687,5 @@ export const WALLPAPER_TILT: Record<string, number> = {
   'foodie-soyagustintorres-v154': 0.3539,
   'whisper-fusion-v154': 0.99,
   'el-rincon-de-rita-v154': 0.9192,
+  'mumu-hot-pot-v155': 0.5367,
 }
