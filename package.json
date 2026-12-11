@@ -7,7 +7,7 @@
     "dev": "concurrently -n api,web -c magenta,cyan \"npm:dev:api\" \"npm:dev:web\"",
     "dev:web": "vite",
     "dev:api": "tsx watch server/index.ts",
-    "build": "node tools/build-goods.mjs && tsc -b && vite build",
+    "build": "node tools/restore-media.mjs && node tools/build-goods.mjs && tsc -b && vite build",
     "typecheck": "tsc -b",
     "preview": "vite preview",
     "start": "tsx server/index.ts",
