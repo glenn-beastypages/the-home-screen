@@ -1,0 +1,4 @@
+# Encoded video does not benefit from expensive cross-file delta searches.
+# Keep source downloads responsive as the clip library grows.
+*.mp4 -delta
+*.mov -delta
