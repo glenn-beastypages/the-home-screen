@@ -13823,7 +13823,11 @@ span.top3-add {
 .foodie-review-video {
   display: block;
   width: 100%;
+  /* Reserve the reel's space before its poster or metadata arrives. Otherwise
+     loading it moves the play control and the following review under a tap. */
+  aspect-ratio: 9 / 16;
   max-height: 70vh;
+  object-fit: contain;
   border-radius: 12px;
   background: #000;
 }

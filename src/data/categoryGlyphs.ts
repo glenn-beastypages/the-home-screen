@@ -17,6 +17,8 @@ const ring = (cx: number, cy: number, r: number) => `M${cx - r} ${cy}a${r} ${r} 
 
 const chinese: CategoryGlyph = { paths: ['M5 10h14l-2 11H7Z', 'M5 10l2-4h10l2 4', 'M12 6v4', 'M9 6c0-4 6-4 6 0', 'M15 8l5-7', 'M17 9l4-6'] }
 
+const sushi: CategoryGlyph = { paths: ['M3 12c0-3 4-5 9-5s9 2 9 5v5H3Z', 'M8 8v9', 'M16 8v9', 'M3 12h18', 'M5 3l13 2', 'M5 5l13 2'] }
+
 export const CATEGORY_GLYPHS: Record<string, CategoryGlyph> = {
   music: { paths: ["M9 17V5l11-2v13", "M9 17a3 3 0 1 1-3-3h3", "M20 16a3 3 0 1 1-3-3h3"] },
   streetwear: { paths: ["M8 4 3 8l2 5 3-1v8h8v-8l3 1 2-5-5-4", "M8 4a4 4 0 0 0 8 0"] },
@@ -93,7 +95,8 @@ export const CATEGORY_GLYPHS: Record<string, CategoryGlyph> = {
   events: { paths: ['M4 6h16v15H4Z', 'M4 10.5h16', 'M8 3v5', 'M16 3v5', 'M12 13l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4Z'] },
   parks: { paths: ['M3 21V4h14v17', 'M3 5h14', 'M8 5v8', 'M6 14h4', 'M17 11l4 10', 'M15 21h8'] },
   travel: { paths: ['M3 4l6 2 6-2 6 2v14l-6-2-6 2-6-2Z', 'M9 6v14', 'M15 4v14'] },
-  sushi: { paths: ['M3 12c0-3 4-5 9-5s9 2 9 5v5H3Z', 'M8 8v9', 'M16 8v9', 'M3 12h18', 'M5 3l13 2', 'M5 5l13 2'] },
+  sushi,
+  omakase: sushi,
   cakes: { paths: ['M3 11h18v10H3Z', 'M3 15c2 3 4-3 6 0s4-3 6 0 4-3 6 0', 'M8 11V7', 'M16 11V7', 'M8 4v1', 'M16 4v1'] },
   kennels: { paths: ['M2 11 12 3l10 8', 'M5 9v12h14V9', 'M9 21v-6a3 3 0 0 1 6 0v6'] },
   korean: { paths: ['M3 12h18c0 5-4 9-9 9s-9-4-9-9Z', 'M8 7c-2-2 2-3 0-5', 'M15 7c-2-2 2-3 0-5', 'M14 10l7-7', 'M17 10l6-6'] },
