@@ -17,10 +17,20 @@ The full host and BSTY Goods production build passes. Batch checks cover 63 clip
 
 The complete native-control Chrome audit passes with macOS sleep prevented: all 63 clips, 21 artwork assets, 15 listings, seven directory paths and Goods layout checks, followed by 147 media hash comparisons. Interrupted earlier runs coincided with macOS idle-sleep records. The complete uninterrupted iPhone WebKit run also passes all 63 clips, 21 artwork assets, 15 listings, seven directory paths, Goods checks and 147 media hashes.
 
-Render twice failed before the application build while cloning the repository (`curl 28`, less than 100000 bytes/sec for 180 seconds, early EOF). The source pack is 3.76 GiB. `.gitattributes` disables cross-file delta searches for encoded MP4/MOV files, as supported by [Git's packing attributes](https://git-scm.com/docs/gitattributes#_packing_objects). Source and media bytes remain unchanged. The following deployment will establish whether this helps the provider download.
+Render repeatedly failed before the application build while cloning the repository (`curl 28`, less than 100000 bytes/sec for 180 seconds, early EOF). The old source pack was 3.76 GiB. Disabling cross-file delta searches for encoded MP4/MOV files in `.gitattributes` was insufficient on its own; the verified build-time restoration below resolved the deployment blocker.
 
 The provider applies its clone timeout before service environment settings, so the two Git timeout variables did not change the failure. Historical clips are now restored during the build from their existing immutable Git commit via `tools/media-archive.json`, with per-file SHA-256 and length verification, bounded retries, and atomic writes. This removes 3.35 GiB from a fresh source checkout without deleting the originals from local disks or Git history, changing public URLs, or moving playback to an external host. New clips continue to be tracked normally.
 
 To replace an archived clip, remove its entry from `tools/media-archive.json` and its exact ignore line in `public/clips/.gitignore`, then commit the replacement as a normal media file. Never change a checksum to suppress a failed download.
 
 Packaging checks: the host and Goods build passes; all 1,520 retained media files match the pinned manifest; clean-folder downloads match the original bytes; a deliberately corrupted clip is repaired and a subsequent run reuses the verified file. The fixed client stylesheet remains `index-sOBs84F7.css`. Production builds refuse to proceed unless every archived clip passes its checksum.
+
+Release packaging evidence: the reduced checkout succeeded under the original strict Git timeout locally. Render checked out `11b500c1363d5b88ff326881689d32f46d3370ae` about 11 seconds after cloning started, restored and verified all 1,520 archived clips, and passed both application builds on December 11 at 06:14 UTC. The archived clips remain served by BEASTY at their existing URLs. `npm run dev:web` also restores them before starting Vite.
+
+The experimental Git timeout overrides were reset to the provider’s original 100000 bytes/sec and 180 seconds without triggering another deployment. The smaller checkout is verified with those limits.
+
+## Verified live release
+
+Render deployment `dep-dcdp0m5ecbis73a7plu0` became live on December 11, 2026 at 06:21:12 UTC with source commit `11b500c1363d5b88ff326881689d32f46d3370ae`. Both the host and Goods health endpoints pass.
+
+Against `https://beastypages.com`, the delayed-poster/native-Play regression passes in installed Chrome and emulated iPhone WebKit on all three multi-review pages. The complete catalog audit also passes in both browsers: all 63 clips play, 21 artwork assets and 15 listings are present, seven directory paths and the Goods layout work, and all 147 media hashes match. Live screenshots were inspected for desktop Cali Alley and phone Noodle Dynasty. These are desktop Chrome and WebKit device-emulation checks, not physical-iPhone verification. No new data-audit errors were introduced; the 18 existing film-count errors remain outside this release.
