@@ -3238,4 +3238,7 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-487': 'b_foodiedjshellheart',
   'beasty-foodies2-488': 'b_foodieyuleydasantoss',
   'beasty-foodies2-489': 'b_foodiekarensitarica',
+  'bay-area-services-23': 'b_heartyourhome',
+  'beasty-services2-35': 'b_heartyourhome',
+
 }

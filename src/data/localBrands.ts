@@ -101310,5 +101310,37 @@ export const LOCAL_SEED: LocalSeed[] = [
   {"slug": "dream-bowlz-benicia", "name": "Dream Bowlz — Benicia", "label": "Dream Bowlz", "cuisine": "Açaí bowls, fruit smoothies and fresh juices", "category": "Fruits", "tagline": "Açaí bowls and the Nook of Dreamz artisan shop on First Street.", "icon": "dream-bowlz-v156", "color": "#171717", "address": "560 1st St, Ste A105, Benicia, CA 94510", "site": "https://dreambowlz.com/menu", "siteCta": "See the menu", "instagram": "dreambowlz", "prep": 0, "items": [], "email": "dreambowlz@gmail.com", "panels": [{"head": "Other location", "links": [{"label": "Order from Hercules", "href": "https://dreambowlzhercules.cloveronline.com/menu/all"}]}], "siteNote": "See the menu"},
   {"slug": "cosecha-concord", "name": "Cosecha", "label": "Cosecha", "cuisine": "Brunch, bar and grill", "category": "Breakfast/Diner", "tagline": "Brunch on Galindo Street in downtown Concord.", "icon": "cosecha-v156", "color": "#171717", "address": "1935 Galindo St, Concord, CA 94520", "site": "https://www.instagram.com/cosechaconcord/", "siteCta": "See restaurant updates", "instagram": "cosechaconcord", "prep": 0, "items": [], "needsSite": true, "hours": "9am–3pm"},
   {"slug": "pizzalina-walnut-creek", "name": "Pizzalina — Walnut Creek", "label": "Pizzalina", "cuisine": "Artisan pizza and Italian taproom", "category": "Pizza", "tagline": "Hand-stretched pizza at the Treat Boulevard pizzeria and taproom.", "icon": "pizzalina-v156", "color": "#171717", "address": "2064 Treat Blvd, Suite B, Walnut Creek, CA 94598", "site": "https://www.pizzalina.com/walnut-creek-menu", "siteCta": "See the Walnut Creek menu", "instagram": "eatpizzalina", "prep": 0, "items": [], "phone": "(925) 546-1064", "email": "info@pizzalina.com", "hours": "Sun–Thu 11:30am–8:30pm, Fri–Sat 11:30am–9pm", "orderUrl": "https://www.pizzalina.com/walnut-creek-online-ordering", "siteNote": "See the Walnut Creek menu", "clip": {"src": "/clips/review-Dgx6YM-BLxu.mp4", "hasAudio": false, "poster": "/clips/review-Dgx6YM-BLxu-poster.webp", "href": "https://www.instagram.com/reel/Dgx6YM-BLxu/", "credit": "Pizzalina’s own film, posted by @eatpizzalina. Original soundtrack on Instagram.", "platform": "Instagram"}, "panels": [{"head": "Pickup orders", "links": [{"label": "Order from the Walnut Creek kitchen", "href": "https://www.pizzalina.com/walnut-creek-online-ordering"}]}]},
+  {
+    "slug": "heart-your-home",
+    "name": "Heart Your Home",
+    "label": "Heart Your Home",
+    "cuisine": "Custom media walls",
+    "category": "Home improvement",
+    "tagline": "Built-in TV walls with shelving, lighting and electric fireplaces.",
+    "color": "#090909",
+    "icon": "heart-your-home-v157",
+    "prep": 0,
+    "items": [],
+    "phone": "(916) 644-6707",
+    "instagram": "heart_your_home",
+    "site": "https://heartyourhome.org/mediawalls/",
+    "siteCta": "Explore media walls",
+    "contactOnly": "For a quote, send a photo of your wall and your city.",
+    "panels": [
+      {
+        "head": "Quotes and service area",
+        "links": [
+          {
+            "label": "Text for a quote",
+            "href": "sms:+19166446707"
+          },
+          {
+            "label": "Check your service area",
+            "href": "https://heartyourhome.org/mediawalls/service-area/"
+          }
+        ]
+      }
+    ]
+  },
 
 ]

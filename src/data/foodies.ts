@@ -3771,6 +3771,7 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "thesnobbiefoodie", "place": "Pizzalina", "brand": "b_pizzalinawalnutcreek", "reel": "https://www.instagram.com/reel/Dg3JBxTz-A2/", "credit": "Review by @thesnobbiefoodie at Pizzalina, Walnut Creek. With @eatwalnutcreek.", "city": "Walnut Creek", "featuring": ["eatwalnutcreek"], "clip": true},
   {"by": "whatsgooddough", "place": "Pizzalina", "brand": "b_pizzalinawalnutcreek", "reel": "https://www.instagram.com/reel/DgsnE3lunzu/", "credit": "Pizza styles at Pizzalina, posted by @whatsgooddough with @eatpizzalina.", "featuring": ["eatpizzalina"], "clip": true},
   {"by": "eatwithtanika", "place": "Slice of Homage Pizza", "brand": "b_sohpizza", "reel": "https://www.instagram.com/reel/De14N2ZJL2J/", "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.", "featuring": ["sliceofhomage"], "clip": true},
+  {"by": "k.traaaaan", "place": "Lovely's Burgers", "city": "Oakland", "brand": "b_lovelysburgersoakland", "reel": "https://www.instagram.com/reel/Dgihk_pvIpX/", "clip": true, "credit": "Smash burger review by @k.traaaaan at Lovely’s in Oakland."},
 
 ]
 

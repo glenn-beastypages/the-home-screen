@@ -1,0 +1,56 @@
+{
+  "batch": 157,
+  "incomingRows": [
+    256831,
+    256832,
+    256833,
+    256834,
+    256835
+  ],
+  "cutoffRow": 256835,
+  "posts": [
+    {
+      "by": "k.traaaaan",
+      "place": "Lovely's Burgers",
+      "city": "Oakland",
+      "brand": "b_lovelysburgersoakland",
+      "reel": "https://www.instagram.com/reel/Dgihk_pvIpX/",
+      "clip": "review",
+      "credit": "Smash burger review by @k.traaaaan at Lovely’s in Oakland.",
+      "code": "Dgihk_pvIpX",
+      "asset": "/clips/review-Dgihk_pvIpX.mp4",
+      "poster": "/clips/review-Dgihk_pvIpX-poster.webp",
+      "featuring": [],
+      "rangeSeconds": [
+        57,
+        72
+      ]
+    }
+  ],
+  "listings": {
+    "b_heartyourhome": {
+      "name": "Heart Your Home",
+      "site": "https://heartyourhome.org/mediawalls/",
+      "phone": "(916) 644-6707",
+      "serviceArea": "https://heartyourhome.org/mediawalls/service-area/",
+      "instagram": "heart_your_home"
+    }
+  },
+  "placements": {
+    "bay-area-services-23": "b_heartyourhome",
+    "beasty-services2-35": "b_heartyourhome"
+  },
+  "artworkDispositions": [
+    {
+      "brand": "b_heartyourhome",
+      "asset": "/icons/heart-your-home-v157.webp",
+      "source": "IMG_2733.PNG",
+      "reference": "IMG_2731.PNG",
+      "officialMark": "https://heartyourhome.org/wp-content/uploads/2026/11/cropped-WEB_logo_black_tr-192x192.png",
+      "disposition": "Retained the submitted white roof, red heart and full lettering. Removed screen margins and phone controls. Checked against the business profile and official site mark at full and tile size."
+    }
+  ],
+  "notes": [
+    "The Oakland burger review preceded a separate home installation submission. The official page names Antioch among covered cities and invites people to confirm their location. The Bay Area contractor seat is available. The BEASTY contractor seat is occupied, so the business joins More services."
+  ]
+}
