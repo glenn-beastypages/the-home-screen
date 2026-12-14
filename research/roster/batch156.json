@@ -1,0 +1,1483 @@
+{
+  "batch": 156,
+  "sinceRow": 256633,
+  "cutoffRow": 256801,
+  "posts": [
+    {
+      "by": "circlespoon",
+      "place": "Wagyu Master",
+      "city": "San Jose",
+      "brand": "b_wagyumastersanjose",
+      "reel": "https://www.instagram.com/reel/DgywhUPh8Rq/",
+      "clip": true,
+      "credit": "Review by @circlespoon at Wagyu Master, San Jose.",
+      "code": "DgywhUPh8Rq",
+      "featuring": [],
+      "asset": "/clips/review-DgywhUPh8Rq.mp4",
+      "poster": "/clips/review-DgywhUPh8Rq-poster.webp",
+      "row": 256651,
+      "excerpt": "30s–45s of 80s"
+    },
+    {
+      "by": "circlespoon",
+      "place": "Twinflame",
+      "city": "Oakland",
+      "reel": "https://www.instagram.com/reel/Dcur9wgPiO_/",
+      "credit": "Review by @circlespoon at Twinflame, Oakland. Closing excerpt. Open the original for the complete review.",
+      "clip": true,
+      "brand": "b_twinflameoakland",
+      "code": "Dcur9wgPiO_",
+      "featuring": [],
+      "row": 256657,
+      "asset": "/clips/review-Dcur9wgPiO_.mp4",
+      "poster": "/clips/review-Dcur9wgPiO_-poster.webp",
+      "excerpt": "69.4s–84.4s of 84.546s"
+    },
+    {
+      "by": "circlespoon",
+      "place": "Master Oh",
+      "city": "Santa Clara",
+      "reel": "https://www.instagram.com/reel/Dbt7aPMvqWW/",
+      "credit": "Review by @circlespoon at Master Oh, Santa Clara. Instagram collaboration with @masteroh_santaclara.",
+      "clip": true,
+      "brand": "b_masteroh",
+      "featuring": [
+        "masteroh_santaclara"
+      ],
+      "code": "Dbt7aPMvqWW",
+      "row": 256659,
+      "asset": "/clips/review-Dbt7aPMvqWW.mp4",
+      "poster": "/clips/review-Dbt7aPMvqWW-poster.webp",
+      "excerpt": "18s–33s of 107.738s"
+    },
+    {
+      "by": "circlespoon",
+      "place": "Binge Coffee House — San Francisco",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/Dao1fy_p_t2/",
+      "credit": "Review by @circlespoon at Binge Coffee House — San Francisco, San Francisco. Instagram collaboration with @bingecoffeehouse.",
+      "clip": "creator",
+      "featuring": [
+        "bingecoffeehouse"
+      ],
+      "code": "Dao1fy_p_t2",
+      "brand": "b_foodiecirclespoon",
+      "row": 256661,
+      "asset": "/clips/review-Dao1fy_p_t2.mp4",
+      "poster": "/clips/review-Dao1fy_p_t2-poster.webp",
+      "excerpt": "0s–15s of 27.334s"
+    },
+    {
+      "by": "circlespoon",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DabGctlB4Pw/",
+      "credit": "Review by @circlespoon at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": true,
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "DabGctlB4Pw",
+      "row": 256665,
+      "asset": "/clips/review-DabGctlB4Pw.mp4",
+      "poster": "/clips/review-DabGctlB4Pw-poster.webp",
+      "excerpt": "18s–33s of 90.49s"
+    },
+    {
+      "by": "sjfoodgram",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/Db6UbF9v2MK/",
+      "credit": "Review by @sjfoodgram at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": true,
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "Db6UbF9v2MK",
+      "row": 256667,
+      "asset": "/clips/review-Db6UbF9v2MK.mp4",
+      "poster": "/clips/review-Db6UbF9v2MK-poster.webp",
+      "excerpt": "0s–14.767s of 14.767s"
+    },
+    {
+      "by": "baygirlseat",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/Db4vQ-eojgb/",
+      "credit": "Review by @baygirlseat at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": true,
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "Db4vQ-eojgb",
+      "row": 256669,
+      "asset": "/clips/review-Db4vQ-eojgb.mp4",
+      "poster": "/clips/review-Db4vQ-eojgb-poster.webp",
+      "excerpt": "0s–15s of 19.344s"
+    },
+    {
+      "by": "hangrypotato",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/Db4ZORhyaPU/",
+      "credit": "Review by @hangrypotato at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro, @ieatnorcal, @thebayarea.lifestyle. The creator discloses an invited visit.",
+      "clip": true,
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro",
+        "ieatnorcal",
+        "thebayarea.lifestyle"
+      ],
+      "code": "Db4ZORhyaPU",
+      "row": 256671,
+      "asset": "/clips/review-Db4ZORhyaPU.mp4",
+      "poster": "/clips/review-Db4ZORhyaPU-poster.webp",
+      "excerpt": "0s–15s of 18.74s"
+    },
+    {
+      "by": "edmunchthefoodie",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DbwnbYOCL8R/",
+      "credit": "Review by @edmunchthefoodie at Yumee Katsu, Castro Valley. Instagram collaboration with @thebayarea.lifestyle, @yumeekatsucastro.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "thebayarea.lifestyle",
+        "yumeekatsucastro"
+      ],
+      "code": "DbwnbYOCL8R",
+      "row": 256673,
+      "asset": "/clips/review-DbwnbYOCL8R.mp4",
+      "poster": "/clips/review-DbwnbYOCL8R-poster.webp",
+      "excerpt": "0s–11.635s of 11.635s"
+    },
+    {
+      "by": "baeareafo0die",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DblMx66xjcg/",
+      "credit": "Review by @baeareafo0die at Yumee Katsu, Castro Valley. Instagram collaboration with @ieatnorcal, @food_drinks_travels, @lecubsusa, @yumeekatsucastro, @thebayarea.lifestyle. The creator discloses an invited visit.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "ieatnorcal",
+        "food_drinks_travels",
+        "lecubsusa",
+        "yumeekatsucastro",
+        "thebayarea.lifestyle"
+      ],
+      "code": "DblMx66xjcg",
+      "row": 256675,
+      "asset": "/clips/review-DblMx66xjcg.mp4",
+      "poster": "/clips/review-DblMx66xjcg-poster.webp",
+      "excerpt": "3s–18s of 31.53s"
+    },
+    {
+      "by": "eatswithvinni",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DbcFH4zJT84/",
+      "credit": "Review by @eatswithvinni at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro, @thebayarea.lifestyle, @californiaslatest.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro",
+        "thebayarea.lifestyle",
+        "californiaslatest"
+      ],
+      "code": "DbcFH4zJT84",
+      "row": 256677,
+      "asset": "/clips/review-DbcFH4zJT84.mp4",
+      "poster": "/clips/review-DbcFH4zJT84-poster.webp",
+      "excerpt": "0s–15s of 15.996s"
+    },
+    {
+      "by": "hungere.for.diy",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DbDpM0phzZ8/",
+      "credit": "Review by @hungere.for.diy at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "DbDpM0phzZ8",
+      "row": 256679,
+      "asset": "/clips/review-DbDpM0phzZ8.mp4",
+      "poster": "/clips/review-DbDpM0phzZ8-poster.webp",
+      "excerpt": "3s–18s of 38.032s"
+    },
+    {
+      "by": "katmusicworld",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/Da7L4kazbpT/",
+      "credit": "Review by @katmusicworld at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro. The creator discloses a complimentary visit.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "Da7L4kazbpT",
+      "row": 256682,
+      "asset": "/clips/review-Da7L4kazbpT.mp4",
+      "poster": "/clips/review-Da7L4kazbpT-poster.webp",
+      "excerpt": "0s–15s of 18.156s"
+    },
+    {
+      "by": "masuda_eats",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/Da4LQQRshkB/",
+      "credit": "Review by @masuda_eats at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro, @californiaslatest.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro",
+        "californiaslatest"
+      ],
+      "code": "Da4LQQRshkB",
+      "row": 256685,
+      "asset": "/clips/review-Da4LQQRshkB.mp4",
+      "poster": "/clips/review-Da4LQQRshkB-poster.webp",
+      "excerpt": "6s–21s of 37.569s"
+    },
+    {
+      "by": "milktea_karen",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DaypDXsPXra/",
+      "credit": "Review by @milktea_karen at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "DaypDXsPXra",
+      "row": 256688,
+      "asset": "/clips/review-DaypDXsPXra.mp4",
+      "poster": "/clips/review-DaypDXsPXra-poster.webp",
+      "excerpt": "0s–15s of 21.824s"
+    },
+    {
+      "by": "eatwithkings",
+      "place": "Yumee Katsu",
+      "city": "Castro Valley",
+      "reel": "https://www.instagram.com/reel/DatrJUbJQQT/",
+      "credit": "Review by @eatwithkings at Yumee Katsu, Castro Valley. Instagram collaboration with @yumeekatsucastro.",
+      "clip": "creator",
+      "brand": "b_yumeekatsucastrovalley",
+      "featuring": [
+        "yumeekatsucastro"
+      ],
+      "code": "DatrJUbJQQT",
+      "row": 256691,
+      "asset": "/clips/review-DatrJUbJQQT.mp4",
+      "poster": "/clips/review-DatrJUbJQQT-poster.webp",
+      "excerpt": "3s–18s of 34.386s"
+    },
+    {
+      "by": "liveitholistic",
+      "place": "Pound4Pound Grilled Burgers",
+      "reel": "https://www.instagram.com/reel/Dgyi1I_NQ8D/",
+      "credit": "Review by @liveitholistic at Pound4Pound Grilled Burgers, Alameda.",
+      "clip": true,
+      "brand": "b_pound4poundalameda",
+      "city": "Alameda",
+      "code": "Dgyi1I_NQ8D",
+      "row": 256702,
+      "featuring": [],
+      "asset": "/clips/review-Dgyi1I_NQ8D.mp4",
+      "poster": "/clips/review-Dgyi1I_NQ8D-poster.webp",
+      "excerpt": "11s–26s of 55.959s"
+    },
+    {
+      "by": "thealamedapulse",
+      "place": "Pound4Pound Grilled Burgers",
+      "reel": "https://www.instagram.com/reel/DfIvdNcBc5S/",
+      "credit": "Review by @thealamedapulse at Pound4Pound Grilled Burgers, Alameda. With @pound4poundgrilledburgers.",
+      "clip": true,
+      "brand": "b_pound4poundalameda",
+      "city": "Alameda",
+      "featuring": [
+        "pound4poundgrilledburgers"
+      ],
+      "code": "DfIvdNcBc5S",
+      "row": 256705,
+      "asset": "/clips/review-DfIvdNcBc5S.mp4",
+      "poster": "/clips/review-DfIvdNcBc5S-poster.webp",
+      "excerpt": "0s–15s of 128.042s"
+    },
+    {
+      "by": "thismajourney",
+      "place": "Stereo 41",
+      "reel": "https://www.instagram.com/reel/Dg0P2n0NRyl/",
+      "credit": "Review by @thismajourney at Stereo 41, Walnut Creek. With @stereo41hifi.",
+      "clip": true,
+      "brand": "b_stereo41walnutcreek",
+      "city": "Walnut Creek",
+      "featuring": [
+        "stereo41hifi"
+      ],
+      "code": "Dg0P2n0NRyl",
+      "row": 256713,
+      "asset": "/clips/review-Dg0P2n0NRyl.mp4",
+      "poster": "/clips/review-Dg0P2n0NRyl-poster.webp",
+      "excerpt": "0s–15s of 55.967s"
+    },
+    {
+      "by": "realtorandreviewer",
+      "place": "Stereo 41",
+      "reel": "https://www.instagram.com/reel/DgdUudbvP77/",
+      "credit": "Review by @realtorandreviewer at Stereo 41, Walnut Creek. With @eatwalnutcreek, @stereo41hifi.",
+      "clip": true,
+      "brand": "b_stereo41walnutcreek",
+      "city": "Walnut Creek",
+      "featuring": [
+        "eatwalnutcreek",
+        "stereo41hifi"
+      ],
+      "code": "DgdUudbvP77",
+      "row": 256715,
+      "asset": "/clips/review-DgdUudbvP77.mp4",
+      "poster": "/clips/review-DgdUudbvP77-poster.webp",
+      "excerpt": "2s–17s of 81.62s"
+    },
+    {
+      "by": "hungrydanz",
+      "place": "Stereo 41",
+      "reel": "https://www.instagram.com/reel/DgbRZBGROCT/",
+      "credit": "Review by @hungrydanz at Stereo 41, Walnut Creek. With @ieatnorcal, @stereo41hifi, @eatwalnutcreek.",
+      "clip": true,
+      "brand": "b_stereo41walnutcreek",
+      "city": "Walnut Creek",
+      "featuring": [
+        "ieatnorcal",
+        "stereo41hifi",
+        "eatwalnutcreek"
+      ],
+      "code": "DgbRZBGROCT",
+      "row": 256717,
+      "asset": "/clips/review-DgbRZBGROCT.mp4",
+      "poster": "/clips/review-DgbRZBGROCT-poster.webp",
+      "excerpt": "0s–15s of 24.87s"
+    },
+    {
+      "by": "daeatzwitbri",
+      "place": "Stereo 41",
+      "reel": "https://www.instagram.com/reel/DfpSNS1B7Vt/",
+      "credit": "Review by @daeatzwitbri at Stereo 41, Walnut Creek. With @ieatnorcal, @eatwalnutcreek, @stereo41hifi.",
+      "clip": true,
+      "brand": "b_stereo41walnutcreek",
+      "city": "Walnut Creek",
+      "featuring": [
+        "ieatnorcal",
+        "eatwalnutcreek",
+        "stereo41hifi"
+      ],
+      "code": "DfpSNS1B7Vt",
+      "row": 256719,
+      "asset": "/clips/review-DfpSNS1B7Vt.mp4",
+      "poster": "/clips/review-DfpSNS1B7Vt-poster.webp",
+      "excerpt": "3s–18s of 89.934s"
+    },
+    {
+      "by": "thesnacksensei",
+      "place": "Ofie’s Kitchen",
+      "reel": "https://www.instagram.com/reel/DG9bs3ASy0S/",
+      "credit": "Review by @thesnacksensei at Ofie’s Kitchen, Concord. With @ofieskitchen.",
+      "clip": true,
+      "brand": "b_ofieskitchen",
+      "city": "Concord",
+      "featuring": [
+        "ofieskitchen"
+      ],
+      "code": "DG9bs3ASy0S",
+      "row": 256732,
+      "asset": "/clips/review-DG9bs3ASy0S.mp4",
+      "poster": "/clips/review-DG9bs3ASy0S-poster.webp",
+      "excerpt": "0s–15s of 89.8s"
+    },
+    {
+      "by": "itsjorfav",
+      "place": "Ofie’s Kitchen",
+      "reel": "https://www.instagram.com/reel/C9yV-hsPdaZ/",
+      "credit": "Review by @itsjorfav at Ofie’s Kitchen, Concord. With @ofieskitchen.",
+      "clip": true,
+      "brand": "b_ofieskitchen",
+      "city": "Concord",
+      "featuring": [
+        "ofieskitchen"
+      ],
+      "code": "C9yV-hsPdaZ",
+      "row": 256735,
+      "asset": "/clips/review-C9yV-hsPdaZ.mp4",
+      "poster": "/clips/review-C9yV-hsPdaZ-poster.webp",
+      "excerpt": "0s–15s of 19.623s"
+    },
+    {
+      "by": "booziebrunch",
+      "place": "Cosecha",
+      "reel": "https://www.instagram.com/reel/Dgnt1dyo7Vd/",
+      "credit": "Review by @booziebrunch at Cosecha, Concord. With @cosechaconcord.",
+      "clip": true,
+      "brand": "b_cosechaconcord",
+      "city": "Concord",
+      "featuring": [
+        "cosechaconcord"
+      ],
+      "code": "Dgnt1dyo7Vd",
+      "row": 256738,
+      "asset": "/clips/review-Dgnt1dyo7Vd.mp4",
+      "poster": "/clips/review-Dgnt1dyo7Vd-poster.webp",
+      "excerpt": "0s–15s of 35.134s"
+    },
+    {
+      "by": "bayarea_fooddreamz",
+      "place": "Rob’s Zombies",
+      "reel": "https://www.instagram.com/reel/DAUN8_nvJRP/",
+      "credit": "Review by @bayarea_fooddreamz at Rob’s Zombies, Concord. With @robs_zombies.",
+      "clip": true,
+      "brand": "b_robszombies",
+      "city": "Concord",
+      "featuring": [
+        "robs_zombies"
+      ],
+      "code": "DAUN8_nvJRP",
+      "row": 256740,
+      "asset": "/clips/review-DAUN8_nvJRP.mp4",
+      "poster": "/clips/review-DAUN8_nvJRP-poster.webp",
+      "excerpt": "3s–18s of 39.778s"
+    },
+    {
+      "by": "bayareafoodz",
+      "place": "Crazy Block Cheesecakes",
+      "reel": "https://www.instagram.com/reel/Dg00o0iRyDj/",
+      "credit": "Review by @bayareafoodz at Crazy Block Cheesecakes, Oakland. In collaboration with @crazyblockcheesecakes. Footage by @thepatrickjmiller and @anthjavier. Edited by @anthjavier.",
+      "clip": true,
+      "brand": "b_crazyblockcheesecakes",
+      "city": "Oakland",
+      "featuring": [
+        "crazyblockcheesecakes",
+        "thepatrickjmiller",
+        "anthjavier"
+      ],
+      "code": "Dg00o0iRyDj",
+      "row": 256742,
+      "asset": "/clips/review-Dg00o0iRyDj.mp4",
+      "poster": "/clips/review-Dg00o0iRyDj-poster.webp",
+      "excerpt": "1s–16s of 150.026s"
+    },
+    {
+      "by": "oliviiacai",
+      "place": "Mumu Hot Pot",
+      "reel": "https://www.instagram.com/reel/Dg1BTtzzEB3/",
+      "credit": "Review by @oliviiacai at Mumu Hot Pot, Pleasanton. With @mumuhotpot.usa.",
+      "clip": true,
+      "brand": "b_mumuhotpotpleasanton",
+      "city": "Pleasanton",
+      "featuring": [
+        "mumuhotpot.usa"
+      ],
+      "code": "Dg1BTtzzEB3",
+      "row": 256744,
+      "asset": "/clips/review-Dg1BTtzzEB3.mp4",
+      "poster": "/clips/review-Dg1BTtzzEB3-poster.webp",
+      "excerpt": "0s–15s of 30s"
+    },
+    {
+      "by": "hotpa",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/Dg0XZuXJ8_M/",
+      "credit": "Review by @hotpa at JARS by Fabio Viviani, Emeryville. With @jarsemeryville, @ohanaichiban.",
+      "clip": true,
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsemeryville",
+        "ohanaichiban"
+      ],
+      "code": "Dg0XZuXJ8_M",
+      "row": 256746,
+      "asset": "/clips/review-Dg0XZuXJ8_M.mp4",
+      "poster": "/clips/review-Dg0XZuXJ8_M-poster.webp",
+      "excerpt": "0s–15s of 43.834s"
+    },
+    {
+      "by": "alanisramireza",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DZVvM57S6N8/",
+      "credit": "Review by @alanisramireza at JARS by Fabio Viviani, Emeryville. With @jarsbyfabioviviani, @jarsemeryville, @karensitarica_.",
+      "clip": true,
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsbyfabioviviani",
+        "jarsemeryville",
+        "karensitarica_"
+      ],
+      "code": "DZVvM57S6N8",
+      "row": 256748,
+      "asset": "/clips/review-DZVvM57S6N8.mp4",
+      "poster": "/clips/review-DZVvM57S6N8-poster.webp",
+      "excerpt": "0s–15s of 84.128s"
+    },
+    {
+      "by": "realtorandreviewer",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DYQKDOqybrE/",
+      "credit": "Review by @realtorandreviewer at JARS by Fabio Viviani, Emeryville. With @jarsemeryville.",
+      "clip": true,
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsemeryville"
+      ],
+      "code": "DYQKDOqybrE",
+      "row": 256750,
+      "asset": "/clips/review-DYQKDOqybrE.mp4",
+      "poster": "/clips/review-DYQKDOqybrE-poster.webp",
+      "excerpt": "0s–15s of 66.767s"
+    },
+    {
+      "by": "ivkicks",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DXetPtUDqME/",
+      "credit": "Review by @ivkicks at JARS by Fabio Viviani, Emeryville. With @ieatnorcal, @jarsbyfabioviviani, @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "ieatnorcal",
+        "jarsbyfabioviviani",
+        "jarsemeryville"
+      ],
+      "code": "DXetPtUDqME",
+      "row": 256752,
+      "asset": "/clips/review-DXetPtUDqME.mp4",
+      "poster": "/clips/review-DXetPtUDqME-poster.webp",
+      "excerpt": "0s–15s of 87.9s"
+    },
+    {
+      "by": "djshellheart",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DW94z4OEhL_/",
+      "credit": "Review by @djshellheart at JARS by Fabio Viviani, Emeryville. With @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsemeryville"
+      ],
+      "code": "DW94z4OEhL_",
+      "row": 256756,
+      "asset": "/clips/review-DW94z4OEhL_.mp4",
+      "poster": "/clips/review-DW94z4OEhL_-poster.webp",
+      "excerpt": "0s–15s of 42.285s"
+    },
+    {
+      "by": "djshellheart",
+      "place": "DJ Shellheart live set",
+      "reel": "https://www.instagram.com/reel/DZ5WlP5tjyt/",
+      "credit": "Performance and post by @djshellheart. Filmed by @arianasade.",
+      "clip": "creator",
+      "featuring": [
+        "arianasade"
+      ],
+      "code": "DZ5WlP5tjyt",
+      "row": 256758,
+      "brand": "b_foodiedjshellheart",
+      "asset": "/clips/review-DZ5WlP5tjyt.mp4",
+      "poster": "/clips/review-DZ5WlP5tjyt-poster.webp",
+      "excerpt": "0s–15s of 90.908s"
+    },
+    {
+      "by": "yuleydasantoss",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DZvyF4yS9zj/",
+      "credit": "Review by @yuleydasantoss at JARS by Fabio Viviani, Emeryville. With @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsemeryville"
+      ],
+      "code": "DZvyF4yS9zj",
+      "row": 256762,
+      "asset": "/clips/review-DZvyF4yS9zj.mp4",
+      "poster": "/clips/review-DZvyF4yS9zj-poster.webp",
+      "excerpt": "0s–15s of 51.945s"
+    },
+    {
+      "by": "bayareajessbling",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DYnsZw3AzMR/",
+      "credit": "Review by @bayareajessbling at JARS by Fabio Viviani, Emeryville. With @jarsbyfabioviviani, @explorewithjessbling, @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsbyfabioviviani",
+        "explorewithjessbling",
+        "jarsemeryville"
+      ],
+      "code": "DYnsZw3AzMR",
+      "row": 256763,
+      "asset": "/clips/review-DYnsZw3AzMR.mp4",
+      "poster": "/clips/review-DYnsZw3AzMR-poster.webp",
+      "excerpt": "3s–18s of 68.988s"
+    },
+    {
+      "by": "karensitarica_",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DWmhcB3Etcr/",
+      "credit": "Review by @karensitarica_ at JARS by Fabio Viviani, Emeryville. With @jarsbyfabioviviani, @alanisramireza, @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsbyfabioviviani",
+        "alanisramireza",
+        "jarsemeryville"
+      ],
+      "code": "DWmhcB3Etcr",
+      "row": 256766,
+      "asset": "/clips/review-DWmhcB3Etcr.mp4",
+      "poster": "/clips/review-DWmhcB3Etcr-poster.webp",
+      "excerpt": "0s–15s of 83.431s"
+    },
+    {
+      "by": "alanisramireza",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DVoxNrNkstr/",
+      "credit": "Review by @alanisramireza at JARS by Fabio Viviani, Emeryville. With @jarsemeryville, @karensita.333.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsemeryville",
+        "karensita.333"
+      ],
+      "code": "DVoxNrNkstr",
+      "row": 256722,
+      "asset": "/clips/review-DVoxNrNkstr.mp4",
+      "poster": "/clips/review-DVoxNrNkstr-poster.webp",
+      "excerpt": "0s–15s of 74.143s"
+    },
+    {
+      "by": "0palhaven",
+      "place": "JARS by Fabio Viviani",
+      "reel": "https://www.instagram.com/reel/DVW6LowEkgf/",
+      "credit": "Review by @0palhaven at JARS by Fabio Viviani, Emeryville. With @jarsbyfabioviviani, @ieatnorcal, @jarsemeryville.",
+      "clip": "creator",
+      "brand": "b_jarsemeryville",
+      "city": "Emeryville",
+      "featuring": [
+        "jarsbyfabioviviani",
+        "ieatnorcal",
+        "jarsemeryville"
+      ],
+      "code": "DVW6LowEkgf",
+      "row": 256729,
+      "asset": "/clips/review-DVW6LowEkgf.mp4",
+      "poster": "/clips/review-DVW6LowEkgf-poster.webp",
+      "excerpt": "0s–15s of 132.444s"
+    },
+    {
+      "by": "martiebautista",
+      "place": "Hoagie's World of Hoagies",
+      "brand": "b_worldofhoagies",
+      "reel": "https://www.instagram.com/reel/Dg27xO-Txfk/",
+      "credit": "Review by @martiebautista at Hoagie's World of Hoagies, Berkeley. With @fvj15_.",
+      "city": "Berkeley",
+      "featuring": [
+        "fvj15_"
+      ],
+      "clip": true,
+      "row": 256815,
+      "code": "Dg27xO-Txfk",
+      "asset": "/clips/review-Dg27xO-Txfk.mp4",
+      "poster": "/clips/review-Dg27xO-Txfk-poster.webp",
+      "excerpt": "0s–15s of 57.23s"
+    },
+    {
+      "by": "jovana.camberos",
+      "place": "Wagyu Factory",
+      "brand": "b_wagyufactoryoakland",
+      "reel": "https://www.instagram.com/reel/Dg3vlcaN234/",
+      "credit": "Review by @jovana.camberos at Wagyu Factory, Oakland.",
+      "city": "Oakland",
+      "clip": "creator",
+      "row": 256818,
+      "code": "Dg3vlcaN234",
+      "featuring": [],
+      "asset": "/clips/review-Dg3vlcaN234.mp4",
+      "poster": "/clips/review-Dg3vlcaN234-poster.webp",
+      "excerpt": "0s–15s of 60.37s"
+    },
+    {
+      "by": "yulmoo_l",
+      "place": "The Cats",
+      "brand": "b_thecats",
+      "reel": "https://www.instagram.com/reel/Dg3vIHBhIq6/",
+      "credit": "Review by @yulmoo_l at The Cats, Los Gatos.",
+      "city": "Los Gatos",
+      "clip": "creator",
+      "row": 256820,
+      "code": "Dg3vIHBhIq6",
+      "featuring": [],
+      "asset": "/clips/review-Dg3vIHBhIq6.mp4",
+      "poster": "/clips/review-Dg3vIHBhIq6-poster.webp",
+      "excerpt": "0s–13.9s of 41.73s"
+    },
+    {
+      "by": "k.traaaaan",
+      "place": "Gregory’s Gourmet Desserts",
+      "brand": "b_gregorysgourmetdesserts",
+      "reel": "https://www.instagram.com/reel/Dg0hraMvB1k/",
+      "credit": "Review by @k.traaaaan at Gregory’s Gourmet Desserts, Oakland. With @gregorysgourmetdesserts.",
+      "city": "Oakland",
+      "featuring": [
+        "gregorysgourmetdesserts"
+      ],
+      "clip": "creator",
+      "row": 256822,
+      "code": "Dg0hraMvB1k",
+      "asset": "/clips/review-Dg0hraMvB1k.mp4",
+      "poster": "/clips/review-Dg0hraMvB1k-poster.webp",
+      "excerpt": "4s–19s of 174.92s"
+    },
+    {
+      "by": "mitsblog",
+      "place": "Katsu Burger",
+      "brand": "b_katsuburgersantaclara",
+      "reel": "https://www.instagram.com/reel/Dg3r9J0Ob7A/",
+      "credit": "Review by @mitsblog at Katsu Burger, Santa Clara. With @katsuburger.ca.",
+      "city": "Santa Clara",
+      "featuring": [
+        "katsuburger.ca"
+      ],
+      "clip": true,
+      "row": 256824,
+      "code": "Dg3r9J0Ob7A",
+      "asset": "/clips/review-Dg3r9J0Ob7A.mp4",
+      "poster": "/clips/review-Dg3r9J0Ob7A-poster.webp",
+      "excerpt": "0s–15s of 20.5s"
+    },
+    {
+      "by": "thesnobbiefoodie",
+      "place": "Pizzalina",
+      "brand": "b_pizzalinawalnutcreek",
+      "reel": "https://www.instagram.com/reel/Dg3JBxTz-A2/",
+      "credit": "Review by @thesnobbiefoodie at Pizzalina, Walnut Creek. With @eatwalnutcreek.",
+      "city": "Walnut Creek",
+      "featuring": [
+        "eatwalnutcreek"
+      ],
+      "clip": true,
+      "row": 256768,
+      "code": "Dg3JBxTz-A2",
+      "asset": "/clips/review-Dg3JBxTz-A2.mp4",
+      "poster": "/clips/review-Dg3JBxTz-A2-poster.webp",
+      "excerpt": "0s–6.2s of 6.2s"
+    },
+    {
+      "by": "whatsgooddough",
+      "place": "Pizzalina",
+      "brand": "b_pizzalinawalnutcreek",
+      "reel": "https://www.instagram.com/reel/DgsnE3lunzu/",
+      "credit": "Pizza styles at Pizzalina, posted by @whatsgooddough with @eatpizzalina.",
+      "featuring": [
+        "eatpizzalina"
+      ],
+      "clip": true,
+      "row": 256774,
+      "code": "DgsnE3lunzu",
+      "asset": "/clips/review-DgsnE3lunzu.mp4",
+      "poster": "/clips/review-DgsnE3lunzu-poster.webp",
+      "excerpt": "0s–15s of 34.67s"
+    },
+    {
+      "by": "eatpizzalina",
+      "place": "Pizzalina",
+      "brand": "b_pizzalinawalnutcreek",
+      "reel": "https://www.instagram.com/reel/Dgx6YM-BLxu/",
+      "credit": "Pizzalina’s own film, posted by @eatpizzalina. Original soundtrack on Instagram.",
+      "clip": "primary",
+      "row": 256798,
+      "code": "Dgx6YM-BLxu",
+      "featuring": [],
+      "asset": "/clips/review-Dgx6YM-BLxu.mp4",
+      "poster": "/clips/review-Dgx6YM-BLxu-poster.webp",
+      "excerpt": "0s–15s of 15.3s"
+    }
+  ],
+  "existing": [
+    {
+      "row": 256645,
+      "code": "DcRZaziR2SP",
+      "disposition": "Existing excerpt and original reviewer credit retained."
+    }
+  ],
+  "reconfirmedPosts": [
+    {
+      "by": "_foodieshots_",
+      "place": "Ushiya Grill",
+      "city": "Milpitas",
+      "brand": "b_ushiyagrill",
+      "reel": "https://www.instagram.com/reel/DcRZaziR2SP/",
+      "clip": true,
+      "code": "DcRZaziR2SP",
+      "featuring": [],
+      "asset": "/clips/review-DcRZaziR2SP.mp4",
+      "poster": "/clips/review-DcRZaziR2SP-poster.webp",
+      "row": 256645
+    }
+  ],
+  "placements": {
+    "oakland-goods2-63": "b_twinflameoakland",
+    "beasty-steakhouse-14": "b_twinflameoakland",
+    "castro-valley-goods-7": "b_yumeekatsucastrovalley",
+    "beasty-katsu-0": "b_yumeekatsucastrovalley",
+    "beasty-foodies2-483": "b_foodiekatmusicworld",
+    "beasty-foodies2-484": "b_foodiemasudaeats",
+    "beasty-foodies2-485": "b_foodieeatwithkings",
+    "alameda-goods2-6": "b_pound4poundalameda",
+    "beasty-burgers2-11": "b_pound4poundalameda",
+    "walnut-creek-goods2-18": "b_stereo41walnutcreek",
+    "beasty-soulfood-9": "b_stereo41walnutcreek",
+    "benicia-goods2-4": "b_dreambowlzbenicia",
+    "beasty-fruits-0": "b_dreambowlzbenicia",
+    "concord-goods2-6": "b_cosechaconcord",
+    "beasty-diner2-7": "b_cosechaconcord",
+    "walnut-creek-goods2-19": "b_pizzalinawalnutcreek",
+    "beasty-pizza2-10": "b_pizzalinawalnutcreek",
+    "beasty-djs-2": "b_foodiedjshellheart",
+    "beasty-foodies2-486": "b_foodieitsjorfav",
+    "beasty-foodies2-487": "b_foodiedjshellheart",
+    "beasty-foodies2-488": "b_foodieyuleydasantoss",
+    "beasty-foodies2-489": "b_foodiekarensitarica"
+  },
+  "listings": {
+    "b_twinflameoakland": {
+      "name": "Twinflame",
+      "address": "230 West MacArthur Blvd, Oakland, CA 94611",
+      "menuHref": "https://www.twinflamerobata.com/menu/"
+    },
+    "b_yumeekatsucastrovalley": {
+      "name": "Yumee Katsu — Castro Valley",
+      "address": "20923 Redwood Rd, Ste B, Castro Valley, CA 94546",
+      "menuHref": "https://www.instagram.com/yumeekatsucastro/",
+      "phone": "(510) 274-5561"
+    },
+    "b_pound4poundalameda": {
+      "name": "Pound4Pound Grilled Burgers",
+      "address": "2320 Santa Clara Ave, Alameda, CA 94501",
+      "menuHref": "https://www.instagram.com/pound4poundgrilledburgers/"
+    },
+    "b_stereo41walnutcreek": {
+      "name": "Stereo 41",
+      "address": "1535 Bonanza St, Walnut Creek, CA 94596",
+      "menuHref": "https://stereo41.com/menu/",
+      "phone": "(925) 278-2760"
+    },
+    "b_dreambowlzbenicia": {
+      "name": "Dream Bowlz — Benicia",
+      "address": "560 1st St, Ste A105, Benicia, CA 94510",
+      "menuHref": "https://dreambowlz.com/menu"
+    },
+    "b_cosechaconcord": {
+      "name": "Cosecha",
+      "address": "1935 Galindo St, Concord, CA 94520",
+      "menuHref": "https://www.instagram.com/cosechaconcord/"
+    },
+    "b_pizzalinawalnutcreek": {
+      "name": "Pizzalina — Walnut Creek",
+      "address": "2064 Treat Blvd, Suite B, Walnut Creek, CA 94598",
+      "menuHref": "https://www.pizzalina.com/walnut-creek-menu",
+      "phone": "(925) 546-1064"
+    }
+  },
+  "artworkDispositions": [
+    {
+      "profilePage": "b_ushiyagrill",
+      "asset": "/icons/ushiya-grill-v156.webp",
+      "icon": "ushiya-grill-v156",
+      "source": "https://ushiyagrill.com/photo/logo%20black.jpg",
+      "attachment": "IMG_2608.png",
+      "disposition": "Supplied screenshot and current official logo compared. ImageGen prepared a centered square version from the official logo, checked visually against both sources, with full Japanese and Latin lettering and red seal inside the tile."
+    },
+    {
+      "profilePage": "b_twinflameoakland",
+      "asset": "/icons/twinflame-v156.webp",
+      "icon": "twinflame-v156",
+      "source": "https://www.twinflamerobata.com/",
+      "attachment": "IMG_2619.PNG",
+      "disposition": "Compared official favicon and supplied emblem. ImageGen centered the complete white emblem on black. Inspected at full size."
+    },
+    {
+      "profilePage": "b_yumeekatsucastrovalley",
+      "asset": "/icons/yumee-katsu-castro-valley-v156.webp",
+      "icon": "yumee-katsu-castro-valley-v156",
+      "source": "https://www.instagram.com/yumeekatsucastro/",
+      "attachment": "IMG_2621.PNG",
+      "disposition": "Compared supplied screenshot with official profile mark. ImageGen isolated and enlarged the complete maroon-and-white circular mark on white as requested. Inspected at full size."
+    },
+    {
+      "profilePage": "b_foodiekatmusicworld",
+      "asset": "/icons/foodie-katmusicworld-v156.webp",
+      "icon": "foodie-katmusicworld-v156",
+      "source": "https://www.instagram.com/katmusicworld/",
+      "attachment": "IMG_2623.PNG",
+      "disposition": "Official full-square original matches the supplied portrait. Converted losslessly to WebP."
+    },
+    {
+      "profilePage": "b_foodiemasudaeats",
+      "asset": "/icons/foodie-masuda-eats-v156.webp",
+      "icon": "foodie-masuda-eats-v156",
+      "source": "https://www.instagram.com/masuda_eats/",
+      "attachment": "IMG_2624.PNG",
+      "disposition": "Official full-square original matches the supplied portrait. Converted losslessly to WebP."
+    },
+    {
+      "profilePage": "b_foodiemilkteakaren",
+      "asset": "/icons/foodie-milktea-karen-v156.webp",
+      "icon": "foodie-milktea-karen-v156",
+      "source": "https://www.instagram.com/milktea_karen/",
+      "attachment": "IMG_2625.PNG",
+      "disposition": "The supplied screenshot differs from the posting account’s current avatar. Used the verified current account’s original full-square photograph, converted losslessly to WebP."
+    },
+    {
+      "profilePage": "b_foodieeatwithkings",
+      "asset": "/icons/foodie-eatwithkings-v156.webp",
+      "icon": "foodie-eatwithkings-v156",
+      "source": "https://www.instagram.com/eatwithkings/",
+      "attachment": "IMG_2626.PNG",
+      "disposition": "Current official full-square original matches the supplied portrait. Converted losslessly to WebP."
+    },
+    {
+      "profilePage": "b_pound4poundalameda",
+      "asset": "/icons/pound4pound-grilled-burgers-v156.webp",
+      "icon": "pound4pound-grilled-burgers-v156",
+      "source": "https://www.instagram.com/pound4poundgrilledburgers/",
+      "attachment": "IMG_2646.png",
+      "disposition": "Cropped the original centered mark from the supplied screenshot, compared to the current official mark."
+    },
+    {
+      "profilePage": "b_stereo41walnutcreek",
+      "asset": "/icons/stereo41-v156.webp",
+      "icon": "stereo41-v156",
+      "source": "https://www.instagram.com/stereo41hifi/",
+      "attachment": "IMG_2664.PNG",
+      "disposition": "Prepared the requested gold profile emblem on black from the official reference."
+    },
+    {
+      "profilePage": "b_dreambowlzbenicia",
+      "asset": "/icons/dream-bowlz-v156.webp",
+      "icon": "dream-bowlz-v156",
+      "source": "https://www.instagram.com/dreambowlz/",
+      "attachment": "IMG_2695.png",
+      "disposition": "Used the supplied square purple wordmark, compared with the official profile."
+    },
+    {
+      "profilePage": "b_cosechaconcord",
+      "asset": "/icons/cosecha-v156.webp",
+      "icon": "cosecha-v156",
+      "source": "https://www.instagram.com/cosechaconcord/",
+      "attachment": "IMG_2677.png",
+      "disposition": "Official full-square restaurant wordmark."
+    },
+    {
+      "profilePage": "b_pizzalinawalnutcreek",
+      "asset": "/icons/pizzalina-v156.webp",
+      "icon": "pizzalina-v156",
+      "source": "https://www.instagram.com/eatpizzalina/",
+      "attachment": "IMG_2725.png",
+      "disposition": "Extracted the supplied business artwork, including both location names. Compared with the official business profile and site."
+    },
+    {
+      "profilePage": "b_breaktimetea",
+      "asset": "/icons/breaktime-tea-v156.webp",
+      "icon": "breaktime-tea-v156",
+      "source": "https://www.instagram.com/breaktimetea/",
+      "attachment": "IMG_2671.PNG",
+      "disposition": "Original mark matches both supplied business references."
+    },
+    {
+      "profilePage": "b_foodiethealamedapulse",
+      "asset": "/icons/foodie-thealamedapulse-v156.webp",
+      "icon": "foodie-thealamedapulse-v156",
+      "source": "https://www.instagram.com/thealamedapulse/",
+      "attachment": "IMG_2651.PNG",
+      "disposition": "Verified original profile mark."
+    },
+    {
+      "profilePage": "b_foodieitsjorfav",
+      "asset": "/icons/foodie-itsjorfav-v156.webp",
+      "icon": "foodie-itsjorfav-v156",
+      "source": "https://www.instagram.com/itsjorfav/",
+      "attachment": "IMG_2674.PNG",
+      "disposition": "Official full-square creator portrait paired with the credited post."
+    },
+    {
+      "profilePage": "b_foodiedjshellheart",
+      "asset": "/icons/foodie-djshellheart-v156.webp",
+      "icon": "foodie-djshellheart-v156",
+      "source": "https://www.instagram.com/djshellheart/",
+      "attachment": "IMG_2686.PNG",
+      "disposition": "Official full-square creator portrait paired with the credited post."
+    },
+    {
+      "profilePage": "b_foodieyuleydasantoss",
+      "asset": "/icons/foodie-yuleydasantoss-v156.webp",
+      "icon": "foodie-yuleydasantoss-v156",
+      "source": "https://www.instagram.com/yuleydasantoss/",
+      "attachment": "IMG_2687.PNG",
+      "disposition": "Official full-square creator portrait paired with the credited post."
+    },
+    {
+      "profilePage": "b_foodiekarensitarica",
+      "asset": "/icons/foodie-karensitarica-v156.webp",
+      "icon": "foodie-karensitarica-v156",
+      "source": "https://www.instagram.com/karensitarica_/",
+      "attachment": "IMG_2688.PNG",
+      "disposition": "Official full-square creator portrait paired with the credited post."
+    }
+  ],
+  "attachments": [
+    {
+      "row": 256647,
+      "name": "IMG_2608.png",
+      "available": true
+    },
+    {
+      "row": 256654,
+      "name": "IMG_2619.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256654,
+      "name": "IMG_2618.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256654,
+      "name": "IMG_2620.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256664,
+      "name": "IMG_2621.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256664,
+      "name": "IMG_2622.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256681,
+      "name": "IMG_2623.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256684,
+      "name": "IMG_2624.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256687,
+      "name": "IMG_2625.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256690,
+      "name": "IMG_2626.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256701,
+      "name": "IMG_2644.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256701,
+      "name": "IMG_2645.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256701,
+      "name": "IMG_2646.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256701,
+      "name": "IMG_2647.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256704,
+      "name": "IMG_2651.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256710,
+      "name": "IMG_2664.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256710,
+      "name": "IMG_2665.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256710,
+      "name": "IMG_2667.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256731,
+      "name": "IMG_2673.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256731,
+      "name": "IMG_2671.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256734,
+      "name": "IMG_2674.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256737,
+      "name": "IMG_2676.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256737,
+      "name": "IMG_2677.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256754,
+      "name": "IMG_2686.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256760,
+      "name": "IMG_2687.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256765,
+      "name": "IMG_2688.PNG",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256724,
+      "name": "IMG_2695.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256724,
+      "name": "IMG_2696.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256724,
+      "name": "IMG_2697.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256826,
+      "name": "IMG_2721.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256826,
+      "name": "IMG_2725.png",
+      "available": true,
+      "inspected": true
+    },
+    {
+      "row": 256826,
+      "name": "IMG_2722.png",
+      "available": true,
+      "inspected": true
+    }
+  ],
+  "sourceDecisions": [
+    "The new reel caption names San Jose and the visible restaurant wall identifies Wagyu Master. Instagram metadata credits circlespoon.",
+    "The repeated Ushiya reel matches the existing foodieshots review and excerpt.",
+    "Messages 256638–256643 discuss future influencer recruitment. No outreach requested.",
+    "Rows 256648 and 256649 have no text or attachment records in Messages.",
+    "Twinflame verified against its official website, menu, hours page and booking link. Oakland Eats uses the next free More goods seat because the Korean primary seat is occupied. Glenn’s Steaks request uses the existing Steakhouse category.",
+    "Yumee address, hours and phone verified on the restaurant’s Instagram profile and posts. Only the explicitly requested Castro Valley branch was added.",
+    "Binge footage and caption identify the San Francisco cafe. Its official website lists only Berkeley addresses, and the existing San Francisco review is creator-only. The new excerpt follows that branch-specific pattern and opens circlespoon’s page.",
+    "Collaborators were read from the original reel headers and expanded collaborator dialogs. All are retained in the credit and featuring fields.",
+    "Original creator portraits were downloaded from the verified profiles. The supplied Milktea Karen screenshot and current profile differ. Current original artwork was preferred.",
+    "Moved 23 icon luminance entries previously placed in the wallpaper table into the existing icon table. This restores the intended contrast handling.",
+    "The established four-film restaurant limit is preserved. Yumee’s first four excerpts play inline. The eight additional reviews play on their creator pages and Watch, with direct creator and original-post links from Yumee’s review list.",
+    "Mix Bar lists 2320 Santa Clara Avenue. Use this address and the current vendor schedule for its Alameda pop-up.",
+    "Dream Bowlz has an official website at https://dreambowlz.com/. The supplied Clover URL is explicitly labeled for Hercules. Benicia has its own listing and street address.",
+    "DJ Shellheart’s performance is a separate creator clip with camera credit to @arianasade.",
+    "The Pizzalina pizza-styles collaboration and the restaurant film identify the business. Only the beer-flights review names the Walnut Creek branch.",
+    "Slice of Homage’s original mentions Sunnyvale and San Jose. The link on its listed Sunnyvale page credits both accounts without claiming where it was filmed.",
+    "Cutoff follows message date. Some earlier messages arrived with higher row IDs. All rows since the prior release are recorded."
+  ],
+  "newCategories": [
+    {
+      "kind": "katsu",
+      "heading": "Katsu",
+      "wall": "/wallpapers/cat-korean.webp",
+      "note": "Yumee holds the first spot. Existing katsu specialists fill open spots from their recorded cuisine."
+    },
+    {
+      "kind": "fruits",
+      "heading": "Fruits",
+      "wall": "/wallpapers/cat-juice.webp",
+      "note": "Dream Bowlz opens the new Fruits category."
+    }
+  ],
+  "creatorRequests": [
+    {
+      "handle": "katmusicworld",
+      "classification": "Newbie",
+      "row": 256683,
+      "disposition": "Added at the next open More influencers seat."
+    },
+    {
+      "handle": "masuda_eats",
+      "classification": "Newbie",
+      "row": 256686,
+      "disposition": "Added at the next open More influencers seat."
+    },
+    {
+      "handle": "milktea_karen",
+      "classification": "Heavy Hitter",
+      "row": 256687,
+      "disposition": "Existing creator page and seat retained. Updated portrait and added the requested review. Classification recorded as editorial provenance."
+    },
+    {
+      "handle": "eatwithkings",
+      "classification": "Newbie",
+      "row": 256692,
+      "disposition": "Added at the next open More influencers seat."
+    },
+    {
+      "handle": "itsjorfav",
+      "classification": "Heavy Hitter",
+      "row": 256736,
+      "disposition": "New creator page with a permanent More influencers seat."
+    },
+    {
+      "handle": "djshellheart",
+      "classification": "Heavy Hitter",
+      "row": 256755,
+      "disposition": "New creator page with a permanent More influencers seat."
+    },
+    {
+      "handle": "yuleydasantoss",
+      "classification": "Creator",
+      "row": 256762,
+      "disposition": "New creator page with a permanent More influencers seat."
+    },
+    {
+      "handle": "karensitarica_",
+      "classification": "Heavy Hitter",
+      "row": 256721,
+      "disposition": "New creator page with a permanent More influencers seat."
+    },
+    {
+      "handle": "thealamedapulse",
+      "classification": "Heavy Hitter",
+      "row": 256706,
+      "disposition": "Updated existing artwork and added the requested review."
+    }
+  ],
+  "processedRowIds": [
+    256638,
+    256639,
+    256641,
+    256643,
+    256645,
+    256646,
+    256647,
+    256648,
+    256649,
+    256651,
+    256652,
+    256654,
+    256655,
+    256656,
+    256657,
+    256658,
+    256659,
+    256660,
+    256661,
+    256662,
+    256664,
+    256665,
+    256666,
+    256667,
+    256668,
+    256669,
+    256670,
+    256671,
+    256672,
+    256673,
+    256674,
+    256675,
+    256676,
+    256677,
+    256678,
+    256679,
+    256680,
+    256681,
+    256682,
+    256683,
+    256684,
+    256685,
+    256686,
+    256687,
+    256688,
+    256689,
+    256690,
+    256691,
+    256692,
+    256701,
+    256702,
+    256703,
+    256704,
+    256705,
+    256706,
+    256710,
+    256711,
+    256712,
+    256713,
+    256714,
+    256715,
+    256716,
+    256717,
+    256718,
+    256719,
+    256720,
+    256731,
+    256732,
+    256733,
+    256734,
+    256735,
+    256736,
+    256737,
+    256738,
+    256739,
+    256740,
+    256741,
+    256742,
+    256743,
+    256744,
+    256745,
+    256746,
+    256747,
+    256748,
+    256749,
+    256750,
+    256751,
+    256752,
+    256753,
+    256754,
+    256756,
+    256755,
+    256757,
+    256758,
+    256759,
+    256760,
+    256762,
+    256761,
+    256763,
+    256764,
+    256765,
+    256766,
+    256721,
+    256722,
+    256723,
+    256724,
+    256725,
+    256726,
+    256729,
+    256730,
+    256815,
+    256816,
+    256818,
+    256819,
+    256820,
+    256821,
+    256822,
+    256823,
+    256824,
+    256825,
+    256826,
+    256827,
+    256828,
+    256768,
+    256769,
+    256774,
+    256777,
+    256786,
+    256788,
+    256798,
+    256801
+  ],
+  "linkedOriginals": [
+    {
+      "by": "eatwithtanika",
+      "place": "Slice of Homage Pizza",
+      "brand": "b_sohpizza",
+      "reel": "https://www.instagram.com/reel/De14N2ZJL2J/",
+      "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.",
+      "featuring": [
+        "sliceofhomage"
+      ],
+      "row": 256786,
+      "code": "De14N2ZJL2J",
+      "disposition": "Linked the verified original. Local source video was unavailable from Instagram."
+    }
+  ],
+  "maxRowId": 256828
+}

@@ -242,7 +242,7 @@ export interface LocalSeed {
    * and do not pretend to — it draws a card that says where it goes. `credit`
    * is required either way: it is their video, and whose it is gets said.
    */
-  clip?: { src?: string; poster?: string; href?: string; credit: string; platform?: string; by?: string }
+  clip?: { src?: string; hasAudio?: boolean; poster?: string; href?: string; credit: string; platform?: string; by?: string }
   /** Additional videos from the business, kept separate from independent reviews. */
   clips?: NonNullable<LocalSeed['clip']>[]
   /**
@@ -69340,7 +69340,7 @@ export const LOCAL_SEED: LocalSeed[] = [
     "address": "1792 N Milpitas Blvd, Milpitas, CA 95035",
     "tagline": "All-you-can-eat Japanese yakiniku with signature and premium wagyu options.",
     "color": "#241D1B",
-    "icon": "ushiya-grill",
+    "icon": "ushiya-grill-v156",
     "prep": 0,
     "category": "Restaurant",
     "items": [],
@@ -101239,4 +101239,76 @@ export const LOCAL_SEED: LocalSeed[] = [
   {"slug": "teriyaki-city-grill-hayward", "name": "Teriyaki City Grill", "label": "Teriyaki City Grill", "cuisine": "Teriyaki, sushi rolls and bento", "category": "Sushi", "tagline": "Japanese grilled bowls, sushi rolls and bento boxes.", "color": "#f98512", "icon": "teriyaki-city-grill-v154", "prep": 0, "address": "22501 Mission Blvd, Hayward, CA 94541", "site": "https://www.teriyakicity.com/hayward", "siteCta": "See Hayward location details", "contactOnly": "Japanese grilled bowls, sushi rolls and bento boxes.", "items": [], "instagram": "teriyakicitygrill", "panels": [{"head": "Other locations", "links": [{"label": "Pleasanton", "href": "/?b=b_teriyakicitygrillpleasanton"}, {"label": "San Lorenzo", "href": "/?b=b_teriyakicitygrillsanlorenzo"}]}]},
   {"slug": "teriyaki-city-grill-pleasanton", "name": "Teriyaki City Grill", "label": "Teriyaki City Grill", "cuisine": "Teriyaki, sushi rolls and bento", "category": "Sushi", "tagline": "Japanese grilled bowls, sushi rolls and bento boxes.", "color": "#f98512", "icon": "teriyaki-city-grill-v154", "prep": 0, "address": "6654 Koll Center Pkwy, Pleasanton, CA 94566", "site": "https://www.teriyakicity.com/pleasanton", "siteCta": "See Pleasanton location details", "contactOnly": "Japanese grilled bowls, sushi rolls and bento boxes.", "items": [], "phone": "(925) 425-7300", "instagram": "teriyakicitygrill", "panels": [{"head": "Other locations", "links": [{"label": "Hayward", "href": "/?b=b_teriyakicitygrillhayward"}, {"label": "San Lorenzo", "href": "/?b=b_teriyakicitygrillsanlorenzo"}]}]},
   {"slug": "teriyaki-city-grill-san-lorenzo", "name": "Teriyaki City Grill", "label": "Teriyaki City Grill", "cuisine": "Teriyaki, sushi rolls and bento", "category": "Sushi", "tagline": "Japanese grilled bowls, sushi rolls and bento boxes.", "color": "#f98512", "icon": "teriyaki-city-grill-v154", "prep": 0, "address": "488 Lewelling Blvd, San Lorenzo, CA 94580", "site": "https://www.teriyakicity.com/san-lorenzo", "siteCta": "See San Lorenzo location details", "contactOnly": "Japanese grilled bowls, sushi rolls and bento boxes.", "items": [], "phone": "(510) 274-5595", "instagram": "teriyakicitygrill", "panels": [{"head": "Other locations", "links": [{"label": "Hayward", "href": "/?b=b_teriyakicitygrillhayward"}, {"label": "Pleasanton", "href": "/?b=b_teriyakicitygrillpleasanton"}]}]},
+  // Batch 156.
+  {
+    "slug": "twinflame-oakland",
+    "name": "Twinflame",
+    "label": "Twinflame",
+    "cuisine": "Korean-Japanese robata and hamburg steak",
+    "category": "Korean",
+    "tagline": "Charcoal-grilled wagyu hamburg steak and Korean sides on West MacArthur Boulevard.",
+    "color": "#111111",
+    "icon": "twinflame-v156",
+    "prep": 0,
+    "address": "230 West MacArthur Blvd, Oakland, CA 94611",
+    "hours": "Wed–Thu & Sun 5–9pm; Fri–Sat 5–10pm",
+    "instagram": "twinflame.oakland",
+    "site": "https://www.twinflamerobata.com/",
+    "siteCta": "Visit Twinflame",
+    "contactOnly": "Reservations open two weeks ahead at 3pm. Walk-ins are welcome at the bar.",
+    "items": [],
+    "panels": [
+      {
+        "head": "Menu and reservations",
+        "links": [
+          {
+            "label": "See the menu",
+            "href": "https://www.twinflamerobata.com/menu/"
+          },
+          {
+            "label": "Reserve a table",
+            "href": "https://www.opentable.com/r/twinflame-reservations-oakland?restref=1400320&lang=en-US&ot_source=Restaurant%20website"
+          }
+        ]
+      },
+      {
+        "head": "Holiday hours",
+        "body": [
+          "Closed December 25 through January 3 for winter break."
+        ],
+        "links": [
+          {
+            "label": "Current hours",
+            "href": "https://www.twinflamerobata.com/location/twinflame/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "yumee-katsu-castro-valley",
+    "name": "Yumee Katsu — Castro Valley",
+    "label": "Yumee Katsu",
+    "cuisine": "Korean katsu, curry and udon",
+    "category": "Korean",
+    "tagline": "Crispy cutlets, curry udon and soba on Redwood Road.",
+    "color": "#ffffff",
+    "icon": "yumee-katsu-castro-valley-v156",
+    "prep": 0,
+    "address": "20923 Redwood Rd, Ste B, Castro Valley, CA 94546",
+    "phone": "(510) 274-5561",
+    "hours": "Mon–Thu 11am–2:30pm & 4:30–9pm; Fri–Sun 11am–9pm",
+    "instagram": "yumeekatsucastro",
+    "site": "https://www.instagram.com/yumeekatsucastro/",
+    "siteCta": "See restaurant updates",
+    "needsSite": true,
+    "contactOnly": "Call for the current menu and takeout.",
+    "items": []
+  },
+  {"slug": "pound4pound-alameda", "name": "Pound4Pound Grilled Burgers", "label": "Pound4Pound", "cuisine": "Filipino smash burgers", "category": "Burgers", "tagline": "Grilled burgers from the pop-up at Mix Bar.", "icon": "pound4pound-grilled-burgers-v156", "color": "#171717", "address": "2320 Santa Clara Ave, Alameda, CA 94501", "site": "https://www.instagram.com/pound4poundgrilledburgers/", "siteCta": "See the pop-up schedule", "instagram": "pound4poundgrilledburgers", "prep": 0, "items": [], "hours": "At Mix Bar Thu–Sat 5–10pm and Sun 1–7pm", "email": "pound4poundgrilledburgers@yahoo.com.ph", "needsSite": true},
+  {"slug": "stereo41-walnut-creek", "name": "Stereo 41", "label": "Stereo 41", "cuisine": "Southern soul food and weekend brunch", "category": "Soul Food", "tagline": "A Southern kitchen and hi-fi lounge on Bonanza Street.", "icon": "stereo41-v156", "color": "#171717", "address": "1535 Bonanza St, Walnut Creek, CA 94596", "site": "https://stereo41.com/menu/", "siteCta": "See the menu", "instagram": "stereo41hifi", "prep": 0, "items": [], "hours": "Mon–Thu 2–10pm, Fri 2pm–1am, Sat 11am–1am, Sun 11am–10pm", "phone": "(925) 278-2760", "panels": [{"head": "Reservations", "links": [{"label": "Reserve a table", "href": "https://www.opentable.com/booking/restref/availability?lang=en-US&restRef=1422205"}]}], "siteNote": "See the menu"},
+  {"slug": "dream-bowlz-benicia", "name": "Dream Bowlz — Benicia", "label": "Dream Bowlz", "cuisine": "Açaí bowls, fruit smoothies and fresh juices", "category": "Fruits", "tagline": "Açaí bowls and the Nook of Dreamz artisan shop on First Street.", "icon": "dream-bowlz-v156", "color": "#171717", "address": "560 1st St, Ste A105, Benicia, CA 94510", "site": "https://dreambowlz.com/menu", "siteCta": "See the menu", "instagram": "dreambowlz", "prep": 0, "items": [], "email": "dreambowlz@gmail.com", "panels": [{"head": "Other location", "links": [{"label": "Order from Hercules", "href": "https://dreambowlzhercules.cloveronline.com/menu/all"}]}], "siteNote": "See the menu"},
+  {"slug": "cosecha-concord", "name": "Cosecha", "label": "Cosecha", "cuisine": "Brunch, bar and grill", "category": "Breakfast/Diner", "tagline": "Brunch on Galindo Street in downtown Concord.", "icon": "cosecha-v156", "color": "#171717", "address": "1935 Galindo St, Concord, CA 94520", "site": "https://www.instagram.com/cosechaconcord/", "siteCta": "See restaurant updates", "instagram": "cosechaconcord", "prep": 0, "items": [], "needsSite": true, "hours": "9am–3pm"},
+  {"slug": "pizzalina-walnut-creek", "name": "Pizzalina — Walnut Creek", "label": "Pizzalina", "cuisine": "Artisan pizza and Italian taproom", "category": "Pizza", "tagline": "Hand-stretched pizza at the Treat Boulevard pizzeria and taproom.", "icon": "pizzalina-v156", "color": "#171717", "address": "2064 Treat Blvd, Suite B, Walnut Creek, CA 94598", "site": "https://www.pizzalina.com/walnut-creek-menu", "siteCta": "See the Walnut Creek menu", "instagram": "eatpizzalina", "prep": 0, "items": [], "phone": "(925) 546-1064", "email": "info@pizzalina.com", "hours": "Sun–Thu 11:30am–8:30pm, Fri–Sat 11:30am–9pm", "orderUrl": "https://www.pizzalina.com/walnut-creek-online-ordering", "siteNote": "See the Walnut Creek menu", "clip": {"src": "/clips/review-Dgx6YM-BLxu.mp4", "hasAudio": false, "poster": "/clips/review-Dgx6YM-BLxu-poster.webp", "href": "https://www.instagram.com/reel/Dgx6YM-BLxu/", "credit": "Pizzalina’s own film, posted by @eatpizzalina. Original soundtrack on Instagram.", "platform": "Instagram"}, "panels": [{"head": "Pickup orders", "links": [{"label": "Order from the Walnut Creek kitchen", "href": "https://www.pizzalina.com/walnut-creek-online-ordering"}]}]},
+
 ]

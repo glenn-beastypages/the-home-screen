@@ -1520,7 +1520,7 @@ export const ROSTER_SEED: LocalSeed[] = [
       'their own hours. Quotes are by enquiry rather than listed.',
   }),
   seed('breaktime-tea', 'Breaktime Tea', 'Breaktime Tea', 'Bubble tea', '#C2607A', {
-    logoTemplate: 'monogram', logoInitials: 'BT', logoFace: 'script',
+    icon: 'breaktime-tea-v156',
     site: 'https://order.online/store/breaktime-tea---concord-concord-24472557/',
     address: '790 Oak Grove Rd, Ste C-1, Concord',
     /*

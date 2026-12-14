@@ -186,7 +186,7 @@ export interface Brand {
    * checkout must never try to charge one. The string explains how to start.
    */
   quoteOnly?: string
-  clip?: { src?: string; poster?: string; href?: string; credit: string; platform?: string; by?: string }
+  clip?: { src?: string; hasAudio?: boolean; poster?: string; href?: string; credit: string; platform?: string; by?: string }
   /** Additional business videos; all videos together share the four-film limit. */
   clips?: NonNullable<Brand['clip']>[]
   /** A name-only seat from the operator's roster. Kept off the catalogue page. */
@@ -459,7 +459,7 @@ interface Seed {
    * to actually start.
    */
   quoteOnly?: string
-  clip?: { src?: string; poster?: string; href?: string; credit: string; platform?: string; by?: string }
+  clip?: { src?: string; hasAudio?: boolean; poster?: string; href?: string; credit: string; platform?: string; by?: string }
   clips?: NonNullable<Brand['clip']>[]
   /** One photograph of the place. See LocalSeed.photo. */
   photo?: { src: string; credit: string; alt: string }

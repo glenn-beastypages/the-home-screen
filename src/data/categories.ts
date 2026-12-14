@@ -115,6 +115,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
      Each fills by type line like the rest. A juice bar can be on Sweets too, a bar
      with a kitchen on Eats; a mobile bar is an Events business, not a Bar/Lounge.
      Youth leaves out dog daycare and kids' menus. */
+  { kind: 'fruits', heading: 'Fruits', about: 'Fruit bowls and fresh fruit shops', wall: wall('juice'), test: /fruit bowls?|açaí bowls?|acai bowls?/i },
   { kind: 'juice', heading: 'Juice', about: 'Juice bars, smoothies and açaí bowls', wall: wall('juice'), test: /\bjuices?\b|smoothie|a[cç]a[ií]\b|cold[- ]pressed/i, not: /juicy/i },
   /* Renamed Bar/Lounge/Pub on 2026-10-23, as Glenn wrote it twice with Powder Keg Pub. The kind
      stays 'bars', so every seat id and the wallpaper carry on; the test already took pubs. */
@@ -197,6 +198,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   /* Glenn, November 2: kennels of any breed; Grande Kennels opens the page. */
   { kind: 'kennels', heading: 'Kennels', about: 'Dog kennels and breeders of every breed', wall: wall('kennels'), test: /\bkennels?\b|\bbreeders?\b/i },
   /* Glenn, November 2: Korean opens with Matzip in Union City. */
+  { kind: 'katsu', heading: 'Katsu', about: 'Crispy cutlets, katsu curry and katsu burgers', wall: wall('korean'), test: /\bkatsu\b/i },
   { kind: 'korean', heading: 'Korean', about: 'Korean restaurants and Korean street food', wall: wall('korean'), test: /korean|kimbap|tteok|bulgogi/i },
   // Glenn, November 4: Lemon Crab, Smack Burgers and Arirang open these pages.
   { kind: 'wings', heading: 'Wings', about: 'Chicken wing shops and restaurants that serve wings', wall: wall('diner'), test: /\bwings\b/i },

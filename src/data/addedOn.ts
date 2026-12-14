@@ -1546,4 +1546,20 @@ export const ADDED_ON: Record<string, string> = {
   'b_teriyakicitygrillpleasanton': '2026-12-10',
   'b_teriyakicitygrillsanlorenzo': '2026-12-10',
   'b_whisperfusion': '2026-12-10',
+  // Batch 156.
+  'b_twinflameoakland': '2026-12-11',
+  'b_yumeekatsucastrovalley': '2026-12-11',
+  'b_foodiekatmusicworld': '2026-12-11',
+  'b_foodiemasudaeats': '2026-12-11',
+
+  'b_foodieeatwithkings': '2026-12-11',
+  'b_pound4poundalameda': '2026-12-11',
+  'b_stereo41walnutcreek': '2026-12-11',
+  'b_dreambowlzbenicia': '2026-12-11',
+  'b_cosechaconcord': '2026-12-11',
+  'b_pizzalinawalnutcreek': '2026-12-12',
+  'b_foodiedjshellheart': '2026-12-11',
+  'b_foodieitsjorfav': '2026-12-11',
+  'b_foodieyuleydasantoss': '2026-12-11',
+  'b_foodiekarensitarica': '2026-12-11',
 }

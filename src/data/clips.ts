@@ -19,6 +19,7 @@ export interface Reel {
   /** One line under the name — what the business is. */
   line: string
   src: string
+  hasAudio?: boolean
   poster?: string
   credit: string
   /** The reviewer's handle when the film is theirs. See apps/BrandClip.tsx. */
@@ -36,7 +37,7 @@ const BUSINESS_REELS: Reel[] = BRANDS.flatMap((b) => [b.clip, ...(b.clips ?? [])
     if (!c?.src || seen.has(c.src)) return []
     seen.add(c.src)
     return [{ brandId: b.id, name: b.name, line: b.cuisine, src: c.src,
-      poster: c.poster, credit: c.credit, by: c.by, href: c.href, logo: b.logo }]
+      hasAudio: c.hasAudio, poster: c.poster, credit: c.credit, by: c.by, href: c.href, logo: b.logo }]
   }))
 
 /*

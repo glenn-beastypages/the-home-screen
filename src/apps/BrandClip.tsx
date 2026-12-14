@@ -31,6 +31,7 @@ import type { Logo } from '../data/brands'
 export interface Clip {
   /** An MP4 on our own origin, supplied by the business. Plays inline. */
   src?: string
+  hasAudio?: boolean
   /** Poster frame for `src`. Also our own file. */
   poster?: string
   /** The original post, when available. Opens out. */
@@ -149,22 +150,24 @@ export function BrandClip({ clip, logo, brand }: { clip: Clip; logo: Logo; brand
             controls={reduced}
             onTimeUpdate={onTime}
           />
-          <button
-            type="button"
-            className="brand-clip-sound"
-            aria-label={sound ? 'Turn the sound off' : 'Turn the sound on'}
-            aria-pressed={sound}
-            onClick={() => {
-              const el = ref.current
-              if (!el) return
-              const next = !sound
-              el.muted = !next
-              setSound(next)
-              if (next) void el.play().catch(() => {})
-            }}
-          >
-            {sound ? 'Sound on' : 'Sound off'}
-          </button>
+          {clip.hasAudio !== false && (
+            <button
+              type="button"
+              className="brand-clip-sound"
+              aria-label={sound ? 'Turn the sound off' : 'Turn the sound on'}
+              aria-pressed={sound}
+              onClick={() => {
+                const el = ref.current
+                if (!el) return
+                const next = !sound
+                el.muted = !next
+                setSound(next)
+                if (next) void el.play().catch(() => {})
+              }}
+            >
+              {sound ? 'Sound on' : 'Sound off'}
+            </button>
+          )}
         </div>
         <figcaption className="brand-clip-credit">
           {link ? (

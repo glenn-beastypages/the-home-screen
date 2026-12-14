@@ -316,16 +316,18 @@ export function VideoApp({ api }: { api: ShellApi }) {
                   two for a like. It sits above the scrim and below the caption and
                   the rail, so their controls still do their own thing.
                 */}
-                <button
-                  className="reel-sound"
-                  onClick={() => tap(r.src)}
-                  aria-pressed={sound}
-                  aria-label={sound ? `Mute ${r.name}` : `Play sound for ${r.name}`}
-                >
-                  <span className="reel-sound-badge" aria-hidden="true">
-                    {sound ? SPEAKER_ON : SPEAKER_OFF}
-                  </span>
-                </button>
+                {r.hasAudio !== false && (
+                  <button
+                    className="reel-sound"
+                    onClick={() => tap(r.src)}
+                    aria-pressed={sound}
+                    aria-label={sound ? `Mute ${r.name}` : `Play sound for ${r.name}`}
+                  >
+                    <span className="reel-sound-badge" aria-hidden="true">
+                      {sound ? SPEAKER_ON : SPEAKER_OFF}
+                    </span>
+                  </button>
+                )}
                 {burst === r.src && (
                   <span className="reel-burst" aria-hidden="true">
                     {HEART(true)}
