@@ -815,6 +815,23 @@
       "asset": "/clips/review-Dgx6YM-BLxu.mp4",
       "poster": "/clips/review-Dgx6YM-BLxu-poster.webp",
       "excerpt": "0s–15s of 15.3s"
+    },
+    {
+      "by": "eatwithtanika",
+      "place": "Slice of Homage Pizza",
+      "brand": "b_sohpizza",
+      "reel": "https://www.instagram.com/reel/De14N2ZJL2J/",
+      "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.",
+      "featuring": [
+        "sliceofhomage"
+      ],
+      "row": 256786,
+      "code": "De14N2ZJL2J",
+      "clip": true,
+      "asset": "/clips/review-De14N2ZJL2J.mp4",
+      "poster": "/clips/review-De14N2ZJL2J-poster.webp",
+      "excerpt": "15s–30s of 199.916s",
+      "mediaSource": "https://www.tiktok.com/@eatwithtanika/video/7699899359097408798"
     }
   ],
   "existing": [
@@ -1258,7 +1275,7 @@
     "Dream Bowlz has an official website at https://dreambowlz.com/. The supplied Clover URL is explicitly labeled for Hercules. Benicia has its own listing and street address.",
     "DJ Shellheart’s performance is a separate creator clip with camera credit to @arianasade.",
     "The Pizzalina pizza-styles collaboration and the restaurant film identify the business. Only the beer-flights review names the Walnut Creek branch.",
-    "Slice of Homage’s original mentions Sunnyvale and San Jose. The link on its listed Sunnyvale page credits both accounts without claiming where it was filmed.",
+    "Slice of Homage’s review references both Sunnyvale and San Jose. Used @eatwithtanika’s same-day TikTok upload after matching the footage to the submitted Instagram thumbnail. Kept the original Instagram link and both account credits.",
     "Cutoff follows message date. Some earlier messages arrived with higher row IDs. All rows since the prior release are recorded."
   ],
   "newCategories": [
@@ -1463,21 +1480,6 @@
     256788,
     256798,
     256801
-  ],
-  "linkedOriginals": [
-    {
-      "by": "eatwithtanika",
-      "place": "Slice of Homage Pizza",
-      "brand": "b_sohpizza",
-      "reel": "https://www.instagram.com/reel/De14N2ZJL2J/",
-      "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.",
-      "featuring": [
-        "sliceofhomage"
-      ],
-      "row": 256786,
-      "code": "De14N2ZJL2J",
-      "disposition": "Linked the verified original. Local source video was unavailable from Instagram."
-    }
   ],
   "maxRowId": 256828
 }
