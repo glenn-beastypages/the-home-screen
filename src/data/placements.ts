@@ -3241,4 +3241,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'bay-area-services-23': 'b_heartyourhome',
   'beasty-services2-35': 'b_heartyourhome',
 
+  'beasty-ayce2-3': 'b_thecats',
+
 }

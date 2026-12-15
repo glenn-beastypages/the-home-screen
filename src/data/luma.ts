@@ -1266,6 +1266,7 @@ export const ICON_LUMA: Record<string, number> = {
   'the-bubble-house': 0.4135,
   'the-burger-spot-co': 0.6239,
   'the-cats': 0.1147,
+  'the-cats-v159': 0.1221,
   'the-company-barber-seal': 0.1535,
   'the-cozy-oven': 0.7746,
   'the-eighth-rule': 0.1188,

@@ -1,0 +1,57 @@
+{
+  "batch": 159,
+  "incomingRows": [
+    256860,
+    256863,
+    256866,
+    256867
+  ],
+  "cutoffRow": 256867,
+  "placements": {
+    "beasty-ayce2-3": "b_thecats"
+  },
+  "posts": [
+    {
+      "by": "bayarea.foodie.adventures",
+      "place": "Gusto Mio Focacceria",
+      "city": "Walnut Creek",
+      "brand": "b_gustomiofocacceria",
+      "reel": "https://www.instagram.com/reel/Dg9IhhVhKfe/",
+      "clip": "creator",
+      "credit": "Focaccia sandwiches and pizza, filmed by @bayarea.foodie.adventures.",
+      "code": "Dg9IhhVhKfe",
+      "asset": "/clips/review-Dg9IhhVhKfe.mp4",
+      "poster": "/clips/review-Dg9IhhVhKfe-poster.webp",
+      "featuring": [],
+      "rangeSeconds": [
+        0,
+        10.195
+      ]
+    }
+  ],
+  "artworkDispositions": [
+    {
+      "brand": "b_thecats",
+      "reference": "IMG_2751.png",
+      "asset": "/icons/the-cats-v159.webp",
+      "source": "https://www.thecatslosgatos.com/wp-content/uploads/2023/04/The-Cats-logo-Black-BG_600.png",
+      "disposition": "The submitted directory screenshot identifies The Cats in Los Gatos. Used its official Restaurant & Bar logo to restore the clipped right cat. Checked the full image and 60px tile."
+    }
+  ],
+  "listings": {
+    "b_thecats": {
+      "name": "The Cats",
+      "site": "https://www.thecatslosgatos.com/",
+      "address": "17533 Santa Cruz Hwy, Los Gatos, CA 95033"
+    },
+    "b_gustomiofocacceria": {
+      "name": "Gusto Mio Focacceria",
+      "site": "https://www.gustomiofocacceria.com/",
+      "address": "1441 Locust St, Walnut Creek, CA 94596"
+    }
+  },
+  "notes": [
+    "The first 24 AYCE seats are occupied. The Cats takes the next open More AYCE seat and retains its Los Gatos, Filipino Food and BBQ placements.",
+    "The Gusto Mio post plays on the existing creator page and Watch. The restaurant links to both the creator and the original reel because its inline review allocation is already full."
+  ]
+}

@@ -4849,9 +4849,9 @@ export const ROSTER_SEED: LocalSeed[] = [
     orderUrl: 'https://www.thekopibar.com/store/23872',
   }),
   /* Los Gatos • Eats */
-  seed('the-cats', 'The Cats', 'The Cats', 'Texas BBQ and Filipino favor', '#000000', {
-    icon: 'the-cats',
-    tagline: 'Texas BBQ and Filipino favorites, with a bar and live music, in Los Gatos',
+  seed('the-cats', 'The Cats', 'The Cats', 'Texas BBQ and Filipino favorites', '#000000', {
+    icon: 'the-cats-v159',
+    tagline: 'All-you-can-eat weekend buffets, a full bar and live music in Los Gatos.',
     site: 'https://www.thecatslosgatos.com/',
     orderUrl: 'https://online.skytab.com/6900ec73ace70df71d640a3a2b221eda',
   }),

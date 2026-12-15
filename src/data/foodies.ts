@@ -3773,6 +3773,7 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "eatwithtanika", "place": "Slice of Homage Pizza", "brand": "b_sohpizza", "reel": "https://www.instagram.com/reel/De14N2ZJL2J/", "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.", "featuring": ["sliceofhomage"], "clip": true},
   {"by": "k.traaaaan", "place": "Lovely's Burgers", "city": "Oakland", "brand": "b_lovelysburgersoakland", "reel": "https://www.instagram.com/reel/Dgihk_pvIpX/", "clip": true, "credit": "Smash burger review by @k.traaaaan at Lovely’s in Oakland."},
   {"by": "bayareafoodz", "place": "Slice of Homage — Downtown San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/Dg8i9pNIrep/", "clip": true, "credit": "A tribute from @bayareafoodz to @sliceofhomage, filmed in downtown San Jose."},
+  {"by": "bayarea.foodie.adventures", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "brand": "b_gustomiofocacceria", "reel": "https://www.instagram.com/reel/Dg9IhhVhKfe/", "clip": "creator", "credit": "Focaccia sandwiches and pizza, filmed by @bayarea.foodie.adventures."},
 
 ]
 

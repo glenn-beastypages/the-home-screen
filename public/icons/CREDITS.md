@@ -914,3 +914,4 @@ Hee Jin’s supplied portrait is held pending permission under her profile’s e
 | `influencer-willwanderforfood-v125.webp` | [Source](https://www.instagram.com/willwanderforfood/), IMG_0966.PNG | Matched Glenn’s portrait to the public Instagram avatar and used the original. Checked at phone tile size. |
 | `little-lucca-south-sf-v125.webp` | [Source](https://www.instagram.com/littleluccadeli/), IMG_0972.png | Official logo, the original square; full lettering inside the tile. |
 | `minnie-bells-sf-v125.webp` | [Source](https://www.instagram.com/minnie_bells/), IMG_0978.png | Official mark, the original square. Checked at phone tile size. |
+| `the-cats-v159.webp` | [The Cats Restaurant & Bar](https://www.thecatslosgatos.com/wp-content/uploads/2023/04/The-Cats-logo-Black-BG_600.png) | Official black version, padded for the phone tile with both cats and the full wordmark visible. |
