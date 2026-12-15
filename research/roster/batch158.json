@@ -1,0 +1,35 @@
+{
+  "batch": 158,
+  "incomingRows": [
+    256840,
+    256841,
+    256842
+  ],
+  "cutoffRow": 256842,
+  "posts": [
+    {
+      "by": "bayareafoodz",
+      "place": "Slice of Homage — Downtown San Jose",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/Dg8i9pNIrep/",
+      "clip": "creator",
+      "credit": "A tribute from @bayareafoodz to @sliceofhomage, filmed in downtown San Jose.",
+      "code": "Dg8i9pNIrep",
+      "brand": "b_foodiebayareafoodz",
+      "asset": "/clips/review-Dg8i9pNIrep.mp4",
+      "poster": "/clips/review-Dg8i9pNIrep-poster.webp",
+      "featuring": [],
+      "rangeSeconds": [
+        0,
+        15
+      ]
+    }
+  ],
+  "placements": {},
+  "artworkDispositions": [],
+  "listings": {},
+  "notes": [
+    "The submitted preview labels the footage Downtown San Jose. The original caption is a tribute to @sliceofhomage. It is indexed on the original creator’s page and Watch without routing the visit to the Sunnyvale storefront.",
+    "The maintenance scheduling message does not request a public announcement or a change to the site."
+  ]
+}

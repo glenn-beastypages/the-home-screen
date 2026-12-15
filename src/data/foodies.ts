@@ -3772,6 +3772,7 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "whatsgooddough", "place": "Pizzalina", "brand": "b_pizzalinawalnutcreek", "reel": "https://www.instagram.com/reel/DgsnE3lunzu/", "credit": "Pizza styles at Pizzalina, posted by @whatsgooddough with @eatpizzalina.", "featuring": ["eatpizzalina"], "clip": true},
   {"by": "eatwithtanika", "place": "Slice of Homage Pizza", "brand": "b_sohpizza", "reel": "https://www.instagram.com/reel/De14N2ZJL2J/", "credit": "Review by @eatwithtanika with @sliceofhomage. The original lists both Sunnyvale and San Jose.", "featuring": ["sliceofhomage"], "clip": true},
   {"by": "k.traaaaan", "place": "Lovely's Burgers", "city": "Oakland", "brand": "b_lovelysburgersoakland", "reel": "https://www.instagram.com/reel/Dgihk_pvIpX/", "clip": true, "credit": "Smash burger review by @k.traaaaan at Lovely’s in Oakland."},
+  {"by": "bayareafoodz", "place": "Slice of Homage — Downtown San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/Dg8i9pNIrep/", "clip": true, "credit": "A tribute from @bayareafoodz to @sliceofhomage, filmed in downtown San Jose."},
 
 ]
 
