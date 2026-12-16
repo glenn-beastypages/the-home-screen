@@ -65,6 +65,38 @@ try {
     await page.waitForFunction(el => el.currentTime > .1 && !el.paused && !el.error,
       await video.elementHandle(), { timeout: 15000 })
   }
+  // Enter through Search before measuring a cold play. Offscreen logos
+  // must not tie up the connection while the selected review is starting.
+  const icons = new Set()
+  const countIcon = (request) => {
+    const path = new URL(request.url()).pathname
+    if (path.startsWith('/icons/')) icons.add(path)
+  }
+  page.on('request', countIcon)
+  await navigate(page, base + '/search')
+  await page.waitForFunction(() => document.querySelector('.app-window')?.style.willChange === 'auto')
+  const businesses = page.locator('.search-body .search-brand')
+  const count = await businesses.count()
+  assert(count > 100, 'Full directory is available')
+  await businesses.first().locator('svg[width="44"]').waitFor()
+  assert(icons.size < count / 2, 'Search must defer offscreen logo requests')
+  page.off('request', countIcon)
+  const last = businesses.last()
+  await last.scrollIntoViewIfNeeded()
+  await last.locator('svg[width="44"]').waitFor()
+  const search = page.getByPlaceholder('Dishes, businesses, categories, cities')
+  await search.fill('@rainaiscrazy')
+  const creator = businesses.filter({ hasText: 'Raina Huang' })
+  await creator.click()
+  await page.getByRole('heading', { name: 'Raina Huang', exact: true }).waitFor()
+  await page.waitForFunction(() => document.querySelector('.app-window')?.style.willChange === 'auto')
+  const mikiya = page.locator('.foodie-review').filter({ hasText: 'Mikiya Wagyu Shabu House' })
+  await mikiya.locator('.foodie-review-head').click()
+  const clip = mikiya.locator('video')
+  await clip.scrollIntoViewIfNeeded()
+  await nativePlay(clip)
+  console.log('Played a review from Search', icons.size, 'initial icons for', count, 'rows')
+
   for (const brand of ['b_noodledynasty', 'b_calialley', 'b_foodiephoebe8food']) {
     await navigate(page, base + '/?b=' + brand)
     await page.locator('.brand-hero').first().waitFor()

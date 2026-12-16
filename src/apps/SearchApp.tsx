@@ -75,6 +75,34 @@ interface Hit {
   flagged: boolean
 }
 
+// SVG image elements start fetching even far below the fold. Keep the full
+// directory searchable without queuing every logo ahead of the selected clip.
+const pendingLogos = new WeakMap<Element, () => void>()
+const logoObserver = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver((entries) => {
+  for (const entry of entries) {
+    if (entry.isIntersecting) pendingLogos.get(entry.target)?.()
+  }
+}, { rootMargin: '200px 0px' })
+
+function SearchLogo({ logo, size }: { logo: Hit['logo']; size: number }) {
+  const placeholder = useRef<HTMLSpanElement>(null)
+  const [visible, setVisible] = useState(false)
+  useEffect(() => {
+    const node = placeholder.current
+    if (!node || !logoObserver || visible) return
+    pendingLogos.set(node, () => setVisible(true))
+    logoObserver.observe(node)
+    return () => {
+      logoObserver.unobserve(node)
+      pendingLogos.delete(node)
+    }
+  }, [visible])
+
+  return visible || !logoObserver
+    ? <BrandLogo logo={logo} size={size} />
+    : <span ref={placeholder} aria-hidden="true" style={{ width: size, height: size, flex: '0 0 auto' }} />
+}
+
 export function SearchApp({ api }: { api: ShellApi }) {
   /*
     Focus AFTER the launch animation, not on mount.
@@ -320,7 +348,7 @@ export function SearchApp({ api }: { api: ShellApi }) {
                   api.openApp(b.id)
                 }}
               >
-                <BrandLogo logo={b.logo} size={44} />
+                <SearchLogo logo={b.logo} size={44} />
                 <span>
                   <strong>{b.name}</strong>
                   <em>
@@ -375,7 +403,7 @@ export function SearchApp({ api }: { api: ShellApi }) {
                       api.openApp(b.id)
                     }}
                   >
-                    <BrandLogo logo={b.logo} size={44} />
+                    <SearchLogo logo={b.logo} size={44} />
                     <span>
                       <strong>{b.name}</strong>
                       {/* The idle "All kitchens" list below appends this and the
@@ -413,7 +441,7 @@ export function SearchApp({ api }: { api: ShellApi }) {
                       api.openApp(h.brandId)
                     }}
                   >
-                    <BrandLogo logo={h.logo} size={36} />
+                    <SearchLogo logo={h.logo} size={36} />
                     <span className="search-item-text">
                       <strong>{h.itemName}</strong>
                       <em>{h.brandName}</em>
