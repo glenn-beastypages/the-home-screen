@@ -127,10 +127,12 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "icon": "influencer-hungry4munchies-v122"
   },
   {
-    "handle": "daeatzwitbri",
-    "icon": "foodie-daeatzwitbri-v85",
-    "name": "@daeatzwitbri",
-    "label": "daeatzwitbri"
+    "handle": "rainaiscrazy",
+    "name": "Raina Huang",
+    "label": "Raina Huang",
+    "instagram": "rainaiscrazy",
+    "cuisine": "Food reviewer and competitive eater",
+    "icon": "foodie-rainaiscrazy-v160"
   },
   {
     "handle": "eatwithsie",
@@ -200,7 +202,12 @@ const TOP_FOODIE_PAGES: FoodiePage[] = [
     "label": "drooling.bae",
     "icon": "foodie-drooling-bae-v98"
   },
-  {"handle": "love_me_some_mimi", "name": "Love Me Some Mimi", "label": "Love Me Some Mimi", "icon": "foodie-love-me-some-mimi-v148"}
+  {
+    "handle": "daeatzwitbri",
+    "icon": "foodie-daeatzwitbri-v85",
+    "name": "@daeatzwitbri",
+    "label": "daeatzwitbri"
+  }
 ]
 
 /** Everyone else remains reachable on the yellow More foodies sheets. */
@@ -2294,6 +2301,7 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "djshellheart", "name": "DJ Shellheart", "label": "DJ Shellheart", "instagram": "djshellheart", "icon": "foodie-djshellheart-v156", "cuisine": "DJ and food creator"},
   {"handle": "yuleydasantoss", "name": "Yuleyda Santos", "label": "Yuleyda Santos", "instagram": "yuleydasantoss", "icon": "foodie-yuleydasantoss-v156"},
   {"handle": "karensitarica_", "name": "Karensita", "label": "Karensita", "instagram": "karensitarica_", "icon": "foodie-karensitarica-v156"},
+  {"handle": "love_me_some_mimi", "name": "Love Me Some Mimi", "label": "Love Me Some Mimi", "icon": "foodie-love-me-some-mimi-v148"},
 
 ]
 
@@ -3774,6 +3782,7 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "k.traaaaan", "place": "Lovely's Burgers", "city": "Oakland", "brand": "b_lovelysburgersoakland", "reel": "https://www.instagram.com/reel/Dgihk_pvIpX/", "clip": true, "credit": "Smash burger review by @k.traaaaan at Lovely’s in Oakland."},
   {"by": "bayareafoodz", "place": "Slice of Homage — Downtown San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/Dg8i9pNIrep/", "clip": true, "credit": "A tribute from @bayareafoodz to @sliceofhomage, filmed in downtown San Jose."},
   {"by": "bayarea.foodie.adventures", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "brand": "b_gustomiofocacceria", "reel": "https://www.instagram.com/reel/Dg9IhhVhKfe/", "clip": "creator", "credit": "Focaccia sandwiches and pizza, filmed by @bayarea.foodie.adventures."},
+  {"by": "rainaiscrazy", "place": "Mikiya Wagyu Shabu House", "city": "Irvine", "reel": "https://www.instagram.com/reel/Dg9PjzPh3jB/", "clip": true, "credit": "@rainaiscrazy at @mikiya_irvine with @simplyzooted, @danvsworld_, @mikiya.official and @bunswithbenefits.", "featuring": ["mikiya_irvine", "simplyzooted", "danvsworld_", "mikiya.official", "bunswithbenefits"]},
 
 ]
 

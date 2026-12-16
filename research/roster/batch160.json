@@ -1,0 +1,84 @@
+{
+  "batch": 160,
+  "incomingRows": [
+    256893,
+    256894,
+    256895,
+    256896
+  ],
+  "cutoffRow": 256900,
+  "creatorTags": {
+    "rainaiscrazy": "Foodie Heavy Hitter"
+  },
+  "placements": {
+    "beasty-foodies-11": "b_foodierainaiscrazy",
+    "beasty-foodies-23": "b_foodiedaeatzwitbri",
+    "beasty-foodies2-490": "b_foodielovemesomemimi"
+  },
+  "posts": [
+    {
+      "by": "rainaiscrazy",
+      "place": "Mikiya Wagyu Shabu House",
+      "city": "Irvine",
+      "reel": "https://www.instagram.com/reel/Dg9PjzPh3jB/",
+      "clip": "creator",
+      "credit": "@rainaiscrazy at @mikiya_irvine with @simplyzooted, @danvsworld_, @mikiya.official and @bunswithbenefits.",
+      "featuring": [
+        "mikiya_irvine",
+        "simplyzooted",
+        "danvsworld_",
+        "mikiya.official",
+        "bunswithbenefits"
+      ],
+      "code": "Dg9PjzPh3jB",
+      "postingAccount": "rainaiscrazy",
+      "brand": "b_foodierainaiscrazy",
+      "asset": "/clips/review-Dg9PjzPh3jB.mp4",
+      "poster": "/clips/review-Dg9PjzPh3jB-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ]
+    }
+  ],
+  "artworkDispositions": [
+    {
+      "brand": "b_foodierainaiscrazy",
+      "reference": "IMG_2770.PNG",
+      "asset": "/icons/foodie-rainaiscrazy-v160.webp",
+      "source": "https://www.instagram.com/rainaiscrazy/",
+      "disposition": "Matched the Instagram avatar to the supplied portrait. Used the sharper center from Glenn’s photo and the full square avatar at the edges. Checked at 640px and 60px."
+    },
+    {
+      "brand": "b_mikiyasantaclara",
+      "reference": "IMG_2771.png",
+      "asset": "/icons/mikiya-v160.webp",
+      "source": "https://mikiyaofficial.com/logo.svg",
+      "disposition": "The current official gold logo matches the restaurant profile. Fitted the full English and Chinese lettering to the black tile and checked at 640px and 60px."
+    },
+    {
+      "brand": "b_mikiyasanmateo",
+      "reference": "IMG_2771.png",
+      "asset": "/icons/mikiya-v160.webp",
+      "source": "https://mikiyaofficial.com/logo.svg",
+      "disposition": "The current official gold logo matches the restaurant profile. Fitted the full English and Chinese lettering to the black tile and checked at 640px and 60px."
+    }
+  ],
+  "listings": {
+    "b_mikiyasantaclara": {
+      "name": "Mikiya Wagyu Shabu House",
+      "site": "https://mikiyaofficial.com/santa-clara",
+      "address": "3590 Homestead Rd, Santa Clara, CA 95051"
+    },
+    "b_mikiyasanmateo": {
+      "name": "Mikiya Wagyu Shabu House",
+      "site": "https://mikiyaofficial.com/san-mateo",
+      "address": "68 Hillsdale Mall, San Mateo, CA 94403"
+    }
+  },
+  "notes": [
+    "The first 24 Influencers spots were filled. Raina takes the last spot visible on a three-row phone. @daeatzwitbri stays in the top 24 and @love_me_some_mimi moves to the next free spot in More influencers. Both keep their profiles and reviews.",
+    "The on-screen location and coauthor @mikiya_irvine identify Mikiya Irvine (https://mikiyaofficial.com/irvine). The video opens Raina’s page in Watch. Neither Bay Area branch inherits the Irvine visit.",
+    "The Instagram post lists @rainaiscrazy as the publisher and the five accounts in featuring as collaborators."
+  ]
+}

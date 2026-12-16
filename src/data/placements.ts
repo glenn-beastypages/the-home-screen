@@ -2269,7 +2269,8 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies-8': 'b_foodiefoodandsachi',
   'beasty-foodies-9': 'b_foodiegrubwitmike',
   'beasty-foodies-10': 'b_foodiehungry4munchies',
-  'beasty-foodies-11': 'b_foodiedaeatzwitbri',
+  // Slot 12 stays on the first screen even when a phone fits only three rows.
+  'beasty-foodies-11': 'b_foodierainaiscrazy',
   'beasty-foodies-12': 'b_foodieeatwithsie',
   'beasty-foodies-13': 'b_foodiebayareafooddreamz',
   'beasty-foodies-14': 'b_foodiethesnacksensei',
@@ -2281,6 +2282,7 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies-20': 'b_foodietrinhdoesthings',
   'beasty-foodies-21': 'b_foodiesmackinfood',
   'beasty-foodies-22': 'b_foodiedroolingbae',
+  'beasty-foodies-23': 'b_foodiedaeatzwitbri',
   // Batch 108 — add Ice Cream seats and the new Foodie; every prior seat retained.
   'beasty-sweets-16': 'b_scoopnchill', // Preserve its original automatic Sweets seat alongside Ice Cream.
   'beasty-icecream-1': 'b_scoopnchill',
@@ -3065,7 +3067,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-mediterranean-1': 'b_gustobaracouscous',
 
   // Batch 148.
-  'beasty-foodies-23': 'b_foodielovemesomemimi',
   'beasty-foodies2-428': 'b_foodieieatbayarea',
   'beasty-foodies2-429': 'b_foodie0palhaven',
   'beasty-foodies2-430': 'b_foodietiiipppseats',
@@ -3242,5 +3243,6 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-services2-35': 'b_heartyourhome',
 
   'beasty-ayce2-3': 'b_thecats',
+  'beasty-foodies2-490': 'b_foodielovemesomemimi',
 
 }

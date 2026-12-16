@@ -980,6 +980,8 @@ export const ICON_LUMA: Record<string, number> = {
   'midnight-theories': 0.0995,
   'mikes-pastry-shop': 0.1654,
   'mikiya-v112': 0.0339,
+  'mikiya-v160': 0.0075,
+  'foodie-rainaiscrazy-v160': 0.3538,
   'mile-limit-berkeley': 0.3807,
   'milk-cloud-bakery': 0.6838,
   'mimis-chocolates': 0.0218,

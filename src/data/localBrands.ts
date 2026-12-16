@@ -87666,7 +87666,7 @@ export const LOCAL_SEED: LocalSeed[] = [
   "tagline": "Wagyu shabu-shabu · Santa Clara",
   "category": "Hot Pot",
   "color": "#111111",
-  "icon": "mikiya-v112",
+  "icon": "mikiya-v160",
   "prep": 0,
   "items": [],
   "sections": [
@@ -87706,7 +87706,7 @@ export const LOCAL_SEED: LocalSeed[] = [
       ]
     }
   ],
-  "site": "https://mikiyashabu.com/project/santa-clara-ca/",
+  "site": "https://mikiyaofficial.com/santa-clara",
   "address": "3590 Homestead Rd, Santa Clara, CA 95051",
   "phone": "(747) 666-1394",
   "hours": "Sun–Thu 11:30am–10pm; Fri–Sat 11:30am–11pm",
@@ -87741,7 +87741,7 @@ export const LOCAL_SEED: LocalSeed[] = [
         },
         {
           "label": "Official location information",
-          "href": "https://mikiyashabu.com/project/santa-clara-ca/"
+          "href": "https://mikiyaofficial.com/santa-clara"
         }
       ]
     }
@@ -87763,7 +87763,7 @@ export const LOCAL_SEED: LocalSeed[] = [
   "tagline": "Wagyu shabu-shabu · San Mateo",
   "category": "Hot Pot",
   "color": "#111111",
-  "icon": "mikiya-v112",
+  "icon": "mikiya-v160",
   "prep": 0,
   "items": [],
   "sections": [
@@ -87803,7 +87803,7 @@ export const LOCAL_SEED: LocalSeed[] = [
       ]
     }
   ],
-  "site": "https://mikiyashabu.com/project/san-mateo-ca/",
+  "site": "https://mikiyaofficial.com/san-mateo",
   "address": "68 Hillsdale Mall, San Mateo, CA 94403",
   "phone": "(747) 286-7071",
   "hours": "Mon–Thu 11:30am–10pm; Fri 11:30am–11pm; Sat 11am–11pm; Sun 11am–10pm",
@@ -87838,7 +87838,7 @@ export const LOCAL_SEED: LocalSeed[] = [
         },
         {
           "label": "Official location information",
-          "href": "https://mikiyashabu.com/project/san-mateo-ca/"
+          "href": "https://mikiyaofficial.com/san-mateo"
         }
       ]
     }

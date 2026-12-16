@@ -915,3 +915,5 @@ Hee Jin’s supplied portrait is held pending permission under her profile’s e
 | `little-lucca-south-sf-v125.webp` | [Source](https://www.instagram.com/littleluccadeli/), IMG_0972.png | Official logo, the original square; full lettering inside the tile. |
 | `minnie-bells-sf-v125.webp` | [Source](https://www.instagram.com/minnie_bells/), IMG_0978.png | Official mark, the original square. Checked at phone tile size. |
 | `the-cats-v159.webp` | [The Cats Restaurant & Bar](https://www.thecatslosgatos.com/wp-content/uploads/2023/04/The-Cats-logo-Black-BG_600.png) | Official black version, padded for the phone tile with both cats and the full wordmark visible. |
+| `foodie-rainaiscrazy-v160.webp` | [Raina Huang](https://www.instagram.com/rainaiscrazy/), IMG_2770.PNG | Used the larger portrait from Glenn’s screenshot and the same official square profile picture for the corners. |
+| `mikiya-v160.webp` | [Mikiya](https://mikiyaofficial.com/logo.svg), IMG_2771.png | Current gold wordmark on black, fitted for Santa Clara and San Mateo. |
