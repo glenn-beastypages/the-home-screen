@@ -26,6 +26,22 @@ export type BrandPanel = {
   links?: { label: string; href: string }[]
 }
 
+export interface MemberOffers {
+  welcome?: string
+  loyalty?: string
+  mock?: boolean
+  /** Use the purple ribbon and Biggies Pass heading for this loyalty offer. */
+  biggiesPass?: true
+  /**
+   * Who the welcome offer is a collaboration between, printed in red beside
+   * the words "Welcome offer" — his markup of 2026-09-19 on Jojo's page,
+   * "Jojo's HC x @TheSnackSensei", and his note for The Yard, "from The
+   * Yard x @TheSnackSensei".
+   */
+  collab?: string
+  proposedSponsor?: string
+}
+
 export interface LocalSeed {
   slug: string
   name: string
@@ -186,7 +202,7 @@ export interface LocalSeed {
    * name, and a mockup that looks identical to an agreed one is how a customer
    * ends up asking a counter to honour something nobody promised.
    */
-  offers?: { welcome?: string; loyalty?: string; mock?: boolean; collab?: string; proposedSponsor?: string }
+  offers?: MemberOffers
   /**
    * Priced work that is QUOTED, not bought. Suppresses add-to-cart everywhere.
    * The string explains how to actually start.
@@ -101230,7 +101246,32 @@ export const LOCAL_SEED: LocalSeed[] = [
   {"slug": "busy-lizzys-baked-goods", "name": "Busy Lizzy’s Baked Goods", "label": "Busy Lizzy’s", "cuisine": "Cookies and baked sweets", "category": "Bakery", "tagline": "Cookies, bars and other scratch-made sweets in downtown Burlingame.", "color": "#f5f1e7", "icon": "busy-lizzys-baked-goods-v154", "prep": 0, "address": "1231 Burlingame Ave, Burlingame, CA 94010", "site": "https://busylizzysbakedgoods.com/", "siteCta": "Shop baked goods", "contactOnly": "Cookies, bars and other scratch-made sweets in downtown Burlingame.", "items": [], "phone": "(650) 389-7602", "instagram": "busylizzysbakedgoods"},
   {"slug": "whisper-fusion", "name": "Whisper", "label": "Whisper", "cuisine": "Korean fusion brunch", "category": "Korean", "tagline": "Korean-inspired brunch and dinner, with mango pancakes and gochujang fried chicken.", "color": "#f5f1e7", "icon": "whisper-fusion-v154", "prep": 0, "address": "310 Baldwin Ave, San Mateo, CA 94401", "site": "https://whisperfusion.com/#menu", "siteCta": "See the menu", "contactOnly": "Korean-inspired brunch and dinner, with mango pancakes and gochujang fried chicken.", "items": [], "phone": "(650) 727-3799", "instagram": "whisper.sanmateo"},
   {"slug": "gamsa-sushi", "name": "Gamsa Sushi", "label": "Gamsa Sushi", "cuisine": "Sushi and omakase", "category": "Sushi", "tagline": "An omakase counter and à la carte sushi in Rockridge.", "color": "#161512", "icon": "gamsa-sushi-v154", "prep": 0, "address": "5415 College Ave, Oakland, CA 94618", "site": "https://gamsasushi.com/", "siteCta": "See the menus and reservations", "contactOnly": "An omakase counter and à la carte sushi in Rockridge.", "items": [], "phone": "(510) 817-4046", "instagram": "gamsasushi"},
-  {"slug": "chars-hot-dogs", "name": "Char’s Hot Dogs", "label": "Char’s", "cuisine": "Hot dogs and hamburgers", "category": "Burgers/Hot Dogs", "tagline": "A downtown Benicia counter for hot dogs and hamburgers.", "color": "#f5f1e7", "icon": "chars-hot-dogs-v154", "prep": 0, "address": "131 First St, Ste A, Benicia, CA 94510", "site": "https://chars-hotdogs.com/", "siteCta": "Order from Char’s", "contactOnly": "A downtown Benicia counter for hot dogs and hamburgers.", "items": [], "phone": "(707) 745-4476", "instagram": "hotdogsfromchars", "orderUrl": "https://order.spoton.com/so-chars-hot-dogs-18460/benicia-ca/65fca40b0fb631003f7fc6de"},
+  {
+    "slug": "chars-hot-dogs",
+    "name": "Char’s Hot Dogs",
+    "label": "Char’s",
+    "cuisine": "Hot dogs and hamburgers",
+    "category": "Burgers/Hot Dogs",
+    "tagline": "A downtown Benicia counter for hot dogs and hamburgers.",
+    "color": "#f5f1e7",
+    "icon": "chars-hot-dogs-v154",
+    "prep": 0,
+    "address": "131 First St, Ste A, Benicia, CA 94510",
+    "site": "https://chars-hotdogs.com/",
+    "siteCta": "Order from Char’s",
+    "contactOnly": "A downtown Benicia counter for hot dogs and hamburgers.",
+    "items": [],
+    "phone": "(707) 745-4476",
+    "instagram": "hotdogsfromchars",
+    "orderUrl": "https://order.spoton.com/so-chars-hot-dogs-18460/benicia-ca/65fca40b0fb631003f7fc6de",
+    "offers": {
+      "mock": true,
+      "collab": "Char’s Hot Dogs × @eatwithsie",
+      "welcome": "Get 20% off a meal of $30 or more.",
+      "loyalty": "Get a small fountain drink with your meal.",
+      "biggiesPass": true
+    }
+  },
   {"slug": "boondoggies", "name": "Boondoggies", "label": "Boondoggies", "cuisine": "Hot dogs and loaded fries", "category": "Burgers/Hot Dogs", "tagline": "Casper’s hot dogs and loaded sides in downtown Brentwood.", "color": "#f5f1e7", "icon": "boondoggies-v154", "prep": 0, "address": "729 First St, Ste C, Brentwood, CA 94513", "site": "https://www.boondoggies.com/", "siteCta": "See menus and event info", "contactOnly": "Casper’s hot dogs and loaded sides in downtown Brentwood.", "items": [], "phone": "(925) 684-7825", "instagram": "therealboondoggies"},
   {"slug": "noriega-cafe", "name": "Noriega Cafe", "label": "Noriega Cafe", "cuisine": "Chinese and Asian comfort food", "category": "Chinese", "tagline": "Noodle soups, baked rice and desserts on Noriega Street.", "color": "#f5f1e7", "icon": "noriega-cafe-v154", "prep": 0, "address": "1245 Noriega St, San Francisco, CA 94122", "site": "https://www.noriegacafe.com/", "siteCta": "See the menu", "contactOnly": "Noodle soups, baked rice and desserts on Noriega Street.", "items": [], "phone": "(415) 702-6218", "instagram": "noriegacafesf"},
   {"slug": "pints-of-joy-sunnyvale", "name": "Pints of Joy", "label": "Pints of Joy", "cuisine": "Eggless ice cream", "category": "Ice Cream", "tagline": "Small-batch scoops, flights and pints.", "color": "#ae3623", "icon": "pints-of-joy-v154", "prep": 0, "address": "717 E El Camino Real, Ste 6, Sunnyvale, CA 94087", "site": "https://pintsofjoy.com/pages/sunnyvale", "siteCta": "See Sunnyvale location details", "contactOnly": "Small-batch scoops, flights and pints.", "items": [], "phone": "(408) 472-7403", "instagram": "pintsofjoyicecream", "panels": [{"head": "Other locations", "links": [{"label": "Fremont", "href": "/?b=b_pintsofjoyfremont"}, {"label": "Palo Alto", "href": "/?b=b_pintsofjoypaloalto"}]}]},

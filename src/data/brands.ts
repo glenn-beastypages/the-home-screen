@@ -1,6 +1,6 @@
 import type { GlyphName } from './glyphs'
 import { LOCAL_SEED } from './localBrands'
-import type { BrandPanel } from './localBrands'
+import type { BrandPanel, MemberOffers } from './localBrands'
 import { ROSTER_SEED } from './roster'
 import { FOODIE_SEED } from './foodies'
 import { withFill } from './onlineFills'
@@ -194,19 +194,7 @@ export interface Brand {
   /** Published contact address, where the business publishes one. */
   email?: string
   /** What this business gives BEASTY members. See the Seed note. */
-  offers?: {
-    welcome?: string
-    loyalty?: string
-    mock?: boolean
-    /**
-     * Who the welcome offer is a collaboration between, printed in red beside
-     * the words "Welcome offer" — his markup of 2026-09-19 on Jojo's page,
-     * "Jojo's HC x @TheSnackSensei", and his note for The Yard, "from The
-     * Yard x @TheSnackSensei".
-     */
-    collab?: string
-    proposedSponsor?: string
-  }
+  offers?: MemberOffers
   /**
    * Line above the menu. Every partner carries one: the list is a curated
    * selection, not their full menu, and the customer should be told that
@@ -438,19 +426,7 @@ interface Seed {
    * commitment, so both stay empty until that business has actually agreed one
    * — an offer printed on a partner's page is a promise made in their name.
    */
-  offers?: {
-    welcome?: string
-    loyalty?: string
-    mock?: boolean
-    /**
-     * Who the welcome offer is a collaboration between, printed in red beside
-     * the words "Welcome offer" — his markup of 2026-09-19 on Jojo's page,
-     * "Jojo's HC x @TheSnackSensei", and his note for The Yard, "from The
-     * Yard x @TheSnackSensei".
-     */
-    collab?: string
-    proposedSponsor?: string
-  }
+  offers?: MemberOffers
   groups?: ServiceGroup[]
   /**
    * Priced work that is QUOTED, not bought. Suppresses add-to-cart everywhere:

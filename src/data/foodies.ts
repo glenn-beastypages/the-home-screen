@@ -854,7 +854,9 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {
     "handle": "jetsetjanine",
     "name": "@jetsetjanine",
-    "label": "jetsetjanine"
+    "label": "jetsetjanine",
+    "instagram": "jetsetjanine",
+    "icon": "foodie-jetsetjanine-v161"
   },
   {
     "handle": "kvbitesandgo",
@@ -3783,6 +3785,7 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "bayareafoodz", "place": "Slice of Homage — Downtown San Jose", "city": "San Jose", "reel": "https://www.instagram.com/reel/Dg8i9pNIrep/", "clip": true, "credit": "A tribute from @bayareafoodz to @sliceofhomage, filmed in downtown San Jose."},
   {"by": "bayarea.foodie.adventures", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "brand": "b_gustomiofocacceria", "reel": "https://www.instagram.com/reel/Dg9IhhVhKfe/", "clip": "creator", "credit": "Focaccia sandwiches and pizza, filmed by @bayarea.foodie.adventures."},
   {"by": "rainaiscrazy", "place": "Mikiya Wagyu Shabu House", "city": "Irvine", "reel": "https://www.instagram.com/reel/Dg9PjzPh3jB/", "clip": true, "credit": "@rainaiscrazy at @mikiya_irvine with @simplyzooted, @danvsworld_, @mikiya.official and @bunswithbenefits.", "featuring": ["mikiya_irvine", "simplyzooted", "danvsworld_", "mikiya.official", "bunswithbenefits"]},
+  {"by": "jetsetjanine", "place": "Wagyu Factory", "city": "Oakland", "brand": "b_wagyufactoryoakland", "reel": "https://www.instagram.com/reel/DhBW9q9B_Wy/", "clip": "creator", "credit": "Hosted visit to Wagyu Factory in Oakland by @jetsetjanine in collaboration with @wagyu.factory.", "featuring": ["wagyu.factory"]},
 
 ]
 

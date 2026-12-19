@@ -917,3 +917,4 @@ Hee Jin’s supplied portrait is held pending permission under her profile’s e
 | `the-cats-v159.webp` | [The Cats Restaurant & Bar](https://www.thecatslosgatos.com/wp-content/uploads/2023/04/The-Cats-logo-Black-BG_600.png) | Official black version, padded for the phone tile with both cats and the full wordmark visible. |
 | `foodie-rainaiscrazy-v160.webp` | [Raina Huang](https://www.instagram.com/rainaiscrazy/), IMG_2770.PNG | Used the larger portrait from Glenn’s screenshot and the same official square profile picture for the corners. |
 | `mikiya-v160.webp` | [Mikiya](https://mikiyaofficial.com/logo.svg), IMG_2771.png | Current gold wordmark on black, fitted for Santa Clara and San Mateo. |
+| `foodie-jetsetjanine-v161.webp` | [Janine Lee (@jetsetjanine)](https://www.instagram.com/jetsetjanine/) | Full square profile photograph, no screenshot controls. Checked at the original 150 px and at 60 px. |

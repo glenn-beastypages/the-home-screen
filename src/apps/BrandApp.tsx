@@ -18,11 +18,20 @@ import { isFavorite, toggleFavorite } from '../lib/favorites'
 import { EMPTY_SIGNALS, formatCount, readSignals, sendSignal } from '../lib/signals'
 import type { SignalKind, Signals } from '../lib/signals'
 import type { MenuItem } from '../data/brands'
-import type { BrandPanel } from '../data/localBrands'
+import type { BrandPanel, MemberOffers } from '../data/localBrands'
 import { money, useCart } from '../store/cart'
 import type { ShellApi } from '../ios/Device'
 
-import { Gem } from './MembersApp'
+import { Gem, Ribbon } from './MembersApp'
+
+// Opt-in examples belong only to the linked page. Never add these terms to the
+// catalogue used by membership counts, the member card or redemption.
+const EXAMPLE_OFFERS: MemberOffers = {
+  mock: true,
+  welcome: '25% off your purchase.',
+  loyalty: '10% off your purchase.',
+  biggiesPass: true,
+}
 
 /** One restaurant's menu — the screen an icon tap actually lands on. */
 /**
@@ -172,6 +181,10 @@ export function BrandApp({ brandId, api }: { brandId: string; api: ShellApi }) {
   const tier = brand.tier ?? 3
   /* The creator whose BEASTY page this is, when it is a foodie's. */
   const foodie = foodieOfBrand(brand.id)
+  const query = new URLSearchParams(window.location.search)
+  const showExample = tier >= 2 && !foodie && !brand.offers && !brand.perk &&
+    query.get('b') === brand.id && query.get('offers') === 'example'
+  const offers = showExample ? EXAMPLE_OFFERS : brand.offers
   const businessReviews = foodie ? [] : reviewsOf(brand.id)
   /* Keep the current film and choose a fallback only from videos visitors can play. */
   const existingFilm = tier >= 3 && brand.clip?.src ? brand.clip : undefined
@@ -407,7 +420,7 @@ export function BrandApp({ brandId, api }: { brandId: string; api: ShellApi }) {
               <button
                 className="brand-share"
                 onClick={async () => {
-                  const url = `${location.origin}/?b=${encodeURIComponent(brand.id)}`
+                  const url = `${location.origin}/?b=${encodeURIComponent(brand.id)}${showExample ? '&offers=example' : ''}`
                   /* Counted before the sheet opens: iOS never tells the page
                      whether somebody actually sent it, so the honest thing to
                      count is the intent, once per person. */
@@ -801,8 +814,8 @@ export function BrandApp({ brandId, api }: { brandId: string; api: ShellApi }) {
 
             That is what the membership is sold on, so it goes first.
           */}
-          {tier >= 2 && (brand.offers?.welcome || brand.offers?.loyalty) && (
-            <div className={`brand-offers${brand.offers.mock ? ' is-mock' : ''}`}>
+          {tier >= 2 && (offers?.welcome || offers?.loyalty) && (
+            <div className={`brand-offers${offers.mock ? ' is-mock' : ''}`}>
               {/*
                 A mockup says so, at the top, before the terms it is mocking.
 
@@ -813,46 +826,46 @@ export function BrandApp({ brandId, api }: { brandId: string; api: ShellApi }) {
                 the label is the first thing in the block rather than a footnote
                 under it.
               */}
-              {brand.offers.mock && (
+              {offers.mock && (
                 <p className="brand-offer-mock">
-                  Example only — {brand.name} has not agreed these.
+                  Example only · These offers can’t be redeemed.
                 </p>
               )}
-              {brand.offers.welcome && (
+              {offers.welcome && (
                 <div className="brand-offer">
                   <span className="brand-offer-head">
                     <Gem size={15} />
                     <span className="brand-offer-title">Welcome offer</span>
                     {/* "Jojo's HC x @TheSnackSensei" — in red, where his
                         markup put it. */}
-                    {brand.offers.collab && (
-                      <span className="brand-offer-collab">{brand.offers.collab}</span>
+                    {offers.collab && (
+                      <span className="brand-offer-collab">{offers.collab}</span>
                     )}
-                    {brand.offers.proposedSponsor && (
-                      <span className="brand-offer-sponsor">× {brand.offers.proposedSponsor}</span>
+                    {offers.proposedSponsor && (
+                      <span className="brand-offer-sponsor">× {offers.proposedSponsor}</span>
                     )}
                   </span>
-                  <span className="brand-offer-body">{brand.offers.welcome}</span>
-                  <span className="brand-offer-when">First visit, once.</span>
+                  <span className="brand-offer-body">{offers.welcome}</span>
+                  <span className="brand-offer-when">First visit only.</span>
                 </div>
               )}
-              {brand.offers.loyalty && (
+              {offers.loyalty && (
                 <div className="brand-offer">
                   <span className="brand-offer-head">
-                    <Gem size={15} />
-                    <span className="brand-offer-title">Loyalty offer</span>
-                    {brand.offers.proposedSponsor && (
-                      <span className="brand-offer-sponsor">× {brand.offers.proposedSponsor}</span>
+                    {offers.biggiesPass ? <Ribbon size={17} /> : <Gem size={15} />}
+                    <span className="brand-offer-title">{offers.biggiesPass ? 'Biggies Pass offer' : 'Loyalty offer'}</span>
+                    {offers.proposedSponsor && (
+                      <span className="brand-offer-sponsor">× {offers.proposedSponsor}</span>
                     )}
                   </span>
-                  <span className="brand-offer-body">{brand.offers.loyalty}</span>
+                  <span className="brand-offer-body">{offers.loyalty}</span>
                   <span className="brand-offer-when">
-                    Active BEASTY members only, every visit.
+                    {showExample ? 'Members only, starting on your second visit.' : 'Every visit with an active membership.'}
                   </span>
                 </div>
               )}
-              {brand.offers.proposedSponsor && <p className="brand-offer-when">Proposed sponsorship</p>}
-              {!brand.offers.mock && (
+              {offers.proposedSponsor && <p className="brand-offer-when">Proposed sponsorship</p>}
+              {!offers.mock && (
                 <button className="brand-offer-cta" onClick={() => api.openApp('sys.members')}>
                   About BEASTY members
                 </button>

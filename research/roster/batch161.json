@@ -1,0 +1,100 @@
+{
+  "batch": 161,
+  "incomingRows": [
+    256988,
+    256989,
+    256991,
+    256992,
+    257013,
+    257014
+  ],
+  "cutoffRow": 257015,
+  "placements": {},
+  "offers": {
+    "b_charshotdogs": {
+      "mock": true,
+      "collab": "Char’s Hot Dogs × @eatwithsie",
+      "welcome": "Get 20% off a meal of $30 or more.",
+      "loyalty": "Get a small fountain drink with your meal.",
+      "biggiesPass": true,
+      "reference": "IMG_2801.PNG",
+      "city": "Benicia"
+    }
+  },
+  "genericOfferPreview": "Append &offers=example to a shared business URL for a sample 25% welcome and 10% return offer. Existing offers, perks, creators and free listings are excluded.",
+  "posts": [
+    {
+      "by": "jetsetjanine",
+      "place": "Wagyu Factory",
+      "city": "Oakland",
+      "brand": "b_wagyufactoryoakland",
+      "reel": "https://www.instagram.com/reel/DhBW9q9B_Wy/",
+      "clip": "creator",
+      "credit": "Hosted visit to Wagyu Factory in Oakland by @jetsetjanine in collaboration with @wagyu.factory.",
+      "featuring": [
+        "wagyu.factory"
+      ],
+      "code": "DhBW9q9B_Wy",
+      "postingAccount": "jetsetjanine",
+      "asset": "/clips/review-DhBW9q9B_Wy.mp4",
+      "poster": "/clips/review-DhBW9q9B_Wy-poster.webp",
+      "rangeSeconds": [
+        0,
+        12.15
+      ]
+    }
+  ],
+  "reconfirmedPosts": [
+    {
+      "by": "rainaiscrazy",
+      "place": "Mikiya Wagyu Shabu House",
+      "city": "Irvine",
+      "reel": "https://www.instagram.com/reel/Dg9PjzPh3jB/",
+      "clip": "creator",
+      "credit": "@rainaiscrazy at @mikiya_irvine with @simplyzooted, @danvsworld_, @mikiya.official and @bunswithbenefits.",
+      "featuring": [
+        "mikiya_irvine",
+        "simplyzooted",
+        "danvsworld_",
+        "mikiya.official",
+        "bunswithbenefits"
+      ],
+      "code": "Dg9PjzPh3jB",
+      "postingAccount": "rainaiscrazy",
+      "brand": "b_foodierainaiscrazy",
+      "asset": "/clips/review-Dg9PjzPh3jB.mp4",
+      "poster": "/clips/review-Dg9PjzPh3jB-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ]
+    }
+  ],
+  "artworkDispositions": [
+    {
+      "brand": "b_foodiejetsetjanine",
+      "source": "https://www.instagram.com/jetsetjanine/",
+      "asset": "/icons/foodie-jetsetjanine-v161.webp",
+      "disposition": "Replaced the generated wordmark with Janine’s original square portrait. Inspected at 150 px and as a 60 px phone tile."
+    }
+  ],
+  "reconfirmedArtwork": [
+    {
+      "brand": "b_charshotdogs",
+      "source": "https://www.instagram.com/hotdogsfromchars/",
+      "asset": "/icons/chars-hot-dogs-v154.webp",
+      "disposition": "Matches the profile. Retained the sharper mark with full lettering at 512 px and 60 px."
+    },
+    {
+      "brand": "b_wagyufactoryoakland",
+      "source": "https://www.instagram.com/wagyu.factory/",
+      "asset": "/icons/wagyu-factory-oakland-v129.webp",
+      "disposition": "Matches the profile. Retained the wide red and white mark on black, checked at 512 px and 60 px."
+    }
+  ],
+  "notes": [
+    "The two Notes attachments are the same mockup. Char’s keeps the existing Benicia and Burgers/Hot Dogs seats and the @eatwithsie review. No redemptions or new membership benefits.",
+    "Janine’s caption identifies Oakland and discloses the hosted visit. Wagyu Factory already has an opening film and three inline reviews. Link to Janine and her original post there, play the new cut on her page and Watch.",
+    "The December 17 link repeats the exact Mikiya Irvine post from batch 160. Keep one copy, all collaborator credits and the same creator seats."
+  ]
+}

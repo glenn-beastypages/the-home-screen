@@ -982,6 +982,7 @@ export const ICON_LUMA: Record<string, number> = {
   'mikiya-v112': 0.0339,
   'mikiya-v160': 0.0075,
   'foodie-rainaiscrazy-v160': 0.3538,
+  'foodie-jetsetjanine-v161': 0.2642,
   'mile-limit-berkeley': 0.3807,
   'milk-cloud-bakery': 0.6838,
   'mimis-chocolates': 0.0218,

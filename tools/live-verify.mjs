@@ -15,6 +15,7 @@
 */
 import { chromium } from 'playwright'
 import { navigate } from './live-navigation.mjs'
+import { checkOfferExamples } from './check-offer-examples.mjs'
 
 const args = process.argv.slice(2)
 const i = args.indexOf('--url')
@@ -473,6 +474,8 @@ for (const [id, who] of [['b_jojoshotchicken', 'Jojo’s HC x @TheSnackSensei'],
 }
 console.log('halal mark    :', halal)
 if (!halal) fails.push("Pizza Gallery's page does not carry the halal mark")
+
+await checkOfferExamples(p, base).catch(error => fails.push('Offer examples — ' + error.message))
 
 /* Deli Board's film is @antoinetterzz's too, sent with the listing on 2026-09-16. */
 await navigate(p, `${base}/?b=b_deliboard`, { timeout: 45000 })
