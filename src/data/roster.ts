@@ -707,13 +707,11 @@ export const ROSTER_SEED: LocalSeed[] = [
       'The operator is gathering the rest.',
   }),
   seed('x-noodle-dumpling', 'X Noodles & Dumplings', 'X Noodles', 'Handcrafted noodles, dumplings', '#141416', {
-    logoTemplate: 'glyph-word', logoGlyph: 'noodles', logoLines: ['X'],
+    icon: 'x-noodles-brentwood-v162',
+    instagram: 'xnoodlesca',
     phone: '(925) 626-8866',
-    address: '1185 2nd St, Ste G, Brentwood',
-    contactOnly:
-      'Their own Instagram: handcrafted noodles, juicy dumplings. No menu is published ' +
-      'anywhere the tools could read, so nothing is priced here — the operator is ' +
-      'gathering the rest.',
+    address: '1185 2nd St, Ste G, Brentwood, CA 94513',
+    contactOnly: 'Call the Brentwood restaurant for the latest menu and prices.',
   }),
 
   /*

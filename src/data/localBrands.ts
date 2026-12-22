@@ -101383,5 +101383,62 @@ export const LOCAL_SEED: LocalSeed[] = [
       }
     ]
   },
+  {
+    "slug": "spud-legends",
+    "name": "Spud Legends",
+    "label": "Spud Legends",
+    "cuisine": "Turkish loaded baked potatoes",
+    "category": "Eats",
+    "tagline": "Pick your toppings for a hot, buttery kumpir.",
+    "color": "#030109",
+    "icon": "spud-legends-v162",
+    "prep": 0,
+    "address": "2080 W El Camino Real, Mountain View, CA 94040",
+    "hours": "Daily 11am–10pm",
+    "instagram": "spudlegends",
+    "email": "goldenkitchenfoodllc@gmail.com",
+    "needsSite": true,
+    "contactOnly": "Message Spud Legends for today’s toppings and prices.",
+    "items": [],
+    "dietary": [
+      "Halal"
+    ],
+    "clip": {
+      "src": "/clips/review-Dgo9YsRBylT.mp4",
+      "poster": "/clips/review-Dgo9YsRBylT-poster.webp",
+      "href": "https://www.instagram.com/reel/Dgo9YsRBylT/",
+      "credit": "Turkish baked potatoes in Mountain View, filmed and posted by @spudlegends.",
+      "platform": "Instagram"
+    }
+  },
+  {
+    "slug": "fire-ice-pier39",
+    "name": "FiRE+iCE Interactive Grill + Bar",
+    "label": "FiRE+iCE",
+    "cuisine": "All-you-can-eat interactive grill",
+    "category": "AYCE",
+    "tagline": "Build a bowl and watch the chefs cook it on the open grill.",
+    "color": "#000000",
+    "icon": "fire-ice-pier39-v162",
+    "prep": 0,
+    "address": "Pier 39, San Francisco, CA 94133",
+    "hours": "Daily 11am–9pm",
+    "phone": "(415) 997-2170",
+    "instagram": "fireandicegrill",
+    "site": "https://fire-ice.com/locations/san-francisco/",
+    "siteCta": "See the menu and reserve",
+    "contactOnly": "Find the grill upstairs at Pier 39, overlooking the bay.",
+    "items": [],
+    "panels": [
+      {
+        "head": "All-you-can-eat prices",
+        "body": [
+          "Weekdays from 11am to 3pm · $24.99 for adults and $12.99 for children ages 4–11.",
+          "Weekdays after 3pm and all weekend · $34.99 for adults and $18.99 for children ages 4–11.",
+          "The restaurant adds an 18% service charge for groups of six or more."
+        ]
+      }
+    ]
+  },
 
 ]

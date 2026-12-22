@@ -3244,5 +3244,15 @@ export const CITY_PLACEMENTS: Record<string, string> = {
 
   'beasty-ayce2-3': 'b_thecats',
   'beasty-foodies2-490': 'b_foodielovemesomemimi',
+  'mountain-view-goods2-1': 'b_spudlegends',
+  'beasty-goods2-129': 'b_spudlegends',
+  'san-francisco-goods2-114': 'b_fireicepier39',
+  'beasty-ayce2-4': 'b_fireicepier39',
+  'beasty-foodies2-491': 'b_foodietheubebae',
+  'beasty-foodies2-492': 'b_foodiewhattheconnie',
+  'beasty-foodies2-493': 'b_foodierockotango',
+  'beasty-foodies2-494': 'b_foodiearaafterthemove',
+  'beasty-foodies2-495': 'b_foodiesoomtimes',
+  'beasty-foodies2-496': 'b_foodielittlenursejade',
 
 }

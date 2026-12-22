@@ -2304,7 +2304,12 @@ export const MORE_FOODIE_PAGES: FoodiePage[] = [
   {"handle": "yuleydasantoss", "name": "Yuleyda Santos", "label": "Yuleyda Santos", "instagram": "yuleydasantoss", "icon": "foodie-yuleydasantoss-v156"},
   {"handle": "karensitarica_", "name": "Karensita", "label": "Karensita", "instagram": "karensitarica_", "icon": "foodie-karensitarica-v156"},
   {"handle": "love_me_some_mimi", "name": "Love Me Some Mimi", "label": "Love Me Some Mimi", "icon": "foodie-love-me-some-mimi-v148"},
-
+  {"handle": "theubebae", "name": "The Ube Bae", "label": "The Ube Bae", "instagram": "theubebae", "icon": "foodie-theubebae-v162", "cuisine": "Dessert creator"},
+  {"handle": "whattheconnie", "name": "Connie", "label": "whattheconnie", "instagram": "whattheconnie", "icon": "foodie-whattheconnie-v162"},
+  {"handle": "rockotango", "name": "Rocko Pruttha T", "label": "rockotango", "instagram": "rockotango", "icon": "foodie-rockotango-v162"},
+  {"handle": "araafterthemove", "name": "Ara", "label": "araafterthemove", "instagram": "araafterthemove", "icon": "foodie-araafterthemove-v162"},
+  {"handle": "soomtimes_", "name": "Sooms", "label": "soomtimes_", "instagram": "soomtimes_", "icon": "foodie-soomtimes-v162"},
+  {"handle": "littlenursejade", "name": "Jade", "label": "littlenursejade", "instagram": "littlenursejade", "icon": "foodie-littlenursejade-v162"},
 ]
 
 export const FOODIE_PAGES: FoodiePage[] = [...TOP_FOODIE_PAGES, ...MORE_FOODIE_PAGES]
@@ -3786,6 +3791,19 @@ export const OTHER_REVIEWS: OtherReview[] = [
   {"by": "bayarea.foodie.adventures", "place": "Gusto Mio Focacceria", "city": "Walnut Creek", "brand": "b_gustomiofocacceria", "reel": "https://www.instagram.com/reel/Dg9IhhVhKfe/", "clip": "creator", "credit": "Focaccia sandwiches and pizza, filmed by @bayarea.foodie.adventures."},
   {"by": "rainaiscrazy", "place": "Mikiya Wagyu Shabu House", "city": "Irvine", "reel": "https://www.instagram.com/reel/Dg9PjzPh3jB/", "clip": true, "credit": "@rainaiscrazy at @mikiya_irvine with @simplyzooted, @danvsworld_, @mikiya.official and @bunswithbenefits.", "featuring": ["mikiya_irvine", "simplyzooted", "danvsworld_", "mikiya.official", "bunswithbenefits"]},
   {"by": "jetsetjanine", "place": "Wagyu Factory", "city": "Oakland", "brand": "b_wagyufactoryoakland", "reel": "https://www.instagram.com/reel/DhBW9q9B_Wy/", "clip": "creator", "credit": "Hosted visit to Wagyu Factory in Oakland by @jetsetjanine in collaboration with @wagyu.factory.", "featuring": ["wagyu.factory"]},
+  {"by": "theubebae", "place": "Ling Nam Express", "city": "Union City", "reel": "https://www.instagram.com/reel/DhHb6JZPk-Z/", "clip": true, "credit": "@theubebae and @grubwitmike try ube churro cheesecake señorita bread at @lingnam.us in Union City. Posted by @theubebae with a shout-out to @spintronixevents.", "featuring": ["grubwitmike"]},
+  {"by": "snackateriansf", "place": "Lemon Crab", "city": "Hayward", "brand": "b_lemoncrabhayward", "reel": "https://www.instagram.com/reel/DhOX2A6yEVl/", "clip": true, "credit": "Seafood boil at Lemon Crab in Hayward by @snackateriansf with @lemoncrab_hayward.", "featuring": ["lemoncrab_hayward"]},
+  {"by": "hotpa", "place": "X Noodles & Dumplings", "city": "Brentwood", "brand": "b_xnoodledumpling", "reel": "https://www.instagram.com/reel/DhOR204pVc2/", "clip": true, "credit": "Brentwood noodles and dumplings by @hotpa with @xnoodlesca and @ohanaichiban.", "featuring": ["xnoodlesca", "ohanaichiban"]},
+  {"by": "snackateriansf", "place": "Supreme Crab — Fisherman’s Wharf", "city": "San Francisco", "reel": "https://www.instagram.com/reel/DhPM9oehvqP/", "clip": true, "credit": "Fisherman’s Wharf seafood buffet in San Francisco by @snackateriansf with @supremecrabbuffet.", "featuring": ["supremecrabbuffet"]},
+  {"by": "lifebyvivien", "place": "OH CRAB!", "city": "Oakland", "brand": "b_ohcraboakland", "reel": "https://www.instagram.com/reel/DhM2JNpRSqp/", "clip": "creator", "credit": "Oakland seafood boil by @lifebyvivien with @ohcrab_seafoodboil, @foodieschingones and @vivilovestoeat.", "featuring": ["ohcrab_seafoodboil", "foodieschingones", "vivilovestoeat"]},
+  {"by": "orangeginger", "place": "GEN X Korean BBQ House — Westgate", "city": "San Jose", "reel": "https://www.instagram.com/reel/DhMRyvuNF84/", "clip": true, "credit": "Hosted visit to GEN X in Westgate, San Jose, by @orangeginger with @genxkbbq and @californiaslatest.", "featuring": ["genxkbbq", "californiaslatest"]},
+  {"by": "whattheconnie", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/DhOc3VtuCuw/", "clip": true, "credit": "@whattheconnie’s invited visit to @fireandicegrill at Pier 39."},
+  {"by": "rockotango", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/DhD7VaCOkpk/", "clip": true, "credit": "A holiday gathering at Pier 39 by @rockotango with @fireandicegrill.", "featuring": ["fireandicegrill"]},
+  {"by": "araafterthemove", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/DgqxnTux3-v/", "clip": true, "credit": "An invited visit to Pier 39 by @araafterthemove with @fireandicegrill.", "featuring": ["fireandicegrill"]},
+  {"by": "soomtimes_", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/DgbPhCOpLhJ/", "clip": "creator", "credit": "An invited visit to Pier 39 by @soomtimes_ with @fireandicegrill.", "featuring": ["fireandicegrill"]},
+  {"by": "thehungrycurator", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/DgYukZ3JCli/", "clip": "creator", "credit": "A return to the waterfront grill by @thehungrycurator with @fireandicegrill.", "featuring": ["fireandicegrill"]},
+  {"by": "carlacharisse_", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/Df8Nk3bupwc/", "clip": "creator", "credit": "Pier 39 dining by @carlacharisse_ with @fireandicegrill, @ieatnorcal and @californiaslatest.", "featuring": ["fireandicegrill", "ieatnorcal", "californiaslatest"]},
+  {"by": "littlenursejade", "place": "FiRE+iCE Interactive Grill + Bar", "city": "San Francisco", "brand": "b_fireicepier39", "reel": "https://www.instagram.com/reel/Dfsf572Tc6_/", "clip": true, "credit": "A waterfront dinner at Pier 39 by @littlenursejade with @fireandicegrill.", "featuring": ["fireandicegrill"]},
 
 ]
 

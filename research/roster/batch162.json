@@ -1,0 +1,522 @@
+{
+  "batch": 162,
+  "incomingRows": [
+    257052,
+    257053,
+    257109,
+    257110,
+    257112,
+    257113,
+    257153,
+    257154,
+    257155,
+    257156,
+    257157,
+    257158,
+    257159,
+    257160,
+    257161,
+    257162,
+    257163,
+    257164,
+    257165,
+    257166,
+    257167,
+    257168,
+    257169,
+    257170,
+    257171,
+    257172,
+    257173,
+    257124,
+    257125,
+    257126,
+    257127,
+    257128,
+    257129,
+    257130,
+    257131,
+    257132,
+    257133,
+    257134,
+    257135,
+    257136
+  ],
+  "cutoffRow": 257218,
+  "creatorTags": {
+    "whattheconnie": "Foodie Newbie",
+    "rockotango": "Foodie Heavy Hitter",
+    "araafterthemove": "Foodie Newbie",
+    "soomtimes_": "Foodie Newbie",
+    "littlenursejade": "Foodie Heavy Hitter"
+  },
+  "placements": {
+    "mountain-view-goods2-1": "b_spudlegends",
+    "beasty-goods2-129": "b_spudlegends",
+    "san-francisco-goods2-114": "b_fireicepier39",
+    "beasty-ayce2-4": "b_fireicepier39",
+    "beasty-foodies2-491": "b_foodietheubebae",
+    "beasty-foodies2-492": "b_foodiewhattheconnie",
+    "beasty-foodies2-493": "b_foodierockotango",
+    "beasty-foodies2-494": "b_foodiearaafterthemove",
+    "beasty-foodies2-495": "b_foodiesoomtimes",
+    "beasty-foodies2-496": "b_foodielittlenursejade"
+  },
+  "posts": [
+    {
+      "by": "theubebae",
+      "place": "Ling Nam Express",
+      "city": "Union City",
+      "reel": "https://www.instagram.com/reel/DhHb6JZPk-Z/",
+      "clip": "creator",
+      "credit": "@theubebae and @grubwitmike try ube churro cheesecake señorita bread at @lingnam.us in Union City. Posted by @theubebae with a shout-out to @spintronixevents.",
+      "featuring": [
+        "grubwitmike"
+      ],
+      "brand": "b_foodietheubebae",
+      "code": "DhHb6JZPk-Z",
+      "postingAccount": "theubebae",
+      "coauthors": [],
+      "asset": "/clips/review-DhHb6JZPk-Z.mp4",
+      "poster": "/clips/review-DhHb6JZPk-Z-poster.webp",
+      "rangeSeconds": [
+        3,
+        18
+      ],
+      "posterSecond": 1.05,
+      "sourceSeconds": 20.688
+    },
+    {
+      "by": "snackateriansf",
+      "place": "Lemon Crab",
+      "city": "Hayward",
+      "brand": "b_lemoncrabhayward",
+      "reel": "https://www.instagram.com/reel/DhOX2A6yEVl/",
+      "clip": "review",
+      "credit": "Seafood boil at Lemon Crab in Hayward by @snackateriansf with @lemoncrab_hayward.",
+      "featuring": [
+        "lemoncrab_hayward"
+      ],
+      "code": "DhOX2A6yEVl",
+      "postingAccount": "snackateriansf",
+      "coauthors": [
+        "lemoncrab_hayward"
+      ],
+      "asset": "/clips/review-DhOX2A6yEVl.mp4",
+      "poster": "/clips/review-DhOX2A6yEVl-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.15,
+      "sourceSeconds": 25.846
+    },
+    {
+      "by": "hotpa",
+      "place": "X Noodles & Dumplings",
+      "city": "Brentwood",
+      "brand": "b_xnoodledumpling",
+      "reel": "https://www.instagram.com/reel/DhOR204pVc2/",
+      "clip": "review",
+      "credit": "Brentwood noodles and dumplings by @hotpa with @xnoodlesca and @ohanaichiban.",
+      "featuring": [
+        "xnoodlesca",
+        "ohanaichiban"
+      ],
+      "code": "DhOR204pVc2",
+      "postingAccount": "hotpa",
+      "coauthors": [
+        "xnoodlesca",
+        "ohanaichiban"
+      ],
+      "asset": "/clips/review-DhOR204pVc2.mp4",
+      "poster": "/clips/review-DhOR204pVc2-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 8.9,
+      "sourceSeconds": 47.034
+    },
+    {
+      "by": "snackateriansf",
+      "place": "Supreme Crab — Fisherman’s Wharf",
+      "city": "San Francisco",
+      "reel": "https://www.instagram.com/reel/DhPM9oehvqP/",
+      "clip": "creator",
+      "credit": "Fisherman’s Wharf seafood buffet in San Francisco by @snackateriansf with @supremecrabbuffet.",
+      "featuring": [
+        "supremecrabbuffet"
+      ],
+      "brand": "b_foodiesnackateriansf",
+      "code": "DhPM9oehvqP",
+      "postingAccount": "snackateriansf",
+      "coauthors": [
+        "supremecrabbuffet"
+      ],
+      "asset": "/clips/review-DhPM9oehvqP.mp4",
+      "poster": "/clips/review-DhPM9oehvqP-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.12,
+      "sourceSeconds": 33.434
+    },
+    {
+      "by": "lifebyvivien",
+      "place": "OH CRAB!",
+      "city": "Oakland",
+      "brand": "b_ohcraboakland",
+      "reel": "https://www.instagram.com/reel/DhM2JNpRSqp/",
+      "clip": "creator",
+      "credit": "Oakland seafood boil by @lifebyvivien with @ohcrab_seafoodboil, @foodieschingones and @vivilovestoeat.",
+      "featuring": [
+        "ohcrab_seafoodboil",
+        "foodieschingones",
+        "vivilovestoeat"
+      ],
+      "code": "DhM2JNpRSqp",
+      "postingAccount": "lifebyvivien",
+      "coauthors": [
+        "ohcrab_seafoodboil",
+        "foodieschingones",
+        "vivilovestoeat"
+      ],
+      "asset": "/clips/review-DhM2JNpRSqp.mp4",
+      "poster": "/clips/review-DhM2JNpRSqp-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.3,
+      "sourceSeconds": 36.945
+    },
+    {
+      "by": "spudlegends",
+      "place": "Spud Legends",
+      "city": "Mountain View",
+      "brand": "b_spudlegends",
+      "reel": "https://www.instagram.com/reel/Dgo9YsRBylT/",
+      "clip": "primary",
+      "credit": "Turkish baked potatoes in Mountain View, filmed and posted by @spudlegends.",
+      "code": "Dgo9YsRBylT",
+      "postingAccount": "spudlegends",
+      "coauthors": [],
+      "featuring": [],
+      "asset": "/clips/review-Dgo9YsRBylT.mp4",
+      "poster": "/clips/review-Dgo9YsRBylT-poster.webp",
+      "rangeSeconds": [
+        16,
+        31
+      ],
+      "posterSecond": 29.6,
+      "sourceSeconds": 31.1
+    },
+    {
+      "by": "orangeginger",
+      "place": "GEN X Korean BBQ House — Westgate",
+      "city": "San Jose",
+      "reel": "https://www.instagram.com/reel/DhMRyvuNF84/",
+      "clip": "creator",
+      "credit": "Hosted visit to GEN X in Westgate, San Jose, by @orangeginger with @genxkbbq and @californiaslatest.",
+      "featuring": [
+        "genxkbbq",
+        "californiaslatest"
+      ],
+      "brand": "b_foodieorangeginger",
+      "code": "DhMRyvuNF84",
+      "postingAccount": "orangeginger",
+      "coauthors": [
+        "genxkbbq",
+        "californiaslatest"
+      ],
+      "asset": "/clips/review-DhMRyvuNF84.mp4",
+      "poster": "/clips/review-DhMRyvuNF84-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 12.9,
+      "sourceSeconds": 31.234
+    },
+    {
+      "by": "whattheconnie",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/DhOc3VtuCuw/",
+      "clip": "review",
+      "credit": "@whattheconnie’s invited visit to @fireandicegrill at Pier 39.",
+      "code": "DhOc3VtuCuw",
+      "postingAccount": "whattheconnie",
+      "coauthors": [],
+      "featuring": [],
+      "asset": "/clips/review-DhOc3VtuCuw.mp4",
+      "poster": "/clips/review-DhOc3VtuCuw-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 2.8,
+      "sourceSeconds": 40.149
+    },
+    {
+      "by": "rockotango",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/DhD7VaCOkpk/",
+      "clip": "review",
+      "credit": "A holiday gathering at Pier 39 by @rockotango with @fireandicegrill.",
+      "featuring": [
+        "fireandicegrill"
+      ],
+      "code": "DhD7VaCOkpk",
+      "postingAccount": "rockotango",
+      "coauthors": [
+        "fireandicegrill"
+      ],
+      "asset": "/clips/review-DhD7VaCOkpk.mp4",
+      "poster": "/clips/review-DhD7VaCOkpk-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 0.9,
+      "sourceSeconds": 48.3
+    },
+    {
+      "by": "araafterthemove",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/DgqxnTux3-v/",
+      "clip": "review",
+      "credit": "An invited visit to Pier 39 by @araafterthemove with @fireandicegrill.",
+      "featuring": [
+        "fireandicegrill"
+      ],
+      "code": "DgqxnTux3-v",
+      "postingAccount": "araafterthemove",
+      "coauthors": [
+        "fireandicegrill"
+      ],
+      "asset": "/clips/review-DgqxnTux3-v.mp4",
+      "poster": "/clips/review-DgqxnTux3-v-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 7.0,
+      "sourceSeconds": 71.868
+    },
+    {
+      "by": "soomtimes_",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/DgbPhCOpLhJ/",
+      "clip": "creator",
+      "credit": "An invited visit to Pier 39 by @soomtimes_ with @fireandicegrill.",
+      "featuring": [
+        "fireandicegrill"
+      ],
+      "code": "DgbPhCOpLhJ",
+      "postingAccount": "soomtimes_",
+      "coauthors": [
+        "fireandicegrill"
+      ],
+      "asset": "/clips/review-DgbPhCOpLhJ.mp4",
+      "poster": "/clips/review-DgbPhCOpLhJ-poster.webp",
+      "rangeSeconds": [
+        8.5,
+        23.5
+      ],
+      "posterSecond": 18.75,
+      "sourceSeconds": 59.933
+    },
+    {
+      "by": "thehungrycurator",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/DgYukZ3JCli/",
+      "clip": "creator",
+      "credit": "A return to the waterfront grill by @thehungrycurator with @fireandicegrill.",
+      "featuring": [
+        "fireandicegrill"
+      ],
+      "code": "DgYukZ3JCli",
+      "postingAccount": "thehungrycurator",
+      "coauthors": [
+        "fireandicegrill"
+      ],
+      "asset": "/clips/review-DgYukZ3JCli.mp4",
+      "poster": "/clips/review-DgYukZ3JCli-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 3.65,
+      "sourceSeconds": 65.784
+    },
+    {
+      "by": "carlacharisse_",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/Df8Nk3bupwc/",
+      "clip": "creator",
+      "credit": "Pier 39 dining by @carlacharisse_ with @fireandicegrill, @ieatnorcal and @californiaslatest.",
+      "featuring": [
+        "fireandicegrill",
+        "ieatnorcal",
+        "californiaslatest"
+      ],
+      "code": "Df8Nk3bupwc",
+      "postingAccount": "carlacharisse_",
+      "coauthors": [
+        "fireandicegrill",
+        "ieatnorcal",
+        "californiaslatest"
+      ],
+      "asset": "/clips/review-Df8Nk3bupwc.mp4",
+      "poster": "/clips/review-Df8Nk3bupwc-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.2,
+      "sourceSeconds": 63.323
+    },
+    {
+      "by": "littlenursejade",
+      "place": "FiRE+iCE Interactive Grill + Bar",
+      "city": "San Francisco",
+      "brand": "b_fireicepier39",
+      "reel": "https://www.instagram.com/reel/Dfsf572Tc6_/",
+      "clip": "review",
+      "credit": "A waterfront dinner at Pier 39 by @littlenursejade with @fireandicegrill.",
+      "featuring": [
+        "fireandicegrill"
+      ],
+      "code": "Dfsf572Tc6_",
+      "postingAccount": "littlenursejade",
+      "coauthors": [
+        "fireandicegrill"
+      ],
+      "asset": "/clips/review-Dfsf572Tc6_.mp4",
+      "poster": "/clips/review-Dfsf572Tc6_-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.25,
+      "sourceSeconds": 37.434
+    }
+  ],
+  "artworkDispositions": [
+    {
+      "brand": "b_spudlegends",
+      "profilePage": "b_spudlegends",
+      "source": "https://www.instagram.com/spudlegends/",
+      "asset": "/icons/spud-legends-v162.webp",
+      "disposition": "Matched the neon logo to the profile. Kept the sharp original disc and removed the screenshot controls and outer rim.",
+      "reference": "IMG_2971.PNG"
+    },
+    {
+      "brand": "b_fireicepier39",
+      "profilePage": "b_fireicepier39",
+      "source": "https://fire-ice.com/wp-content/uploads/2024/08/Fice_logo_whitetag.png",
+      "asset": "/icons/fire-ice-pier39-v162.webp",
+      "disposition": "Matched the supplied mark to the official transparent artwork and fitted the full white subtitle on black.",
+      "reference": "IMG_2980.PNG"
+    },
+    {
+      "brand": "b_xnoodledumpling",
+      "profilePage": "b_xnoodledumpling",
+      "source": "https://www.instagram.com/xnoodlesca/",
+      "asset": "/icons/x-noodles-brentwood-v162.webp",
+      "disposition": "Replaced the generated X with the current black chopstick mark and preserved both lines of text."
+    },
+    {
+      "brand": "b_foodietheubebae",
+      "profilePage": "b_foodietheubebae",
+      "source": "https://www.instagram.com/theubebae/",
+      "asset": "/icons/foodie-theubebae-v162.webp",
+      "disposition": "Kept the complete purple and gold logo from the original profile."
+    },
+    {
+      "brand": "b_foodiewhattheconnie",
+      "profilePage": "b_foodiewhattheconnie",
+      "source": "https://www.instagram.com/whattheconnie/",
+      "asset": "/icons/foodie-whattheconnie-v162.webp",
+      "disposition": "Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges.",
+      "reference": "IMG_2982.PNG"
+    },
+    {
+      "brand": "b_foodierockotango",
+      "profilePage": "b_foodierockotango",
+      "source": "https://www.instagram.com/rockotango/",
+      "asset": "/icons/foodie-rockotango-v162.webp",
+      "disposition": "Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges.",
+      "reference": "IMG_2983.PNG"
+    },
+    {
+      "brand": "b_foodiearaafterthemove",
+      "profilePage": "b_foodiearaafterthemove",
+      "source": "https://www.instagram.com/araafterthemove/",
+      "asset": "/icons/foodie-araafterthemove-v162.webp",
+      "disposition": "Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges.",
+      "reference": "IMG_2984.PNG"
+    },
+    {
+      "brand": "b_foodiesoomtimes",
+      "profilePage": "b_foodiesoomtimes",
+      "source": "https://www.instagram.com/soomtimes_/",
+      "asset": "/icons/foodie-soomtimes-v162.webp",
+      "disposition": "Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges.",
+      "reference": "IMG_2985.PNG"
+    },
+    {
+      "brand": "b_foodielittlenursejade",
+      "profilePage": "b_foodielittlenursejade",
+      "source": "https://www.instagram.com/littlenursejade/",
+      "asset": "/icons/foodie-littlenursejade-v162.webp",
+      "disposition": "Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges.",
+      "reference": "IMG_2987.PNG"
+    }
+  ],
+  "listings": {
+    "b_spudlegends": {
+      "name": "Spud Legends",
+      "address": "2080 W El Camino Real, Mountain View, CA 94040",
+      "site": "https://www.instagram.com/spudlegends/",
+      "needsSite": true,
+      "sources": [
+        "IMG_2972.png",
+        "IMG_2973.PNG",
+        "https://www.instagram.com/reel/Dgo9YsRBylT/"
+      ]
+    },
+    "b_fireicepier39": {
+      "name": "FiRE+iCE Interactive Grill + Bar",
+      "address": "Pier 39, San Francisco, CA 94133",
+      "site": "https://fire-ice.com/locations/san-francisco/",
+      "sources": [
+        "IMG_2981.png",
+        "IMG_2978.PNG",
+        "https://www.instagram.com/fireandicegrill/"
+      ]
+    }
+  },
+  "notes": [
+    "The Eats and AYCE pages are full. Keep their current occupants and use the next More eats and More AYCE spots. The city grids have no matching cuisine opening. Keep the corresponding More goods spots. The first 24 influencers stay fixed.",
+    "The two DgbPhCOpLhJ links are identical. IMG_2985.PNG matches @soomtimes_. No matching owner or coauthor confirmed for IMG_2986.PNG. Hold that image for a matching profile or post.",
+    "FiRE+iCE has seven reviews. Play both Heavy Hitter clips and the first two other submissions inline. Keep three further originals linked on the restaurant page and play their cuts on the creators’ pages and Watch. OH CRAB! already has four films.",
+    "The Supreme Crab clip shows 245 Jefferson Street in San Francisco, not the San Jose restaurant. GEN X is the Westgate location at 1554 Saratoga Avenue, San Jose. Both stay on the reviewer pages and Watch.",
+    "The Ling Nam clip shows the neighboring Silhouette sign on Decoto Road. The bakery lists Union City at 1760 Decoto Road on https://lingnam.us/. Credit the posting account @theubebae and feature @grubwitmike.",
+    "Checked the nine new or replaced icons at full size and 60 px. Retained existing marks and portraits for Lemon Crab, OH CRAB!, @grubwitmike, @snackateriansf, @hotpa, @lifebyvivien, @orangeginger, @thehungrycurator and @carlacharisse_."
+  ]
+}
