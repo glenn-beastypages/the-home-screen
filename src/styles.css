@@ -4017,6 +4017,7 @@ textarea {
 
 .brand-contact a {
   display: block;
+  overflow-wrap: anywhere;
   text-decoration: none;
   text-align: center;
   line-height: 1.4;
@@ -13713,6 +13714,24 @@ span.top3-add {
   border-radius: 0;
   background: none;
   overflow: visible;
+}
+
+/* Branches open inside the directory. */
+.brand-location {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  gap: 12px;
+  padding: 8px 0;
+  background: none;
+  border: 0;
+  color: #0a66c2;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
 }
 
 /* A link inside a business page's drop-down (MeterSF's shops). */

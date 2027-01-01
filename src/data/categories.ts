@@ -225,6 +225,7 @@ export const BEASTY_CATEGORIES: BeastyCategory[] = [
   // Glenn, December 8: Dishdash opens the Middle Eastern category.
   { kind: 'middleeastern', heading: 'Middle Eastern', about: 'Middle Eastern restaurants and kitchens', wall: wall('diner') },
   { kind: 'taiwanese', heading: 'Taiwanese Cuisine', about: 'Taiwanese restaurants and kitchens', wall: wall('diner') },
+  { kind: 'burmese', heading: 'Burmese', about: 'Burmese restaurants and kitchens', wall: wall('diner'), test: /\bburmese\b/i },
 ]
 
 /** Every category page holds his twenty-four. */

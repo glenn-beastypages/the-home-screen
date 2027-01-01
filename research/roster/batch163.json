@@ -1,0 +1,445 @@
+{
+  "batch": 163,
+  "incomingRows": [
+    257304,
+    257305,
+    257306,
+    257308,
+    257309,
+    257310,
+    257311,
+    257312,
+    257313,
+    257350,
+    257351,
+    257352,
+    257353,
+    257354,
+    257355,
+    257356,
+    257357,
+    257358,
+    257359,
+    257360,
+    257361,
+    257362,
+    257363,
+    257364,
+    257365,
+    257366,
+    257367,
+    257389,
+    257390,
+    257400,
+    257401,
+    257402,
+    257715,
+    257718,
+    257724,
+    257725,
+    257726
+  ],
+  "cutoffRow": 257733,
+  "creatorTags": {
+    "pxyu_sin98": "Foodie Newbie",
+    "azydesta": "Foodie Newbie"
+  },
+  "placements": {
+    "sausalito-goods2-0": "b_showdecarnessausalito",
+    "palo-alto-goods2-4": "b_showdecarnespaloalto",
+    "san-jose-goods2-45": "b_showdecarnesdowntown",
+    "san-jose-goods2-46": "b_showdecarnessaratoga",
+    "beasty-steakhouse-15": "b_showdecarnessausalito",
+    "beasty-ayce2-5": "b_showdecarnessausalito",
+    "benicia-goods-2": "b_aungmaylikabenicia",
+    "beasty-burmese-0": "b_aungmaylikabenicia",
+    "morgan-hill-goods2-0": "b_rosysatthebeach",
+    "beasty-seafood-18": "b_rosysatthebeach",
+    "beasty-foodies2-497": "b_foodiepxyusin98",
+    "beasty-foodies2-498": "b_foodieshebluitt",
+    "beasty-foodies2-499": "b_foodieazydesta",
+    "beasty-burmese-1": "b_burma2",
+    "beasty-burmese-2": "b_tleafgreensanjose"
+  },
+  "posts": [
+    {
+      "by": "locoeatz",
+      "place": "Daughter Thai Kitchen",
+      "city": "Oakland",
+      "brand": "b_daughterthai",
+      "reel": "https://www.instagram.com/reel/DhQmYtxAL8I/",
+      "clip": "review",
+      "credit": "A visit to Montclair by @locoeatz with @foodieschingones, @daughterthaikitchen, @loco.network, @bayareakulture_.",
+      "featuring": [
+        "foodieschingones",
+        "daughterthaikitchen",
+        "loco.network",
+        "bayareakulture_"
+      ],
+      "code": "DhQmYtxAL8I",
+      "asset": "/clips/review-DhQmYtxAL8I.mp4",
+      "poster": "/clips/review-DhQmYtxAL8I-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 16.2,
+      "sourceSeconds": 60.769
+    },
+    {
+      "by": "festusfeasts",
+      "place": "Z & Y Restaurant",
+      "city": "San Francisco",
+      "brand": "b_zandyrestaurant",
+      "reel": "https://www.instagram.com/reel/Dg01EZot_Bl/",
+      "clip": "review",
+      "credit": "Sichuan food in Chinatown with Renee, posted by @festusfeasts with @zandyrestaurant.",
+      "featuring": [
+        "zandyrestaurant"
+      ],
+      "code": "Dg01EZot_Bl",
+      "asset": "/clips/review-Dg01EZot_Bl.mp4",
+      "poster": "/clips/review-Dg01EZot_Bl-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 2.75,
+      "sourceSeconds": 166.744
+    },
+    {
+      "by": "justmostie",
+      "place": "Fusion Buffet",
+      "city": "Concord",
+      "brand": "b_fusionbuffetconcord",
+      "reel": "https://www.instagram.com/reel/DhRYozuz0hl/",
+      "clip": "review",
+      "credit": "A buffet tour at Sunvalley Shopping Center by @justmostie with @visitconcordca, @fusionbuffetconcord, @sunvalleyshoppingcenter.",
+      "featuring": [
+        "visitconcordca",
+        "fusionbuffetconcord",
+        "sunvalleyshoppingcenter"
+      ],
+      "code": "DhRYozuz0hl",
+      "asset": "/clips/review-DhRYozuz0hl.mp4",
+      "poster": "/clips/review-DhRYozuz0hl-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 11.2,
+      "sourceSeconds": 33.434
+    },
+    {
+      "by": "orangeginger",
+      "place": "Supreme Crab AYCE",
+      "city": "San Jose",
+      "brand": "b_supremecrabayce",
+      "reel": "https://www.instagram.com/reel/Dg8sr7SSO23/",
+      "clip": "review",
+      "credit": "A visit to the Coleman Avenue buffet by @orangeginger with @supreme_crab_ayce, @californiaslatest.",
+      "featuring": [
+        "supreme_crab_ayce",
+        "californiaslatest"
+      ],
+      "code": "Dg8sr7SSO23",
+      "asset": "/clips/review-Dg8sr7SSO23.mp4",
+      "poster": "/clips/review-Dg8sr7SSO23-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 5.3,
+      "sourceSeconds": 21.016
+    },
+    {
+      "by": "charweeezy",
+      "place": "Blue Pagoda",
+      "city": "San Jose",
+      "brand": "b_bluepagoda",
+      "reel": "https://www.instagram.com/reel/DhRfIFkgGX4/",
+      "clip": "creator",
+      "credit": "A bluefin tuna and omakase event by @charweeezy with @bluepagodasj.",
+      "featuring": [
+        "bluepagodasj"
+      ],
+      "code": "DhRfIFkgGX4",
+      "asset": "/clips/review-DhRfIFkgGX4.mp4",
+      "poster": "/clips/review-DhRfIFkgGX4-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.25,
+      "sourceSeconds": 86.078
+    },
+    {
+      "by": "charweeezy",
+      "place": "Show de Carnes",
+      "city": "Sausalito",
+      "brand": "b_showdecarnessausalito",
+      "reel": "https://www.instagram.com/reel/Ctc2H5sNlmu/",
+      "clip": "review",
+      "credit": "Hosted visit to the Sausalito steakhouse by @charweeezy with @showdecarnesusa.",
+      "featuring": [
+        "showdecarnesusa"
+      ],
+      "code": "Ctc2H5sNlmu",
+      "asset": "/clips/review-Ctc2H5sNlmu.mp4",
+      "poster": "/clips/review-Ctc2H5sNlmu-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 2.4,
+      "sourceSeconds": 89.142
+    },
+    {
+      "by": "ivkicks",
+      "place": "Aung MayLiKa",
+      "city": "Benicia",
+      "brand": "b_aungmaylikabenicia",
+      "reel": "https://www.instagram.com/reel/DhTFx4XT3IQ/",
+      "clip": "review",
+      "credit": "Burmese cooking on First Street by @ivkicks with @209_live, @aungmaylika_firststreet, @ieatnorcal, @bayareakulture_.",
+      "featuring": [
+        "209_live",
+        "aungmaylika_firststreet",
+        "ieatnorcal",
+        "bayareakulture_"
+      ],
+      "code": "DhTFx4XT3IQ",
+      "asset": "/clips/review-DhTFx4XT3IQ.mp4",
+      "poster": "/clips/review-DhTFx4XT3IQ-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 3.8,
+      "sourceSeconds": 107.812
+    },
+    {
+      "by": "thesnacksensei",
+      "place": "Aung MayLiKa",
+      "city": "Benicia",
+      "brand": "b_aungmaylikabenicia",
+      "reel": "https://www.instagram.com/reel/DU2BuCTiDc3/",
+      "clip": "review",
+      "credit": "A taste of Benicia by @thesnacksensei with @aungmaylika_firststreet.",
+      "featuring": [
+        "aungmaylika_firststreet"
+      ],
+      "code": "DU2BuCTiDc3",
+      "asset": "/clips/review-DU2BuCTiDc3.mp4",
+      "poster": "/clips/review-DU2BuCTiDc3-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 3.65,
+      "sourceSeconds": 122.069
+    },
+    {
+      "by": "bayareafoodz",
+      "place": "Aung MayLiKa",
+      "city": "Benicia",
+      "brand": "b_aungmaylikabenicia",
+      "reel": "https://www.instagram.com/reel/DEDXhH1yVMu/",
+      "clip": "review",
+      "credit": "A family dinner in Benicia by @bayareafoodz with @aungmaylika_firststreet.",
+      "featuring": [
+        "aungmaylika_firststreet"
+      ],
+      "code": "DEDXhH1yVMu",
+      "asset": "/clips/review-DEDXhH1yVMu.mp4",
+      "poster": "/clips/review-DEDXhH1yVMu-poster.webp",
+      "rangeSeconds": [
+        8,
+        23
+      ],
+      "posterSecond": 18.76,
+      "sourceSeconds": 59.375
+    },
+    {
+      "by": "eatwithsie",
+      "place": "Aung MayLiKa",
+      "city": "Benicia",
+      "brand": "b_aungmaylikabenicia",
+      "reel": "https://www.instagram.com/reel/DDp9Cl0yggj/",
+      "clip": "review",
+      "credit": "A First Street review by @eatwithsie with @visitbenicia, @aungmaylika_firststreet.",
+      "featuring": [
+        "visitbenicia",
+        "aungmaylika_firststreet"
+      ],
+      "code": "DDp9Cl0yggj",
+      "asset": "/clips/review-DDp9Cl0yggj.mp4",
+      "poster": "/clips/review-DDp9Cl0yggj-poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.24,
+      "sourceSeconds": 43.5
+    },
+    {
+      "by": "pxyu_sin98",
+      "place": "Aung MayLiKa",
+      "city": "Benicia",
+      "brand": "b_aungmaylikabenicia",
+      "reel": "https://www.instagram.com/reel/DbPEVKbvnOn/",
+      "clip": "creator",
+      "credit": "Catfish chowder in Benicia by @pxyu_sin98 with @aungmaylika_firststreet.",
+      "featuring": [
+        "aungmaylika_firststreet"
+      ],
+      "code": "DbPEVKbvnOn",
+      "asset": "/clips/review-DbPEVKbvnOn.mp4",
+      "poster": "/clips/review-DbPEVKbvnOn-poster.webp",
+      "rangeSeconds": [
+        10,
+        25
+      ],
+      "posterSecond": 23.7,
+      "sourceSeconds": 61.79
+    },
+    {
+      "by": "she_bluitt",
+      "place": "Slice House by Tony Gemignani — Brentwood",
+      "city": "Brentwood",
+      "brand": "b_slicehousebrentwood",
+      "reel": "https://www.instagram.com/reel/DhUgByARr9I/",
+      "clip": "review",
+      "credit": "Pizza at The Streets of Brentwood by @she_bluitt.",
+      "featuring": [],
+      "code": "DhUgByARr9I",
+      "asset": "/clips/review-DhUgByARr9I.mp4",
+      "poster": "/clips/review-DhUgByARr9I-poster.webp",
+      "rangeSeconds": [
+        16,
+        31
+      ],
+      "posterSecond": 28.75,
+      "sourceSeconds": 52.409
+    },
+    {
+      "by": "snackateriansf",
+      "place": "Cajun Bowl",
+      "city": "San Bruno",
+      "brand": "b_cajunbowlsanbruno",
+      "reel": "https://www.instagram.com/reel/DhnwrugS6x-/",
+      "clip": "review",
+      "credit": "A San Bruno seafood boil by @snackateriansf with @cajun_bowl.",
+      "featuring": [
+        "cajun_bowl"
+      ],
+      "code": "DhnwrugS6x-",
+      "asset": "/clips/review-DhnwrugS6x-.mp4",
+      "poster": "/clips/review-DhnwrugS6x--poster.webp",
+      "rangeSeconds": [
+        0,
+        15
+      ],
+      "posterSecond": 1.26,
+      "sourceSeconds": 28.539
+    },
+    {
+      "by": "azydesta",
+      "place": "Romana Pizzeria",
+      "city": "Danville",
+      "brand": "b_romanapizzeria",
+      "reel": "https://www.instagram.com/reel/DhoxCKZAmpr/",
+      "clip": "review",
+      "credit": "Pizza and hot honey on Hartz Avenue by @azydesta with @bayareakulture_, @wthellydanyelly, @bayareauzi, @thebayareafeed, @romanapizzeria251.",
+      "featuring": [
+        "bayareakulture_",
+        "wthellydanyelly",
+        "bayareauzi",
+        "thebayareafeed",
+        "romanapizzeria251"
+      ],
+      "code": "DhoxCKZAmpr",
+      "asset": "/clips/review-DhoxCKZAmpr.mp4",
+      "poster": "/clips/review-DhoxCKZAmpr-poster.webp",
+      "rangeSeconds": [
+        6,
+        21
+      ],
+      "posterSecond": 18.8,
+      "sourceSeconds": 36.434
+    }
+  ],
+  "artworkDispositions": [
+    {
+      "brand": "b_showdecarnessausalito",
+      "asset": "/icons/show-de-carnes-v163.webp",
+      "source": "https://www.instagram.com/showdecarnesusa/",
+      "reference": "IMG_3006.png",
+      "disposition": "Matched the bull and lettering to the restaurant profile. Cropped the full mark from the supplied image for all four locations."
+    },
+    {
+      "brand": "b_aungmaylikabenicia",
+      "asset": "/icons/aung-maylika-v163.webp",
+      "source": "https://www.instagram.com/aungmaylika_firststreet/",
+      "reference": "IMG_3058.png",
+      "disposition": "Matched the gold First Street logo and kept the full wordmark with its white background."
+    },
+    {
+      "brand": "b_rosysatthebeach",
+      "asset": "/icons/rosys-at-the-beach-v163.webp",
+      "source": "https://www.instagram.com/rosysatthebeach/",
+      "reference": "IMG_3097.png",
+      "disposition": "Matched the surfboard and waves to the supplied official profile. Preserved the cream background."
+    },
+    {
+      "brand": "b_foodiepxyusin98",
+      "asset": "/icons/foodie-pxyusin98-v163.webp",
+      "source": "https://www.instagram.com/pxyu_sin98/",
+      "reference": "IMG_3060.PNG",
+      "disposition": "Used the submitted winter portrait from the single-author review request. The current account photo has changed."
+    },
+    {
+      "brand": "b_foodieshebluitt",
+      "asset": "/icons/foodie-shebluitt-v163.webp",
+      "source": "https://www.instagram.com/she_bluitt/",
+      "reference": "",
+      "disposition": "Used the original square portrait supplied by the posting profile."
+    },
+    {
+      "brand": "b_foodieazydesta",
+      "asset": "/icons/foodie-azydesta-v163.webp",
+      "source": "https://www.instagram.com/azydesta/",
+      "reference": "IMG_3327.PNG",
+      "disposition": "Matched the profile and kept the high resolution submitted photo without interface elements."
+    }
+  ],
+  "sources": {
+    "Show de Carnes": [
+      "IMG_3004.png",
+      "IMG_3007.png",
+      "IMG_3008.PNG",
+      "https://showdecarnes.com/locations/",
+      "https://showdecarnes.com/menu/",
+      "https://showdecarnes.com/make-a-reservation/"
+    ],
+    "Aung MayLiKa": [
+      "IMG_3053.png",
+      "IMG_3056.png",
+      "https://www.aungmaylika.com/general-5",
+      "https://www.aungmaylika.com/online-ordering"
+    ],
+    "Rosy’s at the Beach": [
+      "IMG_3095.PNG",
+      "IMG_3092.png",
+      "IMG_3090.png",
+      "https://www.rosysatthebeach.com/"
+    ]
+  },
+  "notes": [
+    "Four city listings for Show de Carnes. Only Sausalito is in the requested film. One brand spot in Steakhouse and one on More AYCE. The two San Jose branches use distinct labels. The Saratoga branch publishes an email without a phone number.",
+    "The new Burmese page opens with Aung MayLiKa and includes the existing Burma 2 and TLeafGreen listings. No city seats moved.",
+    "Blue Pagoda already has four videos. Aung MayLiKa has five new reviews. The additional videos play on the creator pages and Watch with links on the business pages.",
+    "The Z & Y review shows the Sichuan restaurant. Supreme Crab is Coleman Avenue, Cajun Bowl is San Bruno, and Slice House is Brentwood. Romana is posted by @azydesta with @wthellydanyelly among the collaborators.",
+    "Inspected six added icons at full and tile size. Compared existing restaurant marks and creator icons with the posting accounts. Kept current catalog originals and non-seasonal creator photos where they are clear."
+  ]
+}

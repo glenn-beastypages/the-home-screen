@@ -3254,5 +3254,19 @@ export const CITY_PLACEMENTS: Record<string, string> = {
   'beasty-foodies2-494': 'b_foodiearaafterthemove',
   'beasty-foodies2-495': 'b_foodiesoomtimes',
   'beasty-foodies2-496': 'b_foodielittlenursejade',
+  // Glenn, batch 163. One category tile per chain and a city tile per branch.
+  'sausalito-goods2-0': 'b_showdecarnessausalito',
+  'palo-alto-goods2-4': 'b_showdecarnespaloalto',
+  'san-jose-goods2-45': 'b_showdecarnesdowntown',
+  'san-jose-goods2-46': 'b_showdecarnessaratoga',
+  'beasty-steakhouse-15': 'b_showdecarnessausalito',
+  'beasty-ayce2-5': 'b_showdecarnessausalito',
+  'benicia-goods-2': 'b_aungmaylikabenicia',
+  'beasty-burmese-0': 'b_aungmaylikabenicia',
+  'morgan-hill-goods2-0': 'b_rosysatthebeach',
+  'beasty-seafood-18': 'b_rosysatthebeach',
+  'beasty-foodies2-497': 'b_foodiepxyusin98',
+  'beasty-foodies2-498': 'b_foodieshebluitt',
+  'beasty-foodies2-499': 'b_foodieazydesta',
 
 }

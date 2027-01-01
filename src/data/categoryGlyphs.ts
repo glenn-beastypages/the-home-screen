@@ -32,6 +32,10 @@ export const CATEGORY_GLYPHS: Record<string, CategoryGlyph> = {
   soulfood: { paths: ['M2 12h15v1.5a4.5 4.5 0 0 1-4.5 4.5h-6A4.5 4.5 0 0 1 2 13.5Z', 'M17 13.5h5', 'M7 9c0-2 1.5-2 1.5-4', 'M11.5 9c0-2 1.5-2 1.5-4'] },
   chinese,
   chinese2: chinese,
+  fruits: { paths: ['M12 8C6 4 2 9 4 15c1 4 4 8 8 5 4 3 7-1 8-5 2-6-2-11-8-7Z', 'M12 8c0-3-1-4-3-5', 'M13 6c1-3 3-4 6-4-1 3-3 5-6 4Z'] },
+  katsu: { paths: ['M2 15h20l-3 4H5Z', 'M4 12c0-4 4-7 9-7s7 3 7 7Z', 'M10 6l-3 6', 'M14 5l-3 7', 'M18 7l-3 5'] },
+  // Tea leaves over a salad bowl.
+  burmese: { paths: ['M3 13h18a9 8 0 0 1-18 0Z', 'M12 13c-2-6 2-9 8-10-1 6-3 9-8 10Z', 'M12 13l4-5', 'M10 10C6 10 4 8 4 5c4 0 6 2 6 5Z'] },
   taiwanese: { paths: ['M4 15l8-8c2-2 6-1 8 1s2 4 0 6l-8 8', 'M4 15c-2 2-1 5 1 6s5 2 7 0 1-5-1-6-5-2-7 0Z', 'M7.5 17.5l1 1'] },
   massage: { paths: ['M3 17h18', 'M5 17v4', 'M19 17v4', 'M8 13h10l3 4', 'M5 8l4 3', 'M11 6l-1 5', 'M18 6l-1 5'], dots: [[5, 13, 2]] },
   ceviche: { paths: ['M3 13h18', 'M4 13a8 8 0 0 0 16 0', 'M9 21h6', 'M7 9c3-4 7-4 10 0-3 3-7 3-10 0Z', 'm17 9 4-3v6Z', 'M4 5h4', 'M6 3v4'] },

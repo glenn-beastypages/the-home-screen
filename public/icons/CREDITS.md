@@ -927,3 +927,9 @@ Hee Jin’s supplied portrait is held pending permission under her profile’s e
 | `foodie-araafterthemove-v162.webp` | [Original](https://www.instagram.com/araafterthemove/), IMG_2984.PNG | Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges. |
 | `foodie-soomtimes-v162.webp` | [Original](https://www.instagram.com/soomtimes_/), IMG_2985.PNG | Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges. |
 | `foodie-littlenursejade-v162.webp` | [Original](https://www.instagram.com/littlenursejade/), IMG_2987.PNG | Matched the supplied photo to the original profile. Kept its sharp center and used the square original at the edges. |
+| `show-de-carnes-v163.webp` | [Profile](https://www.instagram.com/showdecarnesusa/), IMG_3006.png | Matched the bull and lettering to the restaurant profile. Cropped the full mark from the supplied image for all four locations. |
+| `aung-maylika-v163.webp` | [Profile](https://www.instagram.com/aungmaylika_firststreet/), IMG_3058.png | Matched the gold First Street logo and kept the full wordmark with its white background. |
+| `rosys-at-the-beach-v163.webp` | [Profile](https://www.instagram.com/rosysatthebeach/), IMG_3097.png | Matched the surfboard and waves to the supplied official profile. Preserved the cream background. |
+| `foodie-pxyusin98-v163.webp` | [Profile](https://www.instagram.com/pxyu_sin98/), IMG_3060.PNG | Used the submitted winter portrait from the single-author review request. The current account photo has changed. |
+| `foodie-shebluitt-v163.webp` | [Profile](https://www.instagram.com/she_bluitt/) | Used the original square portrait supplied by the posting profile. |
+| `foodie-azydesta-v163.webp` | [Profile](https://www.instagram.com/azydesta/), IMG_3327.PNG | Matched the profile and kept the high resolution submitted photo without interface elements. |

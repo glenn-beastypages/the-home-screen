@@ -1572,5 +1572,14 @@ export const ADDED_ON: Record<string, string> = {
   'b_foodiearaafterthemove': '2026-12-22',
   'b_foodiesoomtimes': '2026-12-22',
   'b_foodielittlenursejade': '2026-12-22',
+  'b_showdecarnessausalito': '2026-12-31',
+  'b_showdecarnespaloalto': '2026-12-31',
+  'b_showdecarnesdowntown': '2026-12-31',
+  'b_showdecarnessaratoga': '2026-12-31',
+  'b_aungmaylikabenicia': '2026-12-31',
+  'b_rosysatthebeach': '2026-12-31',
+  'b_foodiepxyusin98': '2026-12-31',
+  'b_foodieshebluitt': '2026-12-31',
+  'b_foodieazydesta': '2026-12-31',
 
 }

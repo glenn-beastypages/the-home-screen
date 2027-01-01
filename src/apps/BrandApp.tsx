@@ -5,7 +5,7 @@ import { BrandLogoZoom } from './BrandLogoZoom'
 import { HalalMark, isHalal } from '../ios/HalalMark'
 import { BrandClip } from './BrandClip'
 import { ItemThumb } from '../ios/ItemThumb'
-import { brandById } from '../data/brands'
+import { brandById, brandIdBySlug } from '../data/brands'
 import { CITY_PAGES } from '../data/cities'
 import { citiesOf, seatsOf } from '../data/seats'
 import { FoodieReviews } from './FoodieReviews'
@@ -48,7 +48,7 @@ const EXAMPLE_OFFERS: MemberOffers = {
  * the About-page glitch, and tools/audit-nested-components.mjs fails the build
  * over it now.
  */
-function BrandPanels({ panels }: { panels?: BrandPanel[] }) {
+function BrandPanels({ panels, api }: { panels?: BrandPanel[]; api: ShellApi }) {
   const [open, setOpen] = useState<string | null>(null)
   if (!panels?.length) return null
   return (
@@ -83,6 +83,15 @@ function BrandPanels({ panels }: { panels?: BrandPanel[] }) {
                 {p.body?.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
+                {p.locations?.map(({ slug, label }) => {
+                  const id = brandIdBySlug(slug)
+                  return id && (
+                    <button type="button" className="brand-location" key={id} onClick={() => api.openApp(id)}>
+                      {label}
+                      <Symbol name="chevron.right" size={13} color="currentColor" />
+                    </button>
+                  )
+                })}
                 {p.links?.map((l) => (
                   <a className="brand-panel-link" key={l.href} href={l.href} target="_blank" rel="noopener noreferrer">
                     {l.label}
@@ -1039,7 +1048,7 @@ export function BrandApp({ brandId, api }: { brandId: string; api: ShellApi }) {
             </div>
           )}
 
-          {tier >= 2 && <BrandPanels panels={brand.panels} />}
+          {tier >= 2 && <BrandPanels panels={brand.panels} api={api} />}
 
           {/*
             BEASTY • FOODIES (Glenn, 2026-10-03). On a foodie's page, the places

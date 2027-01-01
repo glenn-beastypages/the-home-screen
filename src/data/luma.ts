@@ -1436,6 +1436,12 @@ export const ICON_LUMA: Record<string, number> = {
   'foodie-djshellheart-v156': 0.1188,
   'foodie-yuleydasantoss-v156': 0.3065,
   'foodie-karensitarica-v156': 0.2134,
+  'aung-maylika-v163': 0.9363,
+  'foodie-azydesta-v163': 0.5284,
+  'foodie-pxyusin98-v163': 0.3385,
+  'foodie-shebluitt-v163': 0.2372,
+  'rosys-at-the-beach-v163': 0.5517,
+  'show-de-carnes-v163': 0.1055,
 }
 
 export const WALLPAPER_TILT: Record<string, number> = {

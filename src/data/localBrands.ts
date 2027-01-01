@@ -24,6 +24,8 @@ export type BrandPanel = {
   photos?: { src: string; alt: string; caption?: string }[]
   /** Links out, one per line, opened in a new tab (MeterSF's shops, 2026-10-05). */
   links?: { label: string; href: string }[]
+  /** Other branches with their own BEASTY page. */
+  locations?: { slug: string; label: string }[]
 }
 
 export interface MemberOffers {
@@ -299,6 +301,30 @@ export function trackedCurioLink(placement: string): string {
   })
   return `https://trycurio.app/?${params.toString()}`
 }
+
+// One category listing for the chain. Keep directions, contact details and reviews local.
+const showDeCarnes = [
+  {
+    slug: 'show-de-carnes-sausalito', label: 'Sausalito',
+    address: '196 Donahue Street, Sausalito, CA 94965',
+    phone: '(415) 729-0170', email: 'sausalito@showdecarnes.com',
+  },
+  {
+    slug: 'show-de-carnes-palo-alto', label: 'Palo Alto',
+    address: '3398 El Camino Real, Palo Alto, CA 94306',
+    phone: '(650) 847-1105', email: 'paloalto@showdecarnes.com',
+  },
+  {
+    slug: 'show-de-carnes-downtown', label: 'Downtown San Jose', tile: 'Downtown',
+    address: '167 W San Fernando St, San Jose, CA 95113',
+    phone: '(408) 294-0110', email: 'sanjose@showdecarnes.com',
+  },
+  {
+    slug: 'show-de-carnes-saratoga', label: 'San Jose · El Paseo de Saratoga', tile: 'El Paseo',
+    address: '1000 El Paseo de Saratoga, San Jose, CA 95130',
+    email: 'saratoga@showdecarnes.com',
+  },
+]
 
 export const LOCAL_SEED: LocalSeed[] = [
   {
@@ -101439,6 +101465,77 @@ export const LOCAL_SEED: LocalSeed[] = [
         ]
       }
     ]
+  },
+  ...showDeCarnes.map((branch): LocalSeed => ({
+    slug: branch.slug,
+    name: 'Show de Carnes',
+    label: branch.tile ?? 'Show de Carnes',
+    cuisine: `Brazilian steakhouse · ${branch.label}`,
+    category: 'Eats',
+    tagline: 'All-you-can-eat churrasco carved tableside.',
+    color: '#030303',
+    icon: 'show-de-carnes-v163',
+    prep: 0,
+    address: branch.address,
+    phone: branch.phone,
+    email: branch.email,
+    instagram: 'showdecarnesusa',
+    site: 'https://showdecarnes.com/make-a-reservation/',
+    siteCta: 'Reserve a table',
+    hours: 'Mon–Thu 5–9pm · Fri 5–10pm · Sat 1–10pm · Sun noon–8pm',
+    contactOnly: `Choose ${branch.label} when you reserve.`,
+    panels: [
+      {
+        head: 'Other locations',
+        locations: showDeCarnes.filter((other) => other !== branch).map(({ slug, label }) => ({ slug, label })),
+      },
+      {
+        head: 'Dinner menu',
+        body: ['Premium rodizio · $79.95', 'Salad bar only · $45.95'],
+        links: [{ label: 'Full menu', href: 'https://showdecarnes.com/menu/' }],
+      },
+    ],
+    items: [],
+  })),
+  {
+    slug: 'aung-maylika-benicia',
+    name: 'Aung MayLiKa',
+    label: 'Aung MayLiKa',
+    cuisine: 'Burmese cuisine',
+    category: 'Eats',
+    tagline: 'Tea leaf salad, catfish chowder and coconut salmon on First Street.',
+    color: '#593811',
+    icon: 'aung-maylika-v163',
+    prep: 0,
+    address: '333 First Street, Benicia, CA 94510',
+    phone: '(707) 361-5152',
+    email: 'benicia@aungmaylika.com',
+    instagram: 'aungmaylika_firststreet',
+    hours: 'Sun–Thu 11am–8pm · Fri–Sat 11am–9pm',
+    site: 'https://www.aungmaylika.com/online-ordering',
+    siteCta: 'View menu and order',
+    contactOnly: 'Order directly from the Benicia kitchen.',
+    items: [],
+  },
+  {
+    slug: 'rosys-at-the-beach',
+    name: 'Rosy’s at the Beach',
+    label: 'Rosy’s',
+    cuisine: 'Seafood restaurant',
+    category: 'Eats',
+    tagline: 'Monterey Bay seafood in downtown Morgan Hill.',
+    color: '#102432',
+    icon: 'rosys-at-the-beach-v163',
+    prep: 0,
+    address: '17320 Monterey Rd, Morgan Hill, CA 95037',
+    phone: '(408) 778-0551',
+    email: 'events@rosysatthebeach.com',
+    instagram: 'rosysatthebeach',
+    hours: 'Daily 11am–9pm',
+    site: 'https://www.rosysatthebeach.com/',
+    siteCta: 'See the menu and specials',
+    contactOnly: 'Call for takeout or email for events.',
+    items: [],
   },
 
 ]
